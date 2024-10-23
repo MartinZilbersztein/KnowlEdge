@@ -6,6 +6,18 @@ namespace KnowlEdge.Models
         private int IdDebate {get; set;}
         private int IdUsuario {get; set;}
         private string Contenido {get; set;}
+
+        public ComentariosDebate()
+        {
+            
+        }       
+        public ComentariosDebate(int idcomentario, int iddebate, int idusuario, string contenido)
+        {
+            IdComentario = idcomentario;
+            IdDebate = iddebate;
+            IdUsuario = idusuario;
+            Contenido = contenido;    
+        }
     }
 
 }
