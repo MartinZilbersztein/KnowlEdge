@@ -4,8 +4,7 @@ namespace KnowlEdge.Controllers;
 
 public class FeedbackController : Controller
 {
-    public IActionResult Reportar(string link){
-        ViewBag.Link = link;
+    public IActionResult Reportar(){
         return View();
     }
     public IActionResult Sugerencias(){
