@@ -10,8 +10,8 @@ namespace KnowlEdge.Models
             List<Fuentes> fuentes = new List<Fuentes>();
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
-                string sql = "exec TraerFuente @pTema";
-                fuentes = db.Query<Fuentes>(sql, new {pTema = Tema}).ToList();
+                string sql = "SP_TraerFuente @pTema";
+                fuentes = db.Query<Fuentes>(sql, new {@pTema = Tema}).ToList();
             }
             return fuentes;
         }
