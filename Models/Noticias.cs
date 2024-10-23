@@ -7,6 +7,18 @@ namespace KnowlEdge.Models
         private int IdTema{get;set;}
         private bool Frecuente{get;set;}
         private string Link{get;set;}
+        public Noticias()
+        {
+
+        }
+        public Noticias(int idnoticia, string nombre, int idtema, bool frecuente, string link)
+        {
+            IdNoticia = idnoticia;
+            Nombre = nombre;
+            IdTema = idtema;
+            Frecuente = frecuente;
+            Link = link;
+        }
     }
 }
 

@@ -11,6 +11,21 @@ namespace KnowlEdge.Models
         private string? Foto{get;set;}
         private int? IdPais{get;set;}
 
+        public Usuarios()
+        {
+            
+        }
+        public Usuarios(int idusuario, string usuario, string apodo, string mail, string contraseña, DateTime fecharegistro, string foto, int idpais)
+        {
+            IdUsuario = idusuario;
+            Usuario = usuario;
+            Apodo = apodo;
+            Mail = mail;
+            Contraseña = contraseña;
+            FechaRegistro=fecharegistro;
+            Foto = foto;
+            IdPais = idpais;
+        }
         public void CrearCuenta()
         {
             //Falta comprobar repetición de nombre de usuario y que coincidan las contraseñas
