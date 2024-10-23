@@ -26,13 +26,18 @@ namespace KnowlEdge.Models
             Foto = foto;
             IdPais = idpais;
         }
-        public string RegistrarUsuario()
+        public void CrearCuenta()
         {
-            return "a";
+            //Falta comprobar repetición de nombre de usuario y que coincidan las contraseñas
+            int idUsuario;
+            Usuarios usuario;
+
+            //idUsuario = BD.CrearUsuario(); Faltan los parámetros
+            //usuario = new Usuarios(); Faltan los parámetros
         }
-        public string IniciarSesion()
+        public void IniciarSesion()
         {
-            return "a";
+            //Falta comprobar que el mail esté registrado y que la contraseña sea correcta
         }
     }
 }

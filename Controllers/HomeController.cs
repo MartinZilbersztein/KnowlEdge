@@ -13,13 +13,25 @@ public class HomeController : Controller
         _logger = logger;
     }
 
+    //Ir a views (sólo ViewBags, sin lógica)
     public IActionResult Index()
     {
         ViewBag.listaFuentes = Fuentes.mostrarFuentes();
         return View();
     }
 
-    public IActionResult SobreNosotros(){
+    public IActionResult SobreNosotros()
+    {
+        return View();
+    }
+
+    public IActionResult IniciarSesion()
+    {
+        return View();
+    }
+
+    public IActionResult Registrarse()
+    {
         return View();
     }
 
