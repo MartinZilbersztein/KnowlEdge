@@ -8,4 +8,7 @@ public class FeedbackController : Controller
         ViewBag.Link = link;
         return View();
     }
+    public IActionResult Sugerencias(){
+        return View();
+    }
 }
