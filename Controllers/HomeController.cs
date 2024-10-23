@@ -15,6 +15,7 @@ public class HomeController : Controller
 
     public IActionResult Index()
     {
+        ViewBag.listaFuentes = Fuentes.mostrarFuentes();
         return View();
     }
 
