@@ -8,7 +8,9 @@ namespace KnowlEdge.Models
 
         static public List<Fuentes> mostrarFuentes()
         {
-            return BD.ObtenerFuentes(null);
+            List<Fuentes> Fuentes = new List<Fuentes>();
+            Fuentes = BD.ObtenerFuentes(null);
+            return Fuentes;
         }
     }
 
