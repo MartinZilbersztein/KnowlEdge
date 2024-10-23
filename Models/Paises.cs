@@ -1,10 +1,9 @@
-namespace Knowledge.Models
+namespace KnowlEdge.Models
 {
     public class Paises
     {
         private int IdPais {get; set;}
-
-         private string Nombre {get; set;}
+        private string Nombre {get; set;}
 
     }
 

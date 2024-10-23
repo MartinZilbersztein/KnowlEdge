@@ -1,4 +1,4 @@
-namespace Knowledge.Models
+namespace KnowlEdge.Models
 {
     public class Debates
     {
