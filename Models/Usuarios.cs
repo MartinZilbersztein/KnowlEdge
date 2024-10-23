@@ -6,6 +6,8 @@ namespace KnowlEdge.Models
         private string Usuario{get;set;}
         private string Nombre{get;set;}
         private string Apellido{get;set;}
+        private string Mail{get;set;}
+        private string Contraseña{get;set;}
         private DateTime FechaRegistro{get;set;}
         private string Foto{get;set;}
         private int IdPais{get;set;}
