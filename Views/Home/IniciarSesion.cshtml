@@ -1,14 +1,11 @@
 @{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Iniciar Sesión";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-
-    <form>
-        <label for="fname">Usuario:</label><br>
-        <input type="text"><br>
-        <label for="lname">Contraseña:</label><br>
-        <input type="text"><br>
-    </form>
+<form action='@Url.Action("IniciarSesion", "Usuario")' method="post">
+    <label for="fname">Usuario:</label><br>
+    <input type="input"><br>
+    <label for="lname">Contraseña:</label><br>
+    <input type="input"><br>
+    <button type="submit">Iniciar Sesión</button>
+</form>

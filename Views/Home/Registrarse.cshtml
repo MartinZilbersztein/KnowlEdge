@@ -1,18 +1,15 @@
 @{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Registrarse";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-
-    <form>
-        <label for="fname">Usuario:</label><br>
-        <input type="text"><br>
-        <label for="lname">Mail:</label><br>
-        <input type="text"><br>
-        <label for="lname">Contraseña:</label><br>
-        <input type="text"><br>
-        <label for="lname">Confirmar Contraseña:</label><br>
-        <input type="text"><br>
-    </form>
+<form action='@Url.Action("CrearCuenta", "Usuario")' method="post">
+    <label for="fname">Usuario:</label><br>
+    <input type="input"><br>
+    <label for="lname">Mail:</label><br>
+    <input type="input"><br>
+    <label for="lname">Contraseña:</label><br>
+    <input type="input"><br>
+    <label for="lname">Confirmar Contraseña:</label><br>
+    <input type="input"><br>
+    <button type="submit">Registrarse</button>
+</form>
