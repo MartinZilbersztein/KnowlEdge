@@ -10,7 +10,7 @@ namespace KnowlEdge.Models
             List<Fuentes> fuentes = new List<Fuentes>();
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
-                string sql = "SP_TraerFuente";//El parámetro pTema se utiliza directamente en la Base de Datos
+                string sql = "SP_TraerFuente";
                 fuentes = db.Query<Fuentes>(sql, new { Tema = pTema }).ToList();
             }
             return fuentes;
@@ -21,7 +21,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_CrearUsuario";
-                idUsuario = db.QueryFirstOrDefault(sql, new { NombreUsuario = usuario, Mail = mail, Contraseña = contraseña, FechaCreacion = fechaRegistro });
+                idUsuario = db.Execute(sql, new { NombreUsuario = usuario, Mail = mail, Contraseña = contraseña, FechaCreacion = fechaRegistro });
             }
             return idUsuario;
         }
@@ -30,8 +30,8 @@ namespace KnowlEdge.Models
             List<Usuarios> Usuarios = new List<Usuarios>();
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
-                string sql = "SP_ListarUsuarios";//El parámetro pTema se utiliza directamente en la Base de Datos
-                Usuarios = db.QueryFirstOrDefault(sql).ToList();
+                string sql = "SP_ListarUsuarios";
+                Usuarios = db.Query<Usuarios>(sql).ToList();
             }
             return Usuarios;
         }

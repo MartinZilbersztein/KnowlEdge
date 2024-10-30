@@ -4,12 +4,12 @@
 
 <form action='@Url.Action("CrearCuenta", "Usuario")' method="post">
     <label for="fname">Usuario:</label><br>
-    <input type="input"><br>
+    <input type="text" name="nombreUsuario" autocomplete="off" required><br>
     <label for="lname">Mail:</label><br>
-    <input type="input"><br>
+    <input type="email" name="mail" autocomplete="off" required><br>
     <label for="lname">Contraseña:</label><br>
-    <input type="input"><br>
+    <input type="password" name="contraseña" autocomplete="off" required><br>
     <label for="lname">Confirmar Contraseña:</label><br>
-    <input type="input"><br>
+    <input type="password" autocomplete="off" required><br>
     <button type="submit">Registrarse</button>
 </form>

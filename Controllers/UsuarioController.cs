@@ -1,12 +1,22 @@
 using Microsoft.AspNetCore.Mvc;
+using KnowlEdge.Models;
 
 namespace KnowlEdge.Controllers;
 
 public class UsuarioController : Controller
 {
-    public IActionResult CrearCuenta()
+    public IActionResult CrearCuenta(string nombreUsuario, string mail, string contraseña)
     {
-        return View("Index");
+        Usuarios.CrearCuenta(nombreUsuario, mail, contraseña);
+        return View("Home/Index");
+    }
+    public IActionResult AccederCuenta()
+    {
+        return View("Home/Index");
+    }
+    public IActionResult Registrarse()
+    {
+        return View();
     }
     public IActionResult IniciarSesion()
     {

@@ -19,13 +19,7 @@ public class HomeController : Controller
         ViewBag.listaFuentes = Fuentes.mostrarFuentes();
         return View();
     }
-
     public IActionResult SobreNosotros()
-    {
-        return View();
-    }
-
-    public IActionResult Registrarse()
     {
         return View();
     }
