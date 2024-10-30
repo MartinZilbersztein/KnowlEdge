@@ -3,10 +3,11 @@ namespace KnowlEdge.Models
     public class Debates
     {
         private int IdDebate {get; set;}
-        private string Titulo {get; set;}
+        public string Titulo {get; private set;}
         private int IdCreador {get; set;}
         private DateTime FechaCreacion {get; set;}
         private string Descripcion {get; set;}
+        public string IdImagen{get;set;}
         
         public Debates()
         {
@@ -19,6 +20,10 @@ namespace KnowlEdge.Models
             IdCreador = idcreador;
             FechaCreacion = fechacreacion;
             Descripcion = descripcion;
+        }
+        public static List<Debates> ListarDebates()
+        {
+            return BD.ListarDebates();
         }
 
     }

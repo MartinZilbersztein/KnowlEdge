@@ -35,5 +35,25 @@ namespace KnowlEdge.Models
             }
             return Usuarios;
         }
+        public static List<Debates> ListarDebates()
+        {
+            List<Debates> Debates = new List<Debates>();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_ListarDebates";
+                Debates = db.Query<Debates>(sql).ToList();
+            }
+            return Debates;
+        }
+        public static List<Imagenes> ListarImagenes()
+        {
+            List<Imagenes> Imagenes = new List<Imagenes>();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerImagenXDebates";
+                Imagenes = db.Query<Imagenes>(sql).ToList();
+            }
+            return Imagenes;
+        }
     }
 }
