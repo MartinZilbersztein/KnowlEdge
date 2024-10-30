@@ -22,6 +22,7 @@ public class HomeController : Controller
 
     public IActionResult SobreNosotros()
     {
+        ViewBag.Fuentes = Fuentes.mostrarFuentes();
         return View();
     }
 
