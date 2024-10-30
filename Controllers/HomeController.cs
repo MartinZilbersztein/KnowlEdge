@@ -25,11 +25,6 @@ public class HomeController : Controller
         return View();
     }
 
-    public IActionResult IniciarSesion()
-    {
-        return View();
-    }
-
     public IActionResult Registrarse()
     {
         return View();

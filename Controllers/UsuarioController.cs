@@ -8,4 +8,12 @@ public class UsuarioController : Controller
     {
         return View("Index");
     }
+    public IActionResult IniciarSesion()
+    {
+        return View();
+    }
+    public IActionResult Perfil()
+    {
+        return View();
+    }
 }
