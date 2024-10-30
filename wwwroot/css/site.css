@@ -21,3 +21,17 @@ body {
   margin-bottom: 60px;
 }
 
+/*FUENTES CONFIABLES*/
+.fuentesconfiables{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.fuente{
+  width:30%;
+  margin-left:2%;
+  margin-top:2%;
+  object-fit: contain;
+}
+
+
