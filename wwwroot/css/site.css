@@ -49,7 +49,24 @@ body {
   font-size:300%;
   font-weight:bold;
 }
-
+.cardsfrecuentes{
+  display:flex;
+  justify-content: center;
+}
+.text-bg-dark{
+  width:30%;
+}
+.card-img{
+  width:100%;
+}
+.card-img-overlay{
+  display:flex;
+  align-items: flex-end;
+  padding: 0;
+}
+.card-title{
+  margin-top:80%;
+}
 
 /*FUENTES CONFIABLES*/
 .fuentesconfiables{
