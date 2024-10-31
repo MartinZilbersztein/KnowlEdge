@@ -20,7 +20,19 @@ public class HomeController : Controller
     }
     public IActionResult SobreNosotros()
     {
+        return View();
+    }
+
+    public IActionResult FuentesConfiables(){
         ViewBag.Fuentes = Fuentes.mostrarFuentes();
+        return View();
+    }
+
+    public IActionResult Campanias(){
+        return View();
+    }
+
+    public IActionResult Juegos(){
         return View();
     }
 
