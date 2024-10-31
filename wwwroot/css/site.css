@@ -17,6 +17,16 @@ html {
   min-height: 100%;
 }
 
+@font-face {
+  font-family: 'Rosario';
+  src: url('/Rosario.ttf') format('Truetype');
+}
+
+@font-face {
+  font-family: 'BodoniMT';
+  src: url('/Bodoni-MT.ttf') format('Truetype');
+}
+
 body {
   margin-bottom: 60px;
 }
