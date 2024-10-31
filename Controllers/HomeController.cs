@@ -16,7 +16,7 @@ public class HomeController : Controller
     //Ir a views (sólo ViewBags, sin lógica)
     public IActionResult Index()
     {
-        ViewBag.listaFuentes = Fuentes.mostrarFuentes();
+        
         return View();
     }
     public IActionResult SobreNosotros()
