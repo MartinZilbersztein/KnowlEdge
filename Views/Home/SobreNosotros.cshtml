@@ -2,18 +2,3 @@
     ViewData["Title"] = "Sobre Nosotros";
     int contador = 3;
 }
-
-<h1>Nuestras fuentes confiables</h1>
-<section class="fuentesconfiables">
-    @foreach (Fuentes f in ViewBag.Fuentes)
-    {
-        <img class="fuente" src="@f.Logo">
-    }
-</section>
-
-        <!-- <div>
-            @for (int j = 0; j < contador; j++)
-            {
-                <p></p>
-            }
-        </div> -->

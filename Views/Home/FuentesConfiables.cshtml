@@ -1,3 +1,11 @@
 @{
     ViewData["Title"] = "Fuentes Confiables";
 }
+
+<h1>Nuestras fuentes confiables</h1>
+<section class="fuentesconfiables">
+    @foreach (Fuentes f in ViewBag.Fuentes)
+    {
+        <img class="fuente" src="@f.Logo">
+    }
+</section>

@@ -20,10 +20,22 @@
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Debates" asp-action="Debates">Debates</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Campanias">Campaña</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Juegos">Juegos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="home" asp-action="">Search</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Usuario" asp-action="Perfil">User</a>
                         </li>
                     </ul>
                 </div>
@@ -37,6 +49,24 @@
     </div>
 
     <footer class="border-top footer text-muted">
+        <div class="container">
+            <img src="" alt="Logo">
+            <a href="https://www.youtube.com/"><img src="" alt="Youtube"></a>
+            <a href="https://www.instagram.com/"><img src="" alt="Instagram"></a>
+            <a href="https://twitter.com"><img src="" alt="Twitter"></a>
+
+            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
+            <a class="text-dark" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar Sesión</a>
+            <a class="text-dark" asp-area="" asp-controller="Usuario" asp-action="Registrarse">Registrarse</a>
+            <a class="text-dark" asp-area="" asp-controller="Usuario" asp-action="Perfil">Mi Perfil</a>
+            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="SobreNosotros">Sobre Nosotros</a>
+
+            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Campanias">Campañas</a>
+            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Juegos">Juegos</a>
+            <a class="text-dark" asp-area="" asp-controller="Debate" asp-action="Debates">Debates</a>
+            <a class="text-dark" asp-area="" asp-controller="Feedback" asp-action="Sugerencias">Sugerencias</a>
+            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="FuentesConfiables">Fuentes Confiables</a>
+        </div>
         <div class="container">
             &copy; 2024 - KnowlEdge - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
         </div>

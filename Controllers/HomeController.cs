@@ -16,12 +16,23 @@ public class HomeController : Controller
     //Ir a views (sólo ViewBags, sin lógica)
     public IActionResult Index()
     {
-        
         return View();
     }
     public IActionResult SobreNosotros()
     {
+        return View();
+    }
+
+    public IActionResult FuentesConfiables(){
         ViewBag.Fuentes = Fuentes.mostrarFuentes();
+        return View();
+    }
+
+    public IActionResult Campanias(){
+        return View();
+    }
+
+    public IActionResult Juegos(){
         return View();
     }
 
