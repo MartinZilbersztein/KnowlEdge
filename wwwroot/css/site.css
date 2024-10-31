@@ -21,6 +21,19 @@ body {
   margin-bottom: 60px;
 }
 
+*{
+  border: 1px solid black;
+  margin: 0 auto;
+  padding: 0 auto;
+}
+
+/*INDEX*/
+.tituloIndex{
+  color: #1D4E9D;
+  font-size:500%;
+}
+
+
 /*FUENTES CONFIABLES*/
 .fuentesconfiables{
   display:flex;
