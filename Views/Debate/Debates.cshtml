@@ -2,8 +2,10 @@
     ViewData["Title"] = "Debates";
 }
 
+<h2 class="busquedasfrecuentes">Debates</h2>
+
 @for (int i = 0; i < ViewBag.Debates.Count; i++)
 {
     <p>@ViewBag.Debates[i].Titulo</p>
-    <p>@ViewBag.Imagenes[i].UrlImagen</p>
+    <img src="@ViewBag.Imagenes[i].UrlImagen">
 }

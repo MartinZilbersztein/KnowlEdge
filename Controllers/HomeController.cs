@@ -16,7 +16,6 @@ public class HomeController : Controller
     //Ir a views (sólo ViewBags, sin lógica)
     public IActionResult Index()
     {
-        
         return View();
     }
     public IActionResult SobreNosotros()
