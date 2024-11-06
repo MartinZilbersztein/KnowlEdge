@@ -13,6 +13,10 @@ namespace KnowlEdge.Models
             IdTema = idtema;
             Nombre = nombre;
         }
+        static public List<string> ListarTemas()
+        {
+            return BD.ListarTemas();
+        }
     }
 
 }

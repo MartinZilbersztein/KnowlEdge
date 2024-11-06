@@ -9,10 +9,12 @@ public class DebateController : Controller
     {
         ViewBag.Debates = Models.Debates.ListarDebates();
         ViewBag.Imagenes = Imagenes.ListarImagenes();
+        ViewBag.Temas = Temas.ListarTemas();
         return View();
     }
-    public IActionResult Debate()
+    public IActionResult Debate(int idDebate)
     {
+        ViewBag.Debate = Models.Debates.TraerDebate(idDebate);
         return View();
     }
 }
