@@ -45,6 +45,16 @@ namespace KnowlEdge.Models
             }
             return Debates;
         }
+        public static Usuarios TraerUsuario(string mail)
+        {
+            Usuarios Usuario = new Usuarios();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerUsuario";
+                Usuario = db.QueryFirstOrDefault<Usuarios>(sql, new {@Mail = mail});
+            }
+            return Usuario;
+        }
         public static Debates TraerDebate(int piddebate)
         {
             Debates Debate = new Debates();
