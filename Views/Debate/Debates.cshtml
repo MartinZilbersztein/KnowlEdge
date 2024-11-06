@@ -1,11 +1,21 @@
 @{
     ViewData["Title"] = "Debates";
+    int temaActual = 1;
 }
 
 <h2 class="busquedasfrecuentes">Debates</h2>
 
-@for (int i = 0; i < ViewBag.Debates.Count; i++)
+@foreach (string tema in @ViewBag.Temas)
 {
-    <p>@ViewBag.Debates[i].Titulo</p>
-    <img src="@ViewBag.Imagenes[i].UrlImagen">
+    <section class="debatesTemas" id=@tema>
+        @foreach (Debates d in @ViewBag.Debates)
+        {
+            @if (d.IdTema == temaActual)
+            {
+                <img src="@ViewBag.Imagenes[d.IdImagen-1].UrlImagen">
+                <p>@d.Titulo</p>
+            }
+        }
+    </section>
+    temaActual++;
 }

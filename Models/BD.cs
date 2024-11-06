@@ -55,5 +55,15 @@ namespace KnowlEdge.Models
             }
             return Imagenes;
         }
+        public static List<string> ListarTemas()
+        {
+            List<string> Temas = new List<string>();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerTemas";
+                Temas = db.Query<string>(sql).ToList();
+            }
+            return Temas;
+        }
     }
 }
