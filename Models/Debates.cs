@@ -8,6 +8,7 @@ namespace KnowlEdge.Models
         private DateTime FechaCreacion {get; set;}
         private string Descripcion {get; set;}
         public string IdImagen{get;set;}
+        public int IdTema{get;set;}
         
         public Debates()
         {
