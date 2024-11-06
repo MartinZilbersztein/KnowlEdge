@@ -75,6 +75,25 @@ body {
   color:white;
 }
 
+.contenedor-footer{
+  max-width: 100%;
+  background-color: black;
+  margin-bottom: 0;
+}
+
+.contenedor-footer footer{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contenedor-footer p{
+  color: white !important;
+}
+
+.contenedor-footer a{
+  color: white !important;
+}
+
 /*FUENTES CONFIABLES*/
 .fuentesconfiables{
   display:flex;

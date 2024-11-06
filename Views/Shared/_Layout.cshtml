@@ -48,30 +48,58 @@
             @RenderBody()
         </main>
     </div>
+    <div class="contenedor-footer">
+        <footer class="container row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 mb-0">
+            <div class="col mb-3">
+                <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none">
+                    <svg class="bi me-2" width="40" height="32"><use xlink:href="#bootstrap"></use></svg>
+                </a>
+                <p class="text-body-secondary">&copy; 2024 - KnowlEdge - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a></p>
+            </div>
 
-    <footer class="border-top footer text-muted">
+            <div class="col mb-3">
+
+            </div>
+
+            <div class="col mb-3">
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Home" asp-action="Index" class="nav-link p-0 text-body-secondary">Inicio</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Usuario" asp-action="IniciarSesion" class="nav-link p-0 text-body-secondary">Iniciar Sesión</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Usuario" asp-action="Registrarse" class="nav-link p-0 text-body-secondary">Registrarse</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Usuario" asp-action="Perfil" class="nav-link p-0 text-body-secondary">Mi Perfil</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Home" asp-action="SobreNosotros" class="nav-link p-0 text-body-secondary">Sobre Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="col mb-3">
+            </div>
+
+            <div class="col mb-3">
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Home" asp-action="Campanias" class="nav-link p-0 text-body-secondary">Campañas</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Home" asp-action="Juegos" class="nav-link p-0 text-body-secondary">Juegos</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Debate" asp-action="Debates" class="nav-link p-0 text-body-secondary">Debates</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Feedback" asp-action="Sugerencias" class="nav-link p-0 text-body-secondary">Sugerencias</a></li>
+                    <li class="nav-item mb-2"><a asp-area="" asp-controller="Home" asp-action="FuentesConfiables" class="nav-link p-0 text-body-secondary">Fuentes Confiables</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+    <!--footer class="border-top footer text-muted">
         <div class="container">
             <img src="" alt="Logo">
             <a href="https://www.youtube.com/"><img src="" alt="Youtube"></a>
             <a href="https://www.instagram.com/"><img src="" alt="Instagram"></a>
             <a href="https://twitter.com"><img src="" alt="Twitter"></a>
 
-            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
-            <a class="text-dark" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar Sesión</a>
-            <a class="text-dark" asp-area="" asp-controller="Usuario" asp-action="Registrarse">Registrarse</a>
-            <a class="text-dark" asp-area="" asp-controller="Usuario" asp-action="Perfil">Mi Perfil</a>
-            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="SobreNosotros">Sobre Nosotros</a>
+            
 
-            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Campanias">Campañas</a>
-            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Juegos">Juegos</a>
-            <a class="text-dark" asp-area="" asp-controller="Debate" asp-action="Debates">Debates</a>
-            <a class="text-dark" asp-area="" asp-controller="Feedback" asp-action="Sugerencias">Sugerencias</a>
-            <a class="text-dark" asp-area="" asp-controller="Home" asp-action="FuentesConfiables">Fuentes Confiables</a>
+            
         </div>
         <div class="container">
             &copy; 2024 - KnowlEdge - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
         </div>
-    </footer>
+    </footer-->
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
