@@ -2,7 +2,7 @@ namespace KnowlEdge.Models
 {
     public class Debates
     {
-        private int IdDebate {get; set;}
+        public int IdDebate {get; private set;}
         public string Titulo {get; private set;}
         private int IdCreador {get; set;}
         private DateTime FechaCreacion {get; set;}
@@ -26,6 +26,10 @@ namespace KnowlEdge.Models
         public static List<Debates> ListarDebates()
         {
             return BD.ListarDebates();
+        }
+        public static Debates TraerDebate(int idDebate)
+        {
+            return BD.TraerDebate(idDebate);
         }
 
     }

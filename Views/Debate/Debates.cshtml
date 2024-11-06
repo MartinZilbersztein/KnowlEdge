@@ -12,7 +12,7 @@
         {
             @if (d.IdTema == temaActual)
             {
-                <img src="@ViewBag.Imagenes[d.IdImagen-1].UrlImagen">
+                <a asp-controller="Debate" asp-action="Debate" asp-route-idDebate="@d.IdDebate"><img src="@ViewBag.Imagenes[d.IdImagen-1].UrlImagen"></a>
                 <p>@d.Titulo</p>
             }
         }

@@ -45,6 +45,16 @@ namespace KnowlEdge.Models
             }
             return Debates;
         }
+        public static Debates TraerDebate(int piddebate)
+        {
+            Debates Debate = new Debates();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerDebate";
+                Debate = db.QueryFirstOrDefault<Debates>(sql, new {idDebate = @piddebate});
+            }
+            return Debate;
+        }
         public static List<Imagenes> ListarImagenes()
         {
             List<Imagenes> Imagenes = new List<Imagenes>();
