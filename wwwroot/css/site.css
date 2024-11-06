@@ -41,11 +41,35 @@ body {
   padding: 0 auto;
 }
 
+/*SHARED*/
+.contenedor-footer{
+  max-width: 100%;
+  background-color: black;
+}
+
+.contenedor-footer footer{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contenedor-footer p{
+  color: white !important;
+}
+
+.contenedor-footer a{
+  color: white !important;
+}
+
+.alinear-derecha{
+  text-align: right !important;
+}
+
 /*INDEX*/
 .tituloIndex{
   color: #1D4E9D;
   font-size:500%;
   font-family:'Rosario';
+  font-weight: bold;
 }
 .busquedasfrecuentes{
   color: #1D4E9D;
@@ -73,25 +97,6 @@ body {
 .card-title{
   margin-top:80%;
   color:white;
-}
-
-.contenedor-footer{
-  max-width: 100%;
-  background-color: black;
-  margin-bottom: 0;
-}
-
-.contenedor-footer footer{
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.contenedor-footer p{
-  color: white !important;
-}
-
-.contenedor-footer a{
-  color: white !important;
 }
 
 /*FUENTES CONFIABLES*/
