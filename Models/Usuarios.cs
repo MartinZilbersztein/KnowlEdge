@@ -34,9 +34,16 @@ namespace KnowlEdge.Models
             usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, null);
             Sesion.IniciarSesion(usuario);
         }
-        public static void AccederCuenta()
+        public static bool AccederCuenta(string mail, string contraseña)
         {
             //Falta comprobar que el mail esté registrado y que la contraseña sea correcta
+            bool exito;
+            Usuarios usuario;
+
+            usuario = BD.TraerUsuario(mail);
+            exito = usuario != null && contraseña == usuario.Contraseña;
+            if (exito) Sesion.IniciarSesion(usuario);
+            return exito;
         }
     }
 }

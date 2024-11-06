@@ -2,10 +2,10 @@
     ViewData["Title"] = "Iniciar Sesión";
 }
 
-<form action='@Url.Action("IniciarSesion", "Usuario")' method="post">
-    <label for="fname">Usuario:</label><br>
-    <input type="input"><br>
+<form action='@Url.Action("AccederCuenta", "Usuario")' method="post">
+    <label for="fname">Correo Electrónico:</label><br>
+    <input type="email" name="mail"><br>
     <label for="lname">Contraseña:</label><br>
-    <input type="input"><br>
+    <input type="password" name="contraseña"><br>
     <button type="submit">Iniciar Sesión</button>
 </form>
