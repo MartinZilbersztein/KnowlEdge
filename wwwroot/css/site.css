@@ -127,6 +127,25 @@ body {
 /*CARDS DEBATES*/
 
 
+/*DEBATE CUSTOM*/
+.izquierdaDebate{
+  display:flex;
+  flex-direction:column;
+  justify-content: flex-start;
+}
+.bodoni{
+  font-family: Rosario;
+}
+.imagenDebate{
+  width:70%;
+  border-radius:7px;
+}
+.derechaTexto{
+  display:flex;
+  flex-flow: column;
+  align-items:flex-end;
+}
+
 
 
 
