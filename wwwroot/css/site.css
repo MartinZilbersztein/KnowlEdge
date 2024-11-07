@@ -37,7 +37,7 @@ body {
 
 *{
   border: 1px solid black;
-  padding: 0 auto;
+  padding: 0;
   margin: 0;
 }
 
@@ -116,6 +116,9 @@ body {
 
 
 /*DEBATE CUSTOM*/
+.debate{
+  display:flex;
+}
 .izquierdaDebate{
   display:flex;
   flex-direction:column;
@@ -130,6 +133,8 @@ body {
 }
 .derechaTexto{
   display:flex;
+  height:auto;
+  overflow:visible;
   flex-flow: column;
   align-items:flex-end;
 }
