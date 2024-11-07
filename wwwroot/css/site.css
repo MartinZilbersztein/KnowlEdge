@@ -94,7 +94,8 @@ body {
 }
 .cardsfrecuentes{
   display:flex;
-  justify-content: center;
+  align-content: center;
+
 }
 .text-bg{
   width:30%;
@@ -102,6 +103,7 @@ body {
 }
 .card-img{
   width:100%;
+  border-radius: 7px;
 }
 .card-img-overlay{
   display:flex;
