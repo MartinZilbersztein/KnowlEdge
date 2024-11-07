@@ -36,8 +36,7 @@ body {
 }
 
 *{
-
-  margin: 0 auto;
+  margin: 0;
   padding: 0 auto;
 }
 
@@ -79,7 +78,8 @@ body {
 }
 .cardsfrecuentes{
   display:flex;
-  justify-content: center;
+  align-content: center;
+
 }
 .text-bg{
   width:30%;
@@ -87,6 +87,7 @@ body {
 }
 .card-img{
   width:100%;
+  border-radius: 7px;
 }
 .card-img-overlay{
   display:flex;
