@@ -1,4 +1,5 @@
 html {
+  height: 100%;
   font-size: 14px;
 }
 
@@ -22,15 +23,6 @@ html {
   src: url('/Rosario.ttf') format('Truetype');
 }
 
-@font-face {
-  font-family: 'BodoniMT';
-  src: url('/Bodoni-MT.ttf') format('Truetype');
-}
-
-.logo{
-  width: 20%;
-}
-
 body {
   margin-bottom: 60px;
 }
@@ -39,9 +31,13 @@ body {
   border: 1px solid black;
   padding: 0;
   margin: 0;
+  font-family: 'Rosario';
 }
 
-/*SHARED*/
+/*LAYOUT*/
+.logo{
+  width: 20%;
+}
 .contenedor-footer{
   max-width: 100%;
   background-color: black;
@@ -61,7 +57,26 @@ body {
 }
 
 .alinear-derecha{
-  text-align: right !important;
+  text-align: right;
+}
+
+.contenedor-imagenes-footer{
+  display: flex;
+  justify-content: center;
+  height: 7vw;
+  background-color: white;
+  border-radius: 7px;
+  box-shadow: inset 0 0 4px black;
+}
+
+.imagenes-footer{
+  width: 7vw;
+  height: auto;
+}
+
+.redes-sociales-footer{
+  height: 3vw;
+  background-color: white;
 }
 
 /*INDEX*/

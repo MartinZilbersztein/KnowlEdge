@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html lang="en" id = "tema">
+<html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -37,7 +37,6 @@
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-controller="Usuario" asp-action="Perfil">User</a>
                         </li>
-                        <button type="button" class="btn site-theme"><img src="/images/luna.png" alt="Tema" id="themeSelector"></button>
                     </ul>
                 </div>
             </div>
@@ -51,15 +50,16 @@
     <div class="contenedor-footer">
         <footer class="container row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 mb-0">
             <div class="col mb-3">
-                <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none">
-                    <svg class="bi me-2" width="40" height="32"><use xlink:href="#bootstrap"></use></svg>
+                <a asp-area="" asp-controller="Home" asp-action="Index" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none contenedor-imagenes-footer">
+                    <img src="/images/Logo.jpg" class="imagenes-footer">
                 </a>
+                <div class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none redes-sociales-footer">
+
+                </div>
                 <p class="text-body-secondary">&copy; 2024 - KnowlEdge - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a></p>
             </div>
 
-            <div class="col mb-3">
-
-            </div>
+            <div class="col mb-3"></div>
 
             <div class="col mb-3">
                 <ul class="nav flex-column">
@@ -71,8 +71,7 @@
                 </ul>
             </div>
 
-            <div class="col mb-3">
-            </div>
+            <div class="col mb-3"></div>
 
             <div class="col mb-3">
                 <ul class="nav flex-column">
