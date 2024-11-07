@@ -36,9 +36,9 @@ body {
 }
 
 *{
-
-  margin: 0 auto;
+  border: 1px solid black;
   padding: 0 auto;
+  margin: 0;
 }
 
 /*SHARED*/
@@ -114,6 +114,25 @@ body {
 
 /*CARDS DEBATES*/
 
+
+/*DEBATE CUSTOM*/
+.izquierdaDebate{
+  display:flex;
+  flex-direction:column;
+  justify-content: flex-start;
+}
+.bodoni{
+  font-family: Rosario;
+}
+.imagenDebate{
+  width:70%;
+  border-radius:7px;
+}
+.derechaTexto{
+  display:flex;
+  flex-flow: column;
+  align-items:flex-end;
+}
 
 
 
