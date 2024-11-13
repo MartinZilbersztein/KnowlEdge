@@ -28,7 +28,7 @@ body {
 }
 
 *{
-  border: 1px solid black;
+  /* border: 1px solid black; */
   padding: 0;
   margin: 0;
   font-family: 'Rosario';
@@ -154,6 +154,18 @@ body {
   overflow:visible;
   flex-flow: column;
   align-items:flex-end;
+}
+
+/*SOBRE NOSOTROS*/
+.contenedorImagen{ /*IMAGEN*/
+  width:100%;
+}
+.contenedorPersona{/*CONTENEDOR PERSONA*/
+  display:flex;
+}
+.contenedorTexto{
+  align-self: center;
+  margin-left:1%;
 }
 
 
