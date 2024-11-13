@@ -76,7 +76,12 @@ body {
 
 .redes-sociales-footer{
   height: 3vw;
-  background-color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.imagenes-redes-sociales{
+  height: 3vw;
 }
 
 /*INDEX*/
