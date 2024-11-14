@@ -38,5 +38,4 @@ namespace KnowlEdge.Models
             BD.CrearDebate(Sesion.UsuarioActual.IdUsuario, nombre, descripcion, foto, idTema, DateTime.Today);
         }
     }
-
 }

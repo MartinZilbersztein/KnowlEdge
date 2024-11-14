@@ -110,6 +110,16 @@ namespace KnowlEdge.Models
             return Temas;
         }
 
+        //COMENTARIOS
+        public static void InsertarComentario(int idDebate, int idUsuario, string contenido, int? idPrevio, int nivelNesteado)
+        {
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_InsertarComentarioDebate";
+                db.Execute(sql, new {IdDebate = idDebate, IdUsuario = idUsuario, Contenido = contenido, IdPrevio = idPrevio, NivelNesteado = nivelNesteado});
+            }
+        }
+
         //SUGERENCIAS
         public static void CrearSugerencia(int idUsuario, string tituloSugerencia, string contenidoSugerencia)
         {

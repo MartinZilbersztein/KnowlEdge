@@ -18,6 +18,10 @@ namespace KnowlEdge.Models
             IdUsuario = idusuario;
             Contenido = contenido;    
         }
+        public void InsertarComentario(int idDebate, string contenido, int? idPrevio, int nivelNesteado)
+        {
+            BD.InsertarComentario(idDebate, Sesion.UsuarioActual.IdUsuario, contenido, idPrevio, nivelNesteado);
+        }
     }
 
 }
