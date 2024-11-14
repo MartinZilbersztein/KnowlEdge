@@ -2,13 +2,13 @@ namespace KnowlEdge.Models
 {
     public class Usuarios
     {
-        private int IdUsuario{get;set;}
-        private string NombreUsuario{get;set;}
-        private string? Apodo{get;set;}
-        private string Mail{get;set;}
-        private string Contraseña{get;set;}
-        private DateTime FechaRegistro{get;set;}
-        private string? Foto{get;set;}
+        public int IdUsuario{get;private set;}
+        public string NombreUsuario{get;private set;}
+        public string? Apodo{get;private set;}
+        public string Mail{get;private set;}
+        public string Contraseña{get;private set;}
+        public DateTime FechaRegistro{get;private set;}
+        public string? Foto{get;private set;}
 
         public Usuarios()
         {
@@ -36,7 +36,6 @@ namespace KnowlEdge.Models
         }
         public static bool AccederCuenta(string mail, string contraseña)
         {
-            //Falta comprobar que el mail esté registrado y que la contraseña sea correcta
             bool exito;
             Usuarios usuario;
 

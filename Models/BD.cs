@@ -5,6 +5,8 @@ namespace KnowlEdge.Models
     public static class BD
     {
         private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-24;DataBase='Knowl Edge';Trusted_Connection=true;";
+
+        //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {
             List<Fuentes> fuentes = new List<Fuentes>();
@@ -15,6 +17,8 @@ namespace KnowlEdge.Models
             }
             return fuentes;
         }
+
+        //USUARIO
         public static int CrearUsuario(string usuario, string mail, string contraseña, DateTime fechaRegistro)
         {
             int idUsuario;
@@ -35,16 +39,6 @@ namespace KnowlEdge.Models
             }
             return Usuarios;
         }
-        public static List<Debates> ListarDebates()
-        {
-            List<Debates> Debates = new List<Debates>();
-            using (SqlConnection db = new SqlConnection(_connectionString))
-            {
-                string sql = "SP_ListarDebates";
-                Debates = db.Query<Debates>(sql).ToList();
-            }
-            return Debates;
-        }
         public static Usuarios TraerUsuario(string mail)
         {
             Usuarios Usuario = new Usuarios();
@@ -54,6 +48,18 @@ namespace KnowlEdge.Models
                 Usuario = db.QueryFirstOrDefault<Usuarios>(sql, new {@Mail = mail});
             }
             return Usuario;
+        }
+
+        //DEBATES
+        public static List<Debates> ListarDebates()
+        {
+            List<Debates> Debates = new List<Debates>();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_ListarDebates";
+                Debates = db.Query<Debates>(sql).ToList();
+            }
+            return Debates;
         }
         public static Debates TraerDebate(int piddebate)
         {
@@ -94,6 +100,16 @@ namespace KnowlEdge.Models
                 Temas = db.Query<string>(sql).ToList();
             }
             return Temas;
+        }
+
+        //SUGERENCIAS
+        public static void CrearSugerencia(int idUsuario, string tituloSugerencia, string contenidoSugerencia)
+        {
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_InsertarSugerencia";
+                db.Execute(sql, new {IdUsuario = idUsuario, tituloSugerencia = tituloSugerencia, ContenidoSugerencia = contenidoSugerencia});
+            }
         }
     }
 }
