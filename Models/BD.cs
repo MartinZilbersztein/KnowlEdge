@@ -51,6 +51,14 @@ namespace KnowlEdge.Models
         }
 
         //DEBATES
+        public static void CrearDebate(int idUsuario, string nombre, string descripcion, string? foto, int idTema, DateTime fechaCreacion)
+        {
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_CrearDebate";
+                db.Execute(sql, new{IdCreador = idUsuario, Nombre = nombre, Descripcion = descripcion, Foto = foto, IdTema = idTema, FechaCreacion = fechaCreacion});
+            }
+        }
         public static List<Debates> ListarDebates()
         {
             List<Debates> Debates = new List<Debates>();

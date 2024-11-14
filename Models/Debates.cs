@@ -9,12 +9,13 @@ namespace KnowlEdge.Models
         private string Descripcion {get; set;}
         public int IdImagen{get;set;}
         public int IdTema{get;set;}
+        public int Likes{get;set;}
         
         public Debates()
         {
             
         }
-        public Debates(int iddebate, string titulo, int idcreador, DateTime fechacreacion, string descripcion, int idtema)
+        public Debates(int iddebate, string titulo, int idcreador, DateTime fechacreacion, string descripcion, int idtema, int likes)
         {
             IdDebate = iddebate;
             Titulo = titulo;
@@ -22,6 +23,7 @@ namespace KnowlEdge.Models
             FechaCreacion = fechacreacion;
             Descripcion = descripcion;
             IdTema = idtema;
+            Likes = likes;
         }
         public static List<Debates> ListarDebates()
         {
@@ -31,7 +33,10 @@ namespace KnowlEdge.Models
         {
             return BD.TraerDebate(idDebate);
         }
-
+        public static void CrearDebate(string nombre, string descripcion, string? foto, int idTema) //Recibe la ID porque en la view se pone un selector y el value es IdTema
+        {
+            BD.CrearDebate(Sesion.UsuarioActual.IdUsuario, nombre, descripcion, foto, idTema, DateTime.Today);
+        }
     }
 
 }
