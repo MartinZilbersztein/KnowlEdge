@@ -3,10 +3,14 @@
 }
 
 <div class="grafico">
-     <div class="sombra"></div>
-     <div id="porcion1" class="recorte"><div class="quesito" data-rel="Si"></div></div>
-     <div id="porcion2" class="recorte"><div class="quesito" data-rel="No"></div></div>
-     </div>
+    <div class="sombra"></div>
+    <div id="porcion1" class="recorte">
+        <div class="quesito" data-rel="Si"></div>
+    </div>
+    <div id="porcion2" class="recorte">
+        <div class="quesito" data-rel="No"></div>
+    </div>
+    </div>
 </div>
 
 <style>
@@ -55,11 +59,11 @@
 }
 #porcion2 {
     transform: rotate(0deg);
-     }
+    }
 #porcion2 .quesito {
     background-color: rgba(255,255,0,.7);
     transform: rotate(120deg);
-     }
+    }
 #porcion1 .quesito:after {
     content: attr(data-rel);
     left: 25%;
