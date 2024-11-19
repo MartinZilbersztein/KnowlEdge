@@ -319,9 +319,9 @@ header, footer, main{
 
   --column-width: 80px;
 
-  --gutter-width: 16px;
+  --gutter-width: 24px;
 
-  --container-max-width: 1200px;
+  --container-max-width: 1920px;
 
   --container-padding: 16px;
 
@@ -329,55 +329,31 @@ header, footer, main{
 
 
 .container-header {
-
   display: grid;
-
+  position: relative;
   grid-template-columns: repeat(var(--columns), 1fr);
-
   gap: var(--gutter-width);
-
-  max-width: var(--container-max-width);
-
-  margin: 0 auto;
-
   padding: var(--container-padding);
-
+  margin: 0 auto;
   align-items: center;
-
+  background-color:blue;
 }
-
-
 
 .container-header .logo {
-
-  grid-column: span 2;
-
+  grid-column: span 2;  
 }
-
-
 
 .container-header .logo .icono {
-
   width: 40px;
-
   height: 40px;
-
   background-color: #333;
-
   border-radius: 4px;
-
 }
 
-
-
 .container-header .menu {
-
   display: flex;
-
   gap: var(--gutter-width);
-
   grid-column: span 4;
-
 }
 
 
@@ -405,18 +381,14 @@ header, footer, main{
 .container-header .search-login {
 
   display: flex;
-
   align-items: center;
-
   gap: var(--gutter-width);
-
   grid-column: span 6;
-
 }
 
 
 
-.container-header .search-bar {
+.container-header .search-bar{
 
   display: flex;
 
@@ -428,6 +400,9 @@ header, footer, main{
 
   width: 436px; /* Ajustado según diseño */
 
+}
+.container-header .search-bar .input{
+  border-radius: 7px;
 }
 
 
