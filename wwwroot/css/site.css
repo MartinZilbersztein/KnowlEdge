@@ -223,7 +223,7 @@ header, footer, main{
   align-items: center;
   height: 75vh;
   box-sizing: border-box;
-  clip-path: polygon(0% 0%, 100% 0%, 100% 95%, 0% 100%);
+  clip-path: polygon(0% 0%, 100% 0%, 100% 85%, 0% 100%);
 }
 
 .left-section {
@@ -273,6 +273,7 @@ header, footer, main{
   display: flex;
   flex-direction: column;
   gap: 20px;
+  align-items: center;
 }
 
 .feature {
@@ -282,16 +283,16 @@ header, footer, main{
 }
 
 .icon-placeholder {
-  width: 40px;
-  height: 40px;
+  width: 9vh;
+  height: 9vh;
   background-color: white;
   border-radius: 50%;
   opacity: 0.7;
 }
 
-.feature p {
+.feature-p {
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 1.3rem;
 }
 
 /* Responsividad */
