@@ -229,7 +229,7 @@ header, footer, main{
 .left-section {
   flex: 1;
   padding-right: 30px;
-  padding: var(--container-padding);
+  padding: 10vw;
 }
 
 .left-section h1 {
