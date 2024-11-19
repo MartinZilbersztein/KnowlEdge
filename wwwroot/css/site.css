@@ -206,19 +206,25 @@ header, footer, main{
 .index-body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #000649;
+  background-color: white;
   color: white;
 }
 
 .container-main {
   display: flex;
   justify-content: space-between;
+  background-color: #000649;
   padding: 50px;
-  max-width: 1200px;
-  margin: 0 auto;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
   align-items: center;
-  height: 100vh;
+  height: 75vh;
   box-sizing: border-box;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 95%, 0% 100%);
 }
 
 .left-section {
@@ -304,10 +310,3 @@ header, footer, main{
       margin-top: 30px;
   }
 }
-
-
-
-
-
-
-
