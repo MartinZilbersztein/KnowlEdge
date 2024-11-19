@@ -39,7 +39,6 @@ header, footer, main{
 }
 .botonPrincipal{
   background-color: #1D4E9D;
-  font-family: 'Rosario';
   color:white;
   width:10%;
   height:100%;
@@ -266,7 +265,7 @@ header, footer, main{
 
 .secondary-btn {
   background-color: white;
-  color: #3164E3;
+  color: #000649;
 }
 
 .right-section {
@@ -310,3 +309,179 @@ header, footer, main{
       margin-top: 30px;
   }
 }
+
+
+/*HEADER REDISEÑADO*/
+:root {
+
+  --columns: 12;
+
+  --column-width: 80px;
+
+  --gutter-width: 16px;
+
+  --container-max-width: 1200px;
+
+  --container-padding: 16px;
+
+}
+
+
+.container-header {
+
+  display: grid;
+
+  grid-template-columns: repeat(var(--columns), 1fr);
+
+  gap: var(--gutter-width);
+
+  max-width: var(--container-max-width);
+
+  margin: 0 auto;
+
+  padding: var(--container-padding);
+
+  align-items: center;
+
+}
+
+
+
+.container-header .logo {
+
+  grid-column: span 2;
+
+}
+
+
+
+.container-header .logo .icono {
+
+  width: 40px;
+
+  height: 40px;
+
+  background-color: #333;
+
+  border-radius: 4px;
+
+}
+
+
+
+.container-header .menu {
+
+  display: flex;
+
+  gap: var(--gutter-width);
+
+  grid-column: span 4;
+
+}
+
+
+
+.container-header .menu a {
+
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 16px;
+
+}
+
+
+
+.container-header .menu a:hover {
+
+  text-decoration: underline;
+
+}
+
+
+
+.container-header .search-login {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: var(--gutter-width);
+
+  grid-column: span 6;
+
+}
+
+
+
+.container-header .search-bar {
+
+  display: flex;
+
+  align-items: center;
+
+  background-color: white;
+
+  border-radius: 4px;
+
+  width: 436px; /* Ajustado según diseño */
+
+}
+
+
+
+.container-header .search-bar input {
+
+  flex-grow: 1;
+
+  border: none;
+
+  padding: 8px;
+
+  outline: none;
+
+}
+
+
+
+.container-header .search-bar button {
+
+  background: none;
+
+  border: none;
+
+  padding: 8px;
+
+  cursor: pointer;
+
+}
+
+
+
+.container-header .login {
+
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 16px;
+
+  margin-left: 24px; /* Ajuste de separación del buscador */
+
+}
+
+
+
+.container-header .login:hover {
+
+  text-decoration: underline;
+
+}
+
+
+
+
+
+
+
