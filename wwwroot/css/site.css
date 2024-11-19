@@ -223,7 +223,7 @@ header, footer, main{
   align-items: center;
   height: 75vh;
   box-sizing: border-box;
-  clip-path: polygon(0% 0%, 100% 0%, 100% 85%, 0% 100%);
+  clip-path: polygon(0% 0%, 100% 0%, 100% 88%, 0% 100%);
 }
 
 .left-section {
