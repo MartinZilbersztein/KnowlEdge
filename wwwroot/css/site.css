@@ -203,14 +203,14 @@ header, footer, main{
 
 /*INDEX REMODELADO*/
 /* styles.css */
-body {
+.index-body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: #000649;
   color: white;
 }
 
-.container {
+.container-main {
   display: flex;
   justify-content: space-between;
   padding: 50px;
@@ -291,7 +291,7 @@ body {
 
 /* Responsividad */
 @media (max-width: 768px) {
-  .container {
+  .container-main {
       flex-direction: column;
       text-align: center;
   }
