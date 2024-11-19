@@ -39,7 +39,6 @@ header, footer, main{
 }
 .botonPrincipal{
   background-color: #1D4E9D;
-  font-family: 'Rosario';
   color:white;
   width:10%;
   height:100%;
@@ -307,47 +306,76 @@ header, footer, main{
 
 
 /*HEADER REDISEÑADO*/
-header {
+:root {
 
-  display: flex;
+  --columns: 12;
+
+  --column-width: 80px;
+
+  --gutter-width: 16px;
+
+  --container-max-width: 1200px;
+
+  --container-padding: 16px;
+
+}
+
+
+.container-header {
+
+  display: grid;
+
+  grid-template-columns: repeat(var(--columns), 1fr);
+
+  gap: var(--gutter-width);
+
+  max-width: var(--container-max-width);
+
+  margin: 0 auto;
+
+  padding: var(--container-padding);
 
   align-items: center;
-
-  justify-content: space-between;
-
-  background-color: #001a4d; /* Cambia el color si es necesario */
-
-  padding: 10px 20px;
 
 }
 
 
 
-.logo .icono {
+.container-header .logo {
+
+  grid-column: span 2;
+
+}
+
+
+
+.container-header .logo .icono {
 
   width: 40px;
 
   height: 40px;
 
-  background-color: #333; /* Espacio reservado para el ícono */
+  background-color: #333;
 
-  border-radius: 5px;
+  border-radius: 4px;
 
 }
 
 
 
-.menu {
+.container-header .menu {
 
   display: flex;
 
-  gap: 20px;
+  gap: var(--gutter-width);
+
+  grid-column: span 4;
 
 }
 
 
 
-.menu a {
+.container-header .menu a {
 
   color: white;
 
@@ -359,7 +387,7 @@ header {
 
 
 
-.menu a:hover {
+.container-header .menu a:hover {
 
   text-decoration: underline;
 
@@ -367,19 +395,21 @@ header {
 
 
 
-.search-login {
+.container-header .search-login {
 
   display: flex;
 
   align-items: center;
 
-  gap: 20px;
+  gap: var(--gutter-width);
+
+  grid-column: span 6;
 
 }
 
 
 
-.search-bar {
+.container-header .search-bar {
 
   display: flex;
 
@@ -387,19 +417,21 @@ header {
 
   background-color: white;
 
-  border-radius: 5px;
+  border-radius: 4px;
 
-  overflow: hidden;
+  width: 436px; /* Ajustado según diseño */
 
 }
 
 
 
-.search-bar input {
+.container-header .search-bar input {
+
+  flex-grow: 1;
 
   border: none;
 
-  padding: 5px;
+  padding: 8px;
 
   outline: none;
 
@@ -407,13 +439,13 @@ header {
 
 
 
-.search-bar button {
-
-  border: none;
+.container-header .search-bar button {
 
   background: none;
 
-  padding: 5px;
+  border: none;
+
+  padding: 8px;
 
   cursor: pointer;
 
@@ -421,13 +453,21 @@ header {
 
 
 
-.login {
+.container-header .login {
+
   color: white;
+
   text-decoration: none;
+
   font-size: 16px;
+
+  margin-left: 24px; /* Ajuste de separación del buscador */
+
 }
 
-.login:hover {
+
+
+.container-header .login:hover {
 
   text-decoration: underline;
 
