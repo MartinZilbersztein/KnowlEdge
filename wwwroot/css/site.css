@@ -260,7 +260,7 @@ body {
 
 .secondary-btn {
   background-color: white;
-  color: #3164E3;
+  color: #000649;
 }
 
 .right-section {
@@ -303,6 +303,134 @@ body {
   .right-section {
       margin-top: 30px;
   }
+}
+
+
+/*HEADER REDISEÑADO*/
+header {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  background-color: #001a4d; /* Cambia el color si es necesario */
+
+  padding: 10px 20px;
+
+}
+
+
+
+.logo .icono {
+
+  width: 40px;
+
+  height: 40px;
+
+  background-color: #333; /* Espacio reservado para el ícono */
+
+  border-radius: 5px;
+
+}
+
+
+
+.menu {
+
+  display: flex;
+
+  gap: 20px;
+
+}
+
+
+
+.menu a {
+
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 16px;
+
+}
+
+
+
+.menu a:hover {
+
+  text-decoration: underline;
+
+}
+
+
+
+.search-login {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+}
+
+
+
+.search-bar {
+
+  display: flex;
+
+  align-items: center;
+
+  background-color: white;
+
+  border-radius: 5px;
+
+  overflow: hidden;
+
+}
+
+
+
+.search-bar input {
+
+  border: none;
+
+  padding: 5px;
+
+  outline: none;
+
+}
+
+
+
+.search-bar button {
+
+  border: none;
+
+  background: none;
+
+  padding: 5px;
+
+  cursor: pointer;
+
+}
+
+
+
+.login {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.login:hover {
+
+  text-decoration: underline;
+
 }
 
 
