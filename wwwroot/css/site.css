@@ -203,7 +203,7 @@ header, footer, main{
 
 /*INDEX REMODELADO*/
 /* styles.css */
-.index-body {
+.inicio {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: white;
@@ -227,18 +227,18 @@ header, footer, main{
 }
 
 .left-section {
-  flex: 1;
+  flex: 1;/*Limita el contenedor del mismo. Si no estuviera, utilizaría un width de 100%*/
   padding-right: 30px;
-  padding: 10vw;
+  padding: 10vw;/*Lo mueve para la derecha, dependiendo del número*/
+}
+.left-section .titulo1{
+  line-height:2;
+}
+.left-section .titulo2 {
+  line-height: 0.65;/*Establece la altura del contenedor del texto con respecto a todo lo que está encima y abajo*/
+  color:#3280FF;
 }
 
-.left-section h1 {
-  font-size: 2.5rem;
-  line-height: 1.4;
-}
-.titulo2{
-  color:#3280FF;;
-}
 
 .left-section h1 span {
   color: #3280FF; /* Ajusta este color si lo necesitas */
@@ -318,19 +318,12 @@ header, footer, main{
 
 /*HEADER REDISEÑADO*/
 :root {
-
   --columns: 12;
-
   --column-width: 80px;
-
-  --gutter-width: 24px;
-
+  --gutter-width: 30px;
   --container-max-width: 1920px;
-
   --container-padding: 16px;
-
 }
-
 
 .container-header {
   display: grid;
@@ -356,31 +349,24 @@ header, footer, main{
 .container-header .menu {
   display: flex;
   gap: var(--gutter-width);
-  justify-content: space-around;
-  grid-column: span 4;
+  grid-column: span 3;
+  margin-left:3%;
 }
 
 
 
 .container-header .menu a {
-
   color: white;
-
   text-decoration: none;
-
   font-size: 16px;
-
+  margin-left:5%;
 }
-
-
 
 .container-header .menu a:hover {
 
   text-decoration: underline;
 
 }
-
-
 
 .container-header .search-login {
 
@@ -393,17 +379,12 @@ header, footer, main{
 
 
 .container-header .search-bar{
-
   display: flex;
-
   align-items: center;
-
   background-color: white;
-
-  border-radius: 4px;
-
-  width: 436px; /* Ajustado según diseño */
-
+  border-radius: 7px;
+  width: 27vw; /* El ancho del buscador */
+  margin-left:3%;
 }
 .container-header .search-bar .input{
   border-radius: 7px;
@@ -412,49 +393,33 @@ header, footer, main{
 
 
 .container-header .search-bar input {
-
   flex-grow: 1;
-
   border: none;
-
   padding: 8px;
-
   outline: none;
-
 }
 
 
 
 .container-header .search-bar button {
-
   background: none;
-
   border: none;
-
   padding: 8px;
-
   cursor: pointer;
-
 }
 
 
 
 .container-header .login {
-
   color: white;
-
   text-decoration: none;
-
   font-size: 16px;
-
-  margin-left: 24px; /* Ajuste de separación del buscador */
-
+  margin-left: 13%; /* Ajuste de separación del buscador */
 }
 
 
 
 .container-header .login:hover {
-
   text-decoration: underline;
 
 }
