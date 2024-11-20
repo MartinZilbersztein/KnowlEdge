@@ -44,57 +44,25 @@ header, footer, main{
   height:100%;
   border-radius:7px;
 }
-
-/*LAYOUT*/
-.logo{
-  width: 20%;
-  background-color: white;
-}
-.contenedor-footer{
-  max-width: 100%;
-  background-color: black;
+a{
+  text-decoration: none;
+  color: white;
 }
 
-.contenedor-footer footer{
-  margin-left: auto;
-  margin-right: auto;
+/*GRILLA*/
+:root {
+  --columns: 12;
+  --column-width: 80px;
+  --gutter-width: 30px;
+  --container-max-width: 1920px;
+  --container-padding: 16px;
 }
 
-.contenedor-footer p{
+/*FOOTER (esto se debería quedar en el site porque si no el color del texto del footer cambia*/
+.contenedor-footer ul li a{
   color: white !important;
 }
 
-.contenedor-footer a{
-  color: white !important;
-}
-
-.alinear-derecha{
-  text-align: right;
-}
-
-.contenedor-imagenes-footer{
-  display: flex;
-  justify-content: center;
-  height: 7vw;
-  background-color: white;
-  border-radius: 7px;
-  box-shadow: inset 0 0 4px black;
-}
-
-.imagenes-footer{
-  width: 7vw;
-  height: auto;
-}
-
-.redes-sociales-footer{
-  height: 3vw;
-  display: flex;
-  justify-content: space-between;
-}
-
-.imagenes-redes-sociales{
-  height: 2.5vw;
-}
 
 /*INDEX*/
 .tituloIndex{
@@ -112,7 +80,6 @@ header, footer, main{
 .cardsfrecuentes{
   display:flex;
   align-content: center;
-
 }
 .text-bg{
   width:30%;
@@ -173,36 +140,7 @@ header, footer, main{
   align-items:flex-end;
 }
 
-/*SOBRE NOSOTROS*/
-.sobre-nosotros-1{
-  
-}
-.contenedorImagen{ /*IMAGEN*/
-  width:90%;
-  border-radius: 7px;
-}
-.contenedorPersona{/*CONTENEDOR PERSONA*/
-  display:flex;
-}
-.contenedorTexto{
-  align-self: center;
-  margin-left:1%;
-  margin-right:1%;
-  color: #1D4E9D;
-  font-family: 'Rosario';
-  font-size:105%;
-  width:99%;
-}
-.textoSugerencia{
-  font-size:300%;
-  color: #1D4E9D;
-  font-family: 'Rosario';
-  font-weight:bold;
-}
-
-
 /*INDEX REMODELADO*/
-/* styles.css */
 .inicio {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -230,6 +168,7 @@ header, footer, main{
   flex: 1;/*Limita el contenedor del mismo. Si no estuviera, utilizaría un width de 100%*/
   padding-right: 30px;
   padding: 10vw;/*Lo mueve para la derecha, dependiendo del número*/
+  margin-bottom:8%;
 }
 .left-section .titulo1{
   line-height:2;
@@ -238,7 +177,6 @@ header, footer, main{
   line-height: 0.65;/*Establece la altura del contenedor del texto con respecto a todo lo que está encima y abajo*/
   color:#3280FF;
 }
-
 
 .left-section h1 span {
   color: #3280FF; /* Ajusta este color si lo necesitas */
@@ -273,8 +211,8 @@ header, footer, main{
 }
 
 .right-section {
-  flex: 2.27;/*Los ubica en cierta parte de la página*/
-  display: flex;/*Establece flexbox*/
+  flex: 2.2;/*Los mueve horizontalmente*/
+  display:flex;
   flex-direction: column;/*Los coloca uno encima del otro*/
   gap: 20px;/*Alinear distancia entre elementos*/
   align-items: center;/*Los coloca uno encima del otro, centrando el texto*/
@@ -299,7 +237,7 @@ header, footer, main{
   font-size: 1.3rem;
 }
 
-/* Responsividad */
+/*Para hacer que sea responsive*/
 @media (max-width: 768px) {
   .container-main {
       flex-direction: column;
@@ -316,111 +254,8 @@ header, footer, main{
 }
 
 
-/*HEADER REDISEÑADO*/
-:root {
-  --columns: 12;
-  --column-width: 80px;
-  --gutter-width: 30px;
-  --container-max-width: 1920px;
-  --container-padding: 16px;
-}
-
-.container-header {
-  display: grid;
-  position: relative;
-  grid-template-columns: repeat(var(--columns), 1fr);
-  gap: var(--gutter-width);
-  padding: var(--container-padding);
-  margin: 0 auto;
-  align-items: center;
-  background-color: #000649;
-}
-
-.container-header .logo {
-  grid-column: span 2;  
-  margin-left:76%;
-}
-
-.container-header .logo .icono {
-  width: 100%;
-  height: auto;
-}
-
-.container-header .menu {
-  display: flex;
-  gap: var(--gutter-width);
-  grid-column: span 3;
-  margin-left:3%;
-}
-
-.container-header .menu a {
-  color: white;
-  text-decoration: none;
-  font-size: 16px;
-  margin-left:5%;
-}
-
-.container-header .menu a:hover {
-
-  text-decoration: underline;
-
-}
-
-.container-header .search-login {
-
-  display: flex;
-  align-items: center;
-  gap: var(--gutter-width);
-  grid-column: span 6;
-}
 
 
-
-.container-header .search-bar{
-  display: flex;
-  align-items: center;
-  background-color: white;
-  border-radius: 7px;
-  width: 27vw; /* El ancho del buscador */
-  margin-left:3%;
-}
-.container-header .search-bar .input{
-  border-radius: 7px;
-}
-
-
-
-.container-header .search-bar input {
-  flex-grow: 1;
-  border: none;
-  padding: 8px;
-  outline: none;
-}
-
-
-
-.container-header .search-bar button {
-  background: none;
-  border: none;
-  padding: 8px;
-  cursor: pointer;
-}
-
-
-
-.container-header .login {
-  color: white;
-  text-decoration: none;
-  font-size: 16px;
-  margin-left: 13%; /* Ajuste de separación del buscador */
-}
-
-
-
-.container-header .login:hover {
-  text-decoration: underline;
-
-}
 
 
 
