@@ -212,7 +212,8 @@ a{
   display:flex;
   flex-direction: column;/*Los coloca uno encima del otro*/
   gap: 20px;/*Alinear distancia entre elementos*/
-  align-items: center;/*Los coloca uno encima del otro, centrando el texto*/
+  align-items: center;/*Los alinea horizontalmente*/
+  margin-bottom:2%;
 }
 
 .feature {

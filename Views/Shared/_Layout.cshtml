@@ -21,11 +21,13 @@
             <a asp-area="" asp-controller="Home" asp-action="Juegos">Juegos</a>
             </nav>
             <div class="search-login">
-            <div class="search-bar">
-                <input class="input" type="text" aria-label="Buscar">
-                <button aria-label="Buscar">🔍</button>
-            </div>
-            <a asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
+                <div class="search-bar">
+                    <input class="input" type="text" aria-label="Buscar">
+                    <button aria-label="Buscar">🔍</button>
+                </div>
+                <div class="login">
+                    <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
+                </div>
             </div>
         </header>
 

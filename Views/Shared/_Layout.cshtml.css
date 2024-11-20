@@ -10,12 +10,20 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
 }
 */
 /*HEADER*/
+:root {
+  --columns: 12;
+  --column-width: 80px;
+  --gutter-width: 30px;
+  --container-max-width: 1920px;
+  --container-padding: 16px;
+}
 .container-header {
   display: grid;
   position: relative;
   grid-template-columns: repeat(var(--columns), 1fr);
   gap: var(--gutter-width);
   padding: var(--container-padding);
+  max-width:var(--container-max-width);
   margin: 0 auto;
   align-items: center;
   background-color: #000649;
@@ -35,14 +43,13 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
   display: flex;
   gap: var(--gutter-width);
   grid-column: span 3;
-  margin-left:3%;
+  justify-content: space-around;
+  width:85%;
 }
 
 .container-header .menu a {
   color: white;
   text-decoration: none;
-  font-size: 16px;
-  margin-left:5%;
 }
 
 .container-header .menu a:hover {
@@ -53,7 +60,8 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
   display: flex;
   align-items: center;
   gap: var(--gutter-width);
-  grid-column: span 6;
+  grid-column: span 7;
+  width:77%;
 }
 
 .container-header .search-bar{
@@ -62,13 +70,10 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
   background-color: white;
   border-radius: 7px;
   width: 27vw; /* El ancho del buscador */
-  margin-left:3%;
+  margin-left:6%;
 }
 .container-header .search-bar .input{
   border-radius: 7px;
-}
-
-.container-header .search-bar input {
   flex-grow: 1;
   border: none;
   padding: 8px;
@@ -78,15 +83,17 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
 .container-header .search-bar button {
   background: none;
   border: none;
-  padding: 8px;
+  padding: 0.3rem;
   cursor: pointer;
 }
 
-.container-header .login {
+.container-header .login{
+  margin-left:13%;
+}
+.container-header .login .loginTexto {
   color: white;
   text-decoration: none;
   font-size: 16px;
-  margin-left: 13%; /* Ajustar distancia del buscador*/
 }
 
 .container-header .login:hover {
