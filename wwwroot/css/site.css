@@ -103,12 +103,14 @@ a{
   flex-wrap: wrap;
   justify-content: center;
   background-color: #1924a5;
+  padding-bottom: 5%;
 }
 .fuente{
   width:30%;
   margin-left:2%;
-  margin-top:2%;
+  margin-top:5%;
   object-fit: contain;
+  border-radius: 7px;
 }
 
 /*CARDS DEBATES*/
