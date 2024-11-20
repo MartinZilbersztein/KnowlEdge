@@ -59,48 +59,8 @@ a{
 .contenedor-footer ul li a{
   color: white !important;
 }
-
-
-/*INDEX*/
-.tituloIndex{
-  color: #1D4E9D;
-  font-size: 500%;
-  font-family:'Rosario';
-  font-weight: bold;
-}
-.busquedasfrecuentes{
-  color: #1D4E9D;
-  font-family: 'Rosario';
-  font-size:300%;
-  font-weight:bold;
-}
-.cardsfrecuentes{
-  display:flex;
-  align-content: center;
-}
-.text-bg{
-  width:30%;
-  background-color: none;
-}
-.card-img{
-  width:100%;
-  border-radius: 7px;
-}
-.card-img-overlay{
-  display:flex;
-  align-items: flex-end;
-  padding: 0;
-  object-fit: contain;
-}
-.card-title{
-  margin-top:80%;
-  color:white;
-}
-
-/*FUENTES CONFIABLES*/
-.fuentesconfiables{
-  display:flex;
-  flex-wrap: wrap;
+.contenedor-imagenes-footer{
+  display: flex;
   justify-content: center;
   background-color: #1924a5;
   padding-bottom: 5%;
@@ -140,7 +100,8 @@ a{
   align-items:flex-end;
 }
 
-/*INDEX REMODELADO*/
+
+/*INICIO (Index)*/
 .inicio {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -238,6 +199,81 @@ a{
   font-size: 1.3rem;
 }
 
+/*VERIFICAR (Index)*/
+.buscar{
+  margin-top:5%;
+}
+.buscar .textoBuscar{
+  font-size:300%;
+  color: #1924A5;
+  font-weight: bold;
+}
+.buscar .buscador input{
+  width:40vw;
+  height:3.5rem;
+  border-radius:7px;
+  border: 1px solid #1924A5;
+  font-size:1.8rem;
+}
+.buscar .buscador input[placeholder]{
+  text-align: center;
+}
+
+/*BÚSQUEDAS FRECUENTES (Index)*/
+
+
+
+/*SOBRE NOSOTROS (Index)*/
+.sobrenosotros{
+  display:flex;
+  justify-content: space-around;
+}
+
+.imgdeveloer{
+  width:4%;
+}
+
+/*FUENTES CONFIABLES*/
+.fuentesconfiables{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #1924a5;
+}
+.fuente{
+  width:30%;
+  margin-left:2%;
+  margin-top:2%;
+  object-fit: contain;
+}
+
+/*CARDS DEBATES*/
+
+
+/*DEBATE CUSTOM*/
+.debate{
+  display:flex;
+}
+.izquierdaDebate{
+  display:flex;
+  flex-direction:column;
+  justify-content: flex-start;
+}
+.bodoni{
+  font-family: Rosario;
+}
+.imagenDebate{
+  width:70%;
+  border-radius:7px;
+}
+.derechaTexto{
+  display:flex;
+  height:auto;
+  overflow:visible;
+  flex-flow: column;
+  align-items:flex-end;
+}
+
 /*Para hacer que sea responsive*/
 @media (max-width: 768px) {
   .container-main {
@@ -253,3 +289,6 @@ a{
       margin-top: 30px;
   }
 }
+
+
+

@@ -102,6 +102,7 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
 
 
 /*FOOTER*/
+
 .logo{
   width: 20%;
   background-color: white;
@@ -110,16 +111,13 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
   max-width: 100%;
   background-color: black;
 }
-
 .contenedor-footer footer{
   margin-left: auto;
   margin-right: auto;
 }
-
 footer .text-body-secondary{
   color: white !important;
 }
-
 .alinear-derecha{
   text-align: right;
 }
