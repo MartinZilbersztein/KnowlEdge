@@ -2,12 +2,20 @@
 for details on configuring this project to bundle and minify static web assets. */
 
 /*HEADER*/
+:root {
+  --columns: 12;
+  --column-width: 80px;
+  --gutter-width: 30px;
+  --container-max-width: 1920px;
+  --container-padding: 16px;
+}
 .container-header {
   display: grid;
   position: relative;
   grid-template-columns: repeat(var(--columns), 1fr);
   gap: var(--gutter-width);
   padding: var(--container-padding);
+  max-width:var(--container-max-width);
   margin: 0 auto;
   align-items: center;
   background-color: #000649;
@@ -27,14 +35,13 @@ for details on configuring this project to bundle and minify static web assets. 
   display: flex;
   gap: var(--gutter-width);
   grid-column: span 3;
-  margin-left:3%;
+  justify-content: space-around;
+  width:85%;
 }
 
 .container-header .menu a {
   color: white;
   text-decoration: none;
-  font-size: 16px;
-  margin-left:5%;
 }
 
 .container-header .menu a:hover {
@@ -45,7 +52,8 @@ for details on configuring this project to bundle and minify static web assets. 
   display: flex;
   align-items: center;
   gap: var(--gutter-width);
-  grid-column: span 6;
+  grid-column: span 7;
+  width:77%;
 }
 
 .container-header .search-bar{
@@ -54,13 +62,10 @@ for details on configuring this project to bundle and minify static web assets. 
   background-color: white;
   border-radius: 7px;
   width: 27vw; /* El ancho del buscador */
-  margin-left:3%;
+  margin-left:6%;
 }
 .container-header .search-bar .input{
   border-radius: 7px;
-}
-
-.container-header .search-bar input {
   flex-grow: 1;
   border: none;
   padding: 8px;
@@ -70,15 +75,17 @@ for details on configuring this project to bundle and minify static web assets. 
 .container-header .search-bar button {
   background: none;
   border: none;
-  padding: 8px;
+  padding: 0.3rem;
   cursor: pointer;
 }
 
-.container-header .login {
+.container-header .login{
+  margin-left:13%;
+}
+.container-header .login .loginTexto {
   color: white;
   text-decoration: none;
   font-size: 16px;
-  margin-left: 13%; /* Ajustar distancia del buscador*/
 }
 
 .container-header .login:hover {
