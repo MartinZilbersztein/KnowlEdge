@@ -153,7 +153,7 @@ a{
   gap: 10px;
 }
 
-.primary-btn, .secondary-btn {
+.primary-btn, .secondary-btn, .tertiary-btn {
   padding: 10px 20px;
   border: none;
   border-radius: 5px;
@@ -169,6 +169,11 @@ a{
 .secondary-btn {
   background-color: white;
   color: #000649;
+}
+
+.tertiary-btn{
+  background-color: #1924A5;
+  color: white;
 }
 
 .right-section {
@@ -220,11 +225,18 @@ a{
 }
 
 /*BÚSQUEDAS FRECUENTES (Index)*/
+.busquedaCard{
+}
 .titulobusquedas{
   font-size:300%;
   color: #1924A5;
   font-weight: bold;
   margin-top:8%;
+  text-align:center;
+}
+.tituloCategoria{
+  color: #1924A5;
+  margin-left:1.8%;
 }
 .busquedas{
   width:var(--columns);
@@ -241,7 +253,7 @@ a{
 }
 
 .card {
-  width: 19%;
+  width: 21%;
   height: auto;
   border-radius: 7px;
   overflow: hidden;
@@ -306,20 +318,49 @@ a{
 
 
 
-
-
-
-
-
-
 /*SOBRE NOSOTROS (Index)*/
+.tituloSobreNosotros{
+  color: #1924A5;
+  font-size:300%;
+  font-weight: bold;
+  padding-top: 5%;
+  padding-bottom: 2%;
+  text-align:center;
+}
+
 .sobrenosotros{
+  width:var(--columns);
   display:flex;
   justify-content: space-around;
 }
 
-.imgdeveloer{
-  width:4%;
+.imgdeveloper{
+  height: 20vh;
+  width: 20vh;
+  border-radius: 100%;
+}
+
+.titledeveloper{
+  margin: 0%;
+}
+
+.roldeveloper{
+  font-size: large;
+}
+
+/* SUGERENCIAS (Index) */
+.textoSugerencia{
+  padding-top: 2%;
+  font-size:300%;
+  color: #1924A5;
+  font-weight: bold;
+  padding-bottom: 4%;
+}
+
+.botonSugerencia{
+  font-size: x-large;
+  padding-left: 3%;
+  padding-right: 3%;
 }
 
 /*FUENTES CONFIABLES*/
