@@ -153,7 +153,7 @@ a{
   gap: 10px;
 }
 
-.primary-btn, .secondary-btn {
+.primary-btn, .secondary-btn, .tertiary-btn {
   padding: 10px 20px;
   border: none;
   border-radius: 5px;
@@ -169,6 +169,11 @@ a{
 .secondary-btn {
   background-color: white;
   color: #000649;
+}
+
+.tertiary-btn{
+  background-color: #1924A5;
+  color: white;
 }
 
 .right-section {
@@ -229,8 +234,33 @@ a{
   justify-content: space-around;
 }
 
-.imgdeveloer{
-  width:4%;
+.imgdeveloper{
+  height: 20vh;
+  width: 20vh;
+  border-radius: 100%;
+}
+
+.titledeveloper{
+  margin: 0%;
+}
+
+.roldeveloper{
+  font-size: large;
+}
+
+/* SUGERENCIAS (Index) */
+.textoSugerencia{
+  padding-top: 2%;
+  font-size:300%;
+  color: #1924A5;
+  font-weight: bold;
+  padding-bottom: 4%;
+}
+
+.botonSugerencia{
+  font-size: x-large;
+  padding-left: 3%;
+  padding-right: 3%;
 }
 
 /*FUENTES CONFIABLES*/
