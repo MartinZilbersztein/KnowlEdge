@@ -225,7 +225,17 @@ a{
 }
 
 /*BÚSQUEDAS FRECUENTES (Index)*/
-.busquedaCard{
+.busquedas-contenedor{
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+.busquedas{
+  margin-bottom:3%;
+  display: flex;
+  transition: transform 0.5s ease-in-out;
 }
 .titulobusquedas{
   font-size:300%;
@@ -253,13 +263,15 @@ a{
 }
 
 .card {
-  width: 21%;
+  width: 30%;
   height: auto;
   border-radius: 7px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   border: 0px;
+  flex: 0 0 calc(25% - 10px); /* 4 cards con margen */
+  margin: 0 5px; /* Márgenes pequeños */
 }
 
 .card-image-wrapper {
@@ -354,7 +366,8 @@ a{
   font-size:300%;
   color: #1924A5;
   font-weight: bold;
-  padding-bottom: 4%;
+  margin-bottom: 2%;
+  margin-top:5%;
 }
 
 .botonSugerencia{
@@ -420,5 +433,34 @@ a{
   }
 }
 
+
+/*VISTA DE PRUEBA*/
+
+.arrow-left, .arrow-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 1.5rem;
+  z-index: 10;
+}
+
+.arrow-left {
+  left: 10px;
+}
+
+.arrow-right {
+  right: 10px;
+}
+
+.arrow.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
 
 
