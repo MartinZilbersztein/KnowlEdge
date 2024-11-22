@@ -1,3 +1,4 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css');
 html {
   height: 100%;
 }
@@ -206,23 +207,42 @@ a{
 
 /*VERIFICAR (Index)*/
 .buscar{
-  margin-top:5%;
+  margin-top: 5%;
 }
+
 .buscar .textoBuscar{
-  font-size:250%;
+  font-size: 250%;
   color: #1924A5;
   font-weight: bold;
 }
-.buscar .buscador input{
-  width:40vw;
-  height:3.5rem;
-  border-radius:7px;
+
+.buscar .buscador input {
+  width: 40vw;
+  height: 3.5rem;
+  border-radius: 7px;
   border: 1px solid #1924A5;
-  font-size:1.8rem;
+  font-size: 1.8rem;
+  box-sizing: border-box;
 }
+
 .buscar .buscador input[placeholder]{
   text-align: center;
 }
+
+.input-container {
+  position: relative; /* Necesario para posicionar el ícono */
+}
+
+.input-container i {
+  position: absolute;
+  right: 10px; /* Ajusta la posición horizontal del ícono */
+  top: 50%;
+  transform: translateY(-50%); /* Centra verticalmente el ícono */
+  font-size: 1.8rem; /* Tamaño del ícono */
+  color: #1924A5; /* Color del ícono */
+}
+
+
 
 /*BÚSQUEDAS FRECUENTES (Index)*/
 
@@ -277,13 +297,12 @@ a{
 }
 .tituloCategoria{
   color: #1924A5;
-  margin-left:1.8%;
 }
 .busquedas{
   width:var(--columns);
   margin-top:2%;
   display:flex;
-  justify-content: space-around;   /* Centra horizontalmente */
+  justify-content: space-around;  
   align-items: center;
   transition: transform 0.5s ease-in-out;
 }
@@ -302,8 +321,8 @@ a{
   display: flex;
   flex-direction: column;
   border: 0px;
-  flex: 0 0 calc(25% - 10px); /* 4 cards con margen */
-  margin: 0 5px; /* Márgenes pequeños */
+  flex: 0 0 calc(25% - 10px);
+  margin: 0 5px;
 }
 
 .card-image-wrapper {
@@ -447,7 +466,7 @@ a{
   align-items:flex-end;
 }
 
-/*Para hacer que sea responsive*/
+
 @media (max-width: 768px) {
   .container-main {
       flex-direction: column;
@@ -462,3 +481,155 @@ a{
       margin-top: 30px;
   }
 }
+
+
+/*VISTA DE PRUEBA*/
+
+
+/*REGISTRARSE*/
+.contenedor-pagina{
+  background: #000649;
+  /* clip-path: polygon(0% 0%, 100% 0%, 100% 36%, 0% 60%); */
+  padding: 50px;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  position: relative;
+}
+.form-container {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+.register-form {
+  grid-area: 1/1;
+  width: calc((80px * 4) + (24px * 3));
+  background: #1c1e21;
+  color: #ffffff;
+  padding: 2rem;
+  border-radius:25px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom:10%;
+}
+
+.register-form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 0.3px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  background: #ffffff;
+  color: #333;
+}
+
+.form-group input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.checkbox {
+  display:flex;
+  justify-content: start;
+}
+
+.form-group.checkbox input {
+  margin-right: 0.5rem;
+}
+
+.form-group.checkbox a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.form-group.checkbox a:hover {
+  text-decoration: underline;
+}
+.tick{
+  margin-bottom:1.5%;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.login-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .register-form {
+    width: 90%;
+  }
+}
+
+/*INICIAR SESIÓN*/
+
+
+/* Estilos de los botones sociales */
+.social-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1rem;
+}
+
+.social-buttons a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: #333;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.5rem;
+  text-align: center;
+  line-height: 40px;
+}
+
+.social-buttons a:hover {
+  background: #555;
+}
+
