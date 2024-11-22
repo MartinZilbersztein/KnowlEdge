@@ -207,23 +207,42 @@ a{
 
 /*VERIFICAR (Index)*/
 .buscar{
-  margin-top:5%;
+  margin-top: 5%;
 }
+
 .buscar .textoBuscar{
-  font-size:250%;
+  font-size: 250%;
   color: #1924A5;
   font-weight: bold;
 }
-.buscar .buscador input{
-  width:40vw;
-  height:3.5rem;
-  border-radius:7px;
+
+.buscar .buscador input {
+  width: 40vw;
+  height: 3.5rem;
+  border-radius: 7px;
   border: 1px solid #1924A5;
-  font-size:1.8rem;
+  font-size: 1.8rem;
+  box-sizing: border-box;
 }
+
 .buscar .buscador input[placeholder]{
   text-align: center;
 }
+
+.input-container {
+  position: relative; /* Necesario para posicionar el ícono */
+}
+
+.input-container i {
+  position: absolute;
+  right: 10px; /* Ajusta la posición horizontal del ícono */
+  top: 50%;
+  transform: translateY(-50%); /* Centra verticalmente el ícono */
+  font-size: 1.8rem; /* Tamaño del ícono */
+  color: #1924A5; /* Color del ícono */
+}
+
+
 
 /*BÚSQUEDAS FRECUENTES (Index)*/
 .busquedas-contenedor{
@@ -247,13 +266,12 @@ a{
 }
 .tituloCategoria{
   color: #1924A5;
-  margin-left:1.8%;
 }
 .busquedas{
   width:var(--columns);
   margin-top:2%;
   display:flex;
-  justify-content: space-around;   /* Centra horizontalmente */
+  justify-content: space-around;  
   align-items: center;
 }
 
@@ -271,8 +289,8 @@ a{
   display: flex;
   flex-direction: column;
   border: 0px;
-  flex: 0 0 calc(25% - 10px); /* 4 cards con margen */
-  margin: 0 5px; /* Márgenes pequeños */
+  flex: 0 0 calc(25% - 10px);
+  margin: 0 5px;
 }
 
 .card-image-wrapper {
@@ -418,7 +436,7 @@ a{
   align-items:flex-end;
 }
 
-/*Para hacer que sea responsive*/
+
 @media (max-width: 768px) {
   .container-main {
       flex-direction: column;
@@ -466,7 +484,7 @@ a{
 
 /*REGISTRARSE*/
 .contenedor-pagina{
-  background: #000649; /* Cambia según lo que prefieras */
+  background: #000649;
   /* clip-path: polygon(0% 0%, 100% 0%, 100% 36%, 0% 60%); */
   padding: 50px;
   width: 100vw;
@@ -484,7 +502,7 @@ a{
 
 .register-form {
   grid-area: 1/1;
-  width: calc((80px * 4) + (24px * 3)); /* 4 columnas de 80px + 3 gutters de 24px */
+  width: calc((80px * 4) + (24px * 3));
   background: #1c1e21;
   color: #ffffff;
   padding: 2rem;
