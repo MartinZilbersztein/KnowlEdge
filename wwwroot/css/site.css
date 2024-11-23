@@ -125,23 +125,23 @@ a{
 }
 
 .left-section {
-  flex: 1;/*Limita el contenedor del mismo. Si no estuviera, utilizaría un width de 100%*/
-  padding-right: 30px;
-  padding: 9vw;/*Lo mueve para la derecha, dependiendo del número*/
+  flex: 1;
+  padding: 9vw;
   margin-bottom:8%;
 }
 .left-section .titulo1{
   line-height:2;
 }
 .left-section .titulo2 {
-  line-height: 0.65;/*Establece la altura del contenedor del texto con respecto a todo lo que está encima y abajo*/
+  width:150%;
+  line-height: 0.65;
   color:#3280FF;
-  font-size:2.1rem;
+  font-size:2.5rem;
   font-weight: bold;
 }
 
 .left-section h1 span {
-  color: #3280FF; /* Ajusta este color si lo necesitas */
+  color: #3280FF;
 }
 
 .left-section p {
@@ -178,11 +178,11 @@ a{
 }
 
 .right-section {
-  flex: 2.1;/*Los mueve horizontalmente*/
+  flex: 2.1;
   display:flex;
-  flex-direction: column;/*Los coloca uno encima del otro*/
-  gap: 20px;/*Alinear distancia entre elementos*/
-  align-items: center;/*Los alinea horizontalmente*/
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
   margin-bottom:2%;
 }
 
@@ -230,16 +230,16 @@ a{
 }
 
 .input-container {
-  position: relative; /* Necesario para posicionar el ícono */
+  position: relative;
 }
 
 .input-container i {
   position: absolute;
-  right: 10px; /* Ajusta la posición horizontal del ícono */
+  right: 10px;
   top: 50%;
-  transform: translateY(-50%); /* Centra verticalmente el ícono */
-  font-size: 1.8rem; /* Tamaño del ícono */
-  color: #1924A5; /* Color del ícono */
+  transform: translateY(-50%);
+  font-size: 1.8rem; 
+  color: #1924A5;
 }
 
 
@@ -487,37 +487,39 @@ a{
 
 
 /*REGISTRARSE*/
-.contenedor-pagina{
+
+.fondo-azul-registrarse {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80vh; 
   background: #000649;
-  /* clip-path: polygon(0% 0%, 100% 0%, 100% 36%, 0% 60%); */
-  padding: 50px;
-  width: 100vw;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
-  position: relative;
-}
-.form-container {
-  display: grid;
-  place-items: center;
-  height: 100vh;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 60%, 0% 100%);
+  z-index: 1;
 }
 
+
+.form-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding-top: 2rem; 
+  z-index: 2;
+  position: relative; 
+}
+
+
 .register-form {
-  grid-area: 1/1;
-  width: calc((80px * 4) + (24px * 3));
   background: #1c1e21;
-  color: #ffffff;
   padding: 2rem;
-  border-radius:25px;
+  border-radius: 25px;
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
-  margin-bottom:10%;
+  color: #ffffff;
 }
 
 .register-form h2 {
   text-align: center;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 .form-group {
@@ -535,7 +537,7 @@ a{
 .form-group input[type="password"] {
   width: 100%;
   padding: 0.75rem;
-  border: 0.3px solid #ccc;
+  border: 1px solid #ccc;
   border-radius: 4px;
   font-size: 1rem;
   background: #ffffff;
@@ -547,13 +549,16 @@ a{
   outline: none;
 }
 
-.checkbox {
-  display:flex;
-  justify-content: start;
+.form-group.checkbox {
+  display: flex;
+  align-items: center;
 }
 
 .form-group.checkbox input {
   margin-right: 0.5rem;
+}
+.form-group.checkbox .tick{
+  margin-bottom:2.24%;
 }
 
 .form-group.checkbox a {
@@ -564,21 +569,23 @@ a{
 .form-group.checkbox a:hover {
   text-decoration: underline;
 }
-.tick{
-  margin-bottom:1.5%;
-}
 
 .submit-btn {
   display: block;
   width: 100%;
   padding: 0.75rem;
   background: #007bff;
-  color: #fff;
+  color: #ffffff;
   border: none;
   border-radius: 4px;
   font-size: 1rem;
   cursor: pointer;
   transition: background 0.3s;
+}
+.loginalternativo{
+  text-align:center;
+  margin-top:5%;
+  font-size:0.9rem;
 }
 
 .submit-btn:hover {
@@ -600,15 +607,33 @@ a{
   text-decoration: underline;
 }
 
-/* Responsive */
+/* Responsividad */
 @media (max-width: 768px) {
+  .background-blue {
+    height: 50vh; /* Reduce la altura del fondo azul */
+  }
+
+  .form-container {
+    padding-top: 1rem; /* Reduce espacio superior */
+  }
+
   .register-form {
-    width: 90%;
+    padding: 1.5rem; /* Reduce espacio interno del formulario */
   }
 }
 
-/*INICIAR SESIÓN*/
 
+/*INICIAR SESIÓN*/
+.fondo-azul-login {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60vh; 
+  background: #000649;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 60%, 0% 100%);
+  z-index: 1;
+}
 
 /* Estilos de los botones sociales */
 .social-buttons {
