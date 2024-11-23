@@ -111,10 +111,12 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
 .contenedor-footer{
   max-width: 100%;
   background-color: black;
+  z-index:1000;
 }
 .contenedor-footer footer{
   margin-left: auto;
   margin-right: auto;
+  z-index:1000;
 }
 footer .text-body-secondary{
   color: white !important;

@@ -125,3 +125,4 @@ document.querySelectorAll('.busquedas-contenedor').forEach(carouselContainer => 
     prevButton.disabled = true;
   }
 });
+
