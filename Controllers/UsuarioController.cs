@@ -13,7 +13,7 @@ public class UsuarioController : Controller
     public IActionResult AccederCuenta(string mail, string contraseña)
     {
         bool exito = Usuarios.AccederCuenta(mail, contraseña);
-        if (exito) return RedirectToAction("Index", "Home");
+        if (exito) {return RedirectToAction("Index", "Home");}
         else
         {
             ViewBag.error = "Correo electrónico o contraseña incorrectos.";

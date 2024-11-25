@@ -16,6 +16,7 @@ public class HomeController : Controller
     //Ir a views (sólo ViewBags, sin lógica)
     public IActionResult Index()
     {
+        ViewBag.Foto = Usuarios.Foto;
         return View();
     }
     public IActionResult SobreNosotros()

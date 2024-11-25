@@ -8,7 +8,8 @@ namespace KnowlEdge.Models
         public string Mail{get;private set;}
         public string Contraseña{get;private set;}
         public DateTime FechaRegistro{get;private set;}
-        public string? Foto{get;private set;}
+        static public string? Foto{get;private set;}
+        static public bool sesionIniciada {get;private set;}= false;
 
         public Usuarios()
         {
@@ -31,7 +32,7 @@ namespace KnowlEdge.Models
             Usuarios usuario;
 
             idUsuario = BD.CrearUsuario(nombreUsuario, mail, contraseña, DateTime.Today);
-            usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, null);
+            usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, "/images/imagenDefault.png");
             Sesion.IniciarSesion(usuario);
         }
         public static bool AccederCuenta(string mail, string contraseña)
@@ -41,8 +42,13 @@ namespace KnowlEdge.Models
 
             usuario = BD.TraerUsuario(mail);
             exito = usuario != null && contraseña == usuario.Contraseña;
-            if (exito) Sesion.IniciarSesion(usuario);
+            if (exito) {Sesion.IniciarSesion(usuario); 
+            sesionIniciada = true;}
             return exito;
+        }
+        public static bool TraerSesion()
+        {
+            return sesionIniciada;
         }
     }
 }

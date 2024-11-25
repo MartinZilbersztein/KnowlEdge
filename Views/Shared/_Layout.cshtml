@@ -1,4 +1,5 @@
-﻿<!DOCTYPE html>
+﻿
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
@@ -26,9 +27,17 @@
                     <input class="input" type="text" aria-label="Buscar">
                     <button aria-label="Buscar">🔍</button>
                 </div>
-                <div class="login">
+                @if (ViewBag.Foto == null)
+                {<div class="login">
                     <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
-                </div>
+                </div>}
+                else
+                {
+                    if (ViewBag.Foto != "/images/imagenDefault.png")
+                    <div class="fotoPerfil">
+                        <img class="imgperfil" src="">
+                    </div>
+                }
             </div>
         </header>
 

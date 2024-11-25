@@ -154,6 +154,7 @@ a{
   height: 75vh;
   box-sizing: border-box;
   clip-path: polygon(0% 0%, 100% 0%, 100% 88%, 0% 100%);
+  margin-top:-1.6%;
 }
 
 .left-section {
