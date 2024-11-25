@@ -19,7 +19,7 @@ namespace KnowlEdge.Models
         }
         static public Imagenes TraerImagen (int idDebate)
         {
-            return BD.TraerImagen(idDebate);
+            return BD.TraerImagenXDebate(idDebate);
         }
     }
 

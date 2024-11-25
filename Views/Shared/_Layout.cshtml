@@ -28,14 +28,15 @@
                     <button aria-label="Buscar">🔍</button>
                 </div>
                 @if (ViewBag.Foto == null)
-                {<div class="login">
-                    <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
-                </div>}
+                {
+                    <div class="login">
+                        <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
+                    </div>
+                }
                 else
                 {
-                    if (ViewBag.Foto != "/images/imagenDefault.png")
                     <div class="fotoPerfil">
-                        <img class="imgperfil" src="">
+                        <img src="@ViewBag.Foto" class="imgperfil">
                     </div>
                 }
             </div>

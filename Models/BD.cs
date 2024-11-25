@@ -4,7 +4,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=A-PHZ2-AMI-01;DataBase='Knowl Edge';Trusted_Connection=true;";
+        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CEO-02;DataBase='Knowl Edge';Trusted_Connection=true;";
 
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
@@ -49,6 +49,16 @@ namespace KnowlEdge.Models
             }
             return Usuario;
         }
+        public static string TraerImagenXUsuario(int pidUsuario)
+        {
+            string? linkImagen;
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerImagenXUsuario";
+                linkImagen = db.QueryFirstOrDefault(sql, new {IdUsuario = @pidUsuario});
+            }
+            return linkImagen;
+        }
 
         //DEBATES
         public static void CrearDebate(int idUsuario, string nombre, string descripcion, string? foto, int idTema, DateTime fechaCreacion)
@@ -89,7 +99,7 @@ namespace KnowlEdge.Models
             }
             return Imagenes;
         }
-        public static Imagenes TraerImagen (int? idDebate)
+        public static Imagenes TraerImagenXDebate (int? idDebate)
         {
             Imagenes imagen = new Imagenes();
             using (SqlConnection db = new SqlConnection(_connectionString))

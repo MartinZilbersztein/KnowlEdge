@@ -8,14 +8,14 @@ namespace KnowlEdge.Models
         public string Mail{get;private set;}
         public string Contraseña{get;private set;}
         public DateTime FechaRegistro{get;private set;}
-        static public string? Foto{get;private set;}
+        public int? IdImagen{get;private set;}
         static public bool sesionIniciada {get;private set;}= false;
 
         public Usuarios()
         {
             
         }
-        public Usuarios(int idusuario, string nombreusuario, string apodo, string mail, string contraseña, DateTime fecharegistro, string foto)
+        public Usuarios(int idusuario, string nombreusuario, string apodo, string mail, string contraseña, DateTime fecharegistro, int idImagen)
         {
             IdUsuario = idusuario;
             NombreUsuario = nombreusuario;
@@ -23,7 +23,7 @@ namespace KnowlEdge.Models
             Mail = mail;
             Contraseña = contraseña;
             FechaRegistro=fecharegistro;
-            Foto = foto;
+            IdImagen = idImagen;
         }
         public static void CrearCuenta(string nombreUsuario, string mail, string contraseña)
         {
@@ -32,7 +32,7 @@ namespace KnowlEdge.Models
             Usuarios usuario;
 
             idUsuario = BD.CrearUsuario(nombreUsuario, mail, contraseña, DateTime.Today);
-            usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, "/images/imagenDefault.png");
+            usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, 1);
             Sesion.IniciarSesion(usuario);
         }
         public static bool AccederCuenta(string mail, string contraseña)
@@ -42,13 +42,16 @@ namespace KnowlEdge.Models
 
             usuario = BD.TraerUsuario(mail);
             exito = usuario != null && contraseña == usuario.Contraseña;
-            if (exito) {Sesion.IniciarSesion(usuario); 
-            sesionIniciada = true;}
+            if (exito) 
+            {
+                Sesion.IniciarSesion(usuario); 
+                sesionIniciada = true;
+            }
             return exito;
         }
-        public static bool TraerSesion()
+        public static string TraerImagen()
         {
-            return sesionIniciada;
+            return BD.TraerImagenXUsuario(Sesion.UsuarioActual.IdUsuario);
         }
     }
 }
