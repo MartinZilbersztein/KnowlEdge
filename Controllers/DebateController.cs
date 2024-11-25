@@ -14,8 +14,8 @@ public class DebateController : Controller
     }
     public IActionResult Debate(int idDebate)
     {
-        ViewBag.Debate = Models.Debates.TraerDebate(idDebate);
-        ViewBag.Imagen = Imagenes.TraerImagen(idDebate);
+        // ViewBag.Debate = Models.Debates.TraerDebate(idDebate);
+        // ViewBag.Imagen = Imagenes.TraerImagen(idDebate);
         return View();
     }
 }
