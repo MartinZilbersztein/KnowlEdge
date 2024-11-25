@@ -2,16 +2,84 @@
     ViewData["Title"] = "Debate";
 }
 
-    <div class="izquierdaDebate">
-        <h1 class="tituloIndex textoIzquierda">@ViewBag.Debate.Titulo</h1>
-        <h3 class="bodoni">¿El expresidente Juan Domingo Perón murió el 30 de junio o el 1° de julio de 1974?</h3>
-    </div>
-    <div class="debate">
-        <img class="imagenDebate" src="@ViewBag.Imagen.UrlImagen">
-        <div class="derechaTexto">
-            <p>a</p>
-            <p>a</p>
-            <p>a</p>
+ <!-- Contenedor principal -->
+<div class="container">
+  <!-- Sección de título -->
+  <header class="header">
+    <h1 class="title">¿Cuándo murió Perón?</h1>
+    <p class="subtitle">El expresidente Juan Domingo Perón murió el 30 de junio o el 1º de julio de 1974?</p>
+  </header>
+
+  <!-- Imagen principal -->
+  <div class="main-image-container">
+    <img src="placeholder_principal.jpg" alt="Imagen principal" class="main-image">
+  </div>
+
+  <!-- Sección de comentarios -->
+  <section class="comments">
+    <h2 class="comments-title">Ingresa un comentario</h2>
+    <!-- Campo de comentario (sin funcionalidad) -->
+    <textarea class="comment-input" placeholder="Escribe tu comentario aquí..."></textarea>
+
+    <!-- Lista de comentarios -->
+    <div class="comment">
+      <img src="placeholder_user1.jpg" alt="Foto de usuario" class="comment-image">
+      <div class="comment-content">
+        <p class="comment-text"><strong>Santino:</strong> Murió el 30 de junio</p>
+        <div class="comment-icons">
+          <i class="fa-solid fa-thumbs-up" title="Like"></i>
+          <i class="fa-solid fa-thumbs-down" title="Dislike"></i>
+          <i class="fa-solid fa-reply" title="Responder"></i>
+          <i class="fa-solid fa-flag" title="Reportar"></i>
         </div>
+      </div>
     </div>
+    <div class="comment">
+      <img src="placeholder_user2.jpg" alt="Foto de usuario" class="comment-image">
+      <div class="comment-content">
+        <p class="comment-text"><strong>Fernanda:</strong> El anuncio realizado por Isabel Perón no dice lo mismo</p>
+        <div class="comment-icons">
+          <i class="fa-solid fa-thumbs-up" title="Like"></i>
+          <i class="fa-solid fa-thumbs-down" title="Dislike"></i>
+          <i class="fa-solid fa-reply" title="Responder"></i>
+          <i class="fa-solid fa-flag" title="Reportar"></i>
+        </div>
+      </div>
+    </div>
+    <div class="comment">
+      <img src="placeholder_user3.jpg" alt="Foto de usuario" class="comment-image">
+      <div class="comment-content">
+        <p class="comment-text"><strong>Gabriel:</strong> Correcto. Esta es la fuente: <a href="#">https://youtube.com/...</a></p>
+        <div class="comment-icons">
+          <i class="fa-solid fa-thumbs-up" title="Like"></i>
+          <i class="fa-solid fa-thumbs-down" title="Dislike"></i>
+          <i class="fa-solid fa-reply" title="Responder"></i>
+          <i class="fa-solid fa-flag" title="Reportar"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de debates relacionados -->
+  <aside class="related-debates">
+    <h2 class="related-title">Debates relacionados</h2>
+    <div class="debate-card">
+      <img src="debate1.jpg" alt="Debate 1" class="debate-image">
+      <p class="debate-title">¿Cuándo murió Eva Perón?</p>
+      <button class="view-more-button">Ver Más</button>
+    </div>
+    <div class="debate-card">
+      <img src="debate2.jpg" alt="Debate 2" class="debate-image">
+      <p class="debate-title">¿Fue Rawson presidente?</p>
+      <button class="view-more-button">Ver Más</button>
+    </div>
+    <div class="debate-card">
+      <img src="debate3.jpg" alt="Debate 3" class="debate-image">
+      <p class="debate-title">El Primer Plan Quinquenal</p>
+      <button class="view-more-button">Ver Más</button>
+    </div>
+  </aside>
+</div>
+
+
 
