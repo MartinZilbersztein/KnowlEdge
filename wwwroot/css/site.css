@@ -513,14 +513,14 @@ a{
 .busquedas-contenedor{
   position: relative;
   width: 100%;
-  overflow: hidden;
+  overflow: auto;
   max-width: 1920px;
   margin: 0 auto;
 }
 
 .busquedas{
   margin-bottom:3%;
-  overflow: hidden;
+  overflow: auto;
 }
 .titulobusquedas{
   font-size:300%;
@@ -1090,5 +1090,7 @@ input {
   }
 }
 
-
-
+/* Verificar Noticia */
+.noticia{
+  height: 35vh;
+}
