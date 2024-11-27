@@ -20,18 +20,6 @@ public class DebateController : Controller
         HeaderViewBag();
         return View();
     }
-<<<<<<< HEAD
-
-    public void HeaderViewBag()
-    {
-        ViewBag.InicioSesion = false;
-        if (Sesion.InicioSesion)
-        {
-            ViewBag.Foto = Sesion.UsuarioActual.URLImagen;
-            ViewBag.InicioSesion = true;
-        }
-    }
-=======
     public IActionResult CrearDebate()
     {
         ViewBag.Temas = Temas.ListarTemas();
@@ -43,5 +31,14 @@ public class DebateController : Controller
         return RedirectToAction("Debate");
     }
 
->>>>>>> 009eabb78ce940453dade20e7e2a2e0110339d1a
+    public void HeaderViewBag()
+    {
+        ViewBag.InicioSesion = false;
+        if (Sesion.InicioSesion)
+        {
+            ViewBag.Foto = Sesion.UsuarioActual.URLImagen;
+            ViewBag.InicioSesion = true;
+        }
+    }
+
 }
