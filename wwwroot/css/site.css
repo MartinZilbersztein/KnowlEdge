@@ -1130,3 +1130,13 @@ input {
 .noticia{
   height: 35vh;
 }
+
+/*CREAR DEBATE*/
+.select{
+  width:100%;
+  height:6vh;
+  font-family:'Rosario';
+}
+.select option{
+  font-family:'Rosario';
+}

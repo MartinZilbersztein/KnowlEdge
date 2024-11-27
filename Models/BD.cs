@@ -109,13 +109,13 @@ namespace KnowlEdge.Models
             }
             return imagen;
         }
-        public static List<string> ListarTemas()
+        public static List<Temas> ListarTemas()
         {
-            List<string> Temas = new List<string>();
+            List<Temas> Temas = new List<Temas>();
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerTemas";
-                Temas = db.Query<string>(sql).ToList();
+                Temas = db.Query<Temas>(sql).ToList();
             }
             return Temas;
         }

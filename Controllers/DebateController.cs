@@ -20,6 +20,7 @@ public class DebateController : Controller
         HeaderViewBag();
         return View();
     }
+<<<<<<< HEAD
 
     public void HeaderViewBag()
     {
@@ -30,4 +31,17 @@ public class DebateController : Controller
             ViewBag.InicioSesion = true;
         }
     }
+=======
+    public IActionResult CrearDebate()
+    {
+        ViewBag.Temas = Temas.ListarTemas();
+        return View();
+    }
+    public IActionResult GuardarDebate(string nombre, string detalle, string? imagen, int tema)
+    {
+        Models.Debates.CrearDebate(nombre, detalle, imagen, tema);
+        return RedirectToAction("Debate");
+    }
+
+>>>>>>> 009eabb78ce940453dade20e7e2a2e0110339d1a
 }

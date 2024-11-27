@@ -1,0 +1,33 @@
+@{
+    ViewData["Title"] = "Crear debate";
+}
+
+<div class="fondo-azul-login"></div>
+    <div class="form-container">
+            <form class="register-form" action='@Url.Action("GuardarDebate", "Debate")' method="post">
+                <h2>Crear debate</h2>
+                <div class="form-group">
+                    <label for="text">Nombre</label>
+                    <input name="nombre" required type="text" id="user" placeholder="Ingrese el nombre del debate" />
+                </div>
+                <div class="form-group">
+                    <label for="text">Descripción</label>
+                    <textarea required name="detalle" class="inputdetallado" placeholder="Puede detallar más si lo desea"></textarea>                
+                </div>
+                <div class="form-group">
+                    <label for="text">Imagen</label>
+                    <input name="imagen" type="text" id="imagentexto" placeholder="Ingrese el enlace de una imagen" />
+                </div>
+                <div class="form-group">
+                    <label for="text">Tema</label>
+                    <select class="select" name="tema">
+                        @foreach (Temas t in ViewBag.Temas)
+                        {
+                            <option value="@t.IdTema">@t.Nombre</option>
+                        }
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Crear debate</button>
+                </form>
+        </div>
+    </div>
