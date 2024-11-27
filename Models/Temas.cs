@@ -2,8 +2,8 @@ namespace KnowlEdge.Models
 {
     public class Temas
     {
-        private int IdTema { get; set; }
-        private string Nombre { get; set; }
+        public int IdTema { get; private set; }
+        public string Nombre {get; private set; }
         public Temas()
         {
 
@@ -13,7 +13,7 @@ namespace KnowlEdge.Models
             IdTema = idtema;
             Nombre = nombre;
         }
-        static public List<string> ListarTemas()
+        static public List<Temas> ListarTemas()
         {
             return BD.ListarTemas();
         }

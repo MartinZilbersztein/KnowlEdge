@@ -18,4 +18,15 @@ public class DebateController : Controller
         // ViewBag.Imagen = Imagenes.TraerImagen(idDebate);
         return View();
     }
+    public IActionResult CrearDebate()
+    {
+        ViewBag.Temas = Temas.ListarTemas();
+        return View();
+    }
+    public IActionResult GuardarDebate(string nombre, string detalle, string? imagen, int tema)
+    {
+        Models.Debates.CrearDebate(nombre, detalle, imagen, tema);
+        return RedirectToAction("Debate");
+    }
+
 }
