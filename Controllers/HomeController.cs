@@ -16,25 +16,28 @@ public class HomeController : Controller
     //Ir a views (sólo ViewBags, sin lógica)
     public IActionResult Index()
     {
-        //ESTO NO FUNCIONA
-        // ViewBag.Foto = Usuarios.TraerImagen(); 
+        HeaderViewBag();
         return View();
     }
     public IActionResult SobreNosotros()
     {
+        HeaderViewBag();
         return View();
     }
 
     public IActionResult FuentesConfiables(){
         ViewBag.Fuentes = Fuentes.mostrarFuentes();
+        HeaderViewBag();
         return View();
     }
 
     public IActionResult Campanias(){
+        HeaderViewBag();
         return View();
     }
 
     public IActionResult Juegos(){
+        HeaderViewBag();
         return View();
     }
 
@@ -45,6 +48,17 @@ public class HomeController : Controller
     }
     public IActionResult VistaDePrueba()
     {
+        HeaderViewBag();
         return View();
+    }
+
+    public void HeaderViewBag()
+    {
+        ViewBag.InicioSesion = false;
+        if (Sesion.InicioSesion)
+        {
+            ViewBag.Foto = Sesion.UsuarioActual.URLImagen;
+            ViewBag.InicioSesion = true;
+        }
     }
 }

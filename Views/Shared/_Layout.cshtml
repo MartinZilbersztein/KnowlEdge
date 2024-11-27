@@ -27,16 +27,16 @@
                     <input class="input" type="text" aria-label="Buscar">
                     <button aria-label="Buscar">🔍</button>
                 </div>
-                @if (ViewBag.Foto == null)
+                @if (ViewBag.InicioSesion)
                 {
-                    <div class="login">
-                        <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
+                    <div class="fotoPerfil">
+                        <a asp-area="" asp-controller="Usuario" asp-action="Perfil"><img src=@ViewBag.Foto class="imgperfil"></a>
                     </div>
                 }
                 else
                 {
-                    <div class="fotoPerfil">
-                        <img src="@ViewBag.Foto" class="imgperfil">
+                    <div class="login">
+                        <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
                     </div>
                 }
             </div>

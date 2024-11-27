@@ -4,7 +4,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=A-PHZ2-AMI-02;DataBase='Knowl Edge';Trusted_Connection=true;";
+        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-22;DataBase='Knowl Edge';Trusted_Connection=true;";
 
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
@@ -49,20 +49,15 @@ namespace KnowlEdge.Models
             }
             return Usuario;
         }
-        public static string TraerImagenXUsuario(int? pidUsuario)
+        public static string TraerImagenXUsuario(int pidUsuario)
         {
-            if (pidUsuario != 0)
+            string linkImagen;
+            using (SqlConnection db = new SqlConnection(_connectionString))
             {
-                string? linkImagen;
-                using (SqlConnection db = new SqlConnection(_connectionString))
-                {
-                    string sql = "SP_TraerImagenXUsuario";
-                    linkImagen = db.QueryFirstOrDefault(sql, new {IdUsuario = @pidUsuario});
-                }
-                return linkImagen;
+                string sql = "SP_TraerImagenXUsuario";
+                linkImagen = db.QueryFirstOrDefault<string>(sql, new {@IdUsuario = pidUsuario}).ToString();
             }
-            else
-            return null;
+            return linkImagen;
         }
 
         //DEBATES
