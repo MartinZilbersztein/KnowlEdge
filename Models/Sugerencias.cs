@@ -13,7 +13,7 @@ namespace KnowlEdge.Models
             ContenidoSugerencia = contenidosugerencia;
         }
 
-        public void CrearSugerencia(string tituloSugerencia, string contenidoSugerencia)
+        static public void CrearSugerencia(string tituloSugerencia, string contenidoSugerencia)
         {
             BD.CrearSugerencia(Sesion.UsuarioActual.IdUsuario, tituloSugerencia, contenidoSugerencia);
         }

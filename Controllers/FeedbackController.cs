@@ -9,11 +9,15 @@ public class FeedbackController : Controller
         HeaderViewBag();
         return View();
     }
-    public IActionResult Sugerencias(){
+    public IActionResult SugerenciasView(){
         HeaderViewBag();
-        return View();
+        return View("Sugerencias");
     }
-
+    public IActionResult EnviarSugerencia(string titulo, string contenido){
+        HeaderViewBag();
+        Sugerencias.CrearSugerencia(titulo, contenido);
+        return RedirectToAction("Index", "Home");
+    }
     public void HeaderViewBag()
     {
         ViewBag.InicioSesion = false;
