@@ -1149,3 +1149,14 @@ input {
 .select option{
   font-family:'Rosario';
 }
+
+/* Campañas */
+.campanias{
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 1%;
+}
+.camp-card{
+  margin-bottom: 3%;
+}
