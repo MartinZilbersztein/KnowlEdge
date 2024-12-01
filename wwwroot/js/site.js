@@ -74,55 +74,137 @@
 // });
 // Selecciona todos los contenedores de carruseles
 // Selecciona todos los contenedores de carruseles
-document.querySelectorAll('.busquedas-contenedor').forEach(carouselContainer => {
-  const prevButton = carouselContainer.querySelector('.arrow-left');
-  const nextButton = carouselContainer.querySelector('.arrow-right');
-  const carousel = carouselContainer.querySelector('.busquedas');
-  const cards = carousel.querySelectorAll('.card');
+// document.querySelectorAll('.busquedas-contenedor').forEach(carouselContainer => {
+//   const prevButton = carouselContainer.querySelector('.arrow-left');
+//   const nextButton = carouselContainer.querySelector('.arrow-right');
+//   const carousel = carouselContainer.querySelector('.busquedas');
+//   const cards = carousel.querySelectorAll('.card');
   
-  // Ajustamos el cálculo de cardWidth para que se alinee correctamente con el diseño
-  const cardWidth = cards[0].offsetWidth + parseInt(getComputedStyle(cards[0]).marginRight) * 2; // El doble de margen, ya que hay un margen a ambos lados
+//   // Ajustamos el cálculo de cardWidth para que se alinee correctamente con el diseño
+//   const cardWidth = cards[0].offsetWidth + parseInt(getComputedStyle(cards[0]).marginRight) * 2; // El doble de margen, ya que hay un margen a ambos lados
   
-  const visibleCards = 4;  // Número de cards visibles
-  const totalCards = cards.length;
+//   const visibleCards = 4;  // Número de cards visibles
+//   const totalCards = cards.length;
 
-  let currentTransform = 0;
+//   let currentTransform = 0;
 
-  // Función para mover el carrusel a la derecha
-  function moveRight() {
-    // Evitar que se desplace más allá del final
-    if (Math.abs(currentTransform) >= (totalCards - visibleCards) * cardWidth) return; 
-    currentTransform -= cardWidth;
-    carousel.style.transform = `translateX(${currentTransform}px)`;
+//   // Función para mover el carrusel a la derecha
+//   function moveRight() {
+//     // Evitar que se desplace más allá del final
+//     if (Math.abs(currentTransform) >= (totalCards - visibleCards) * cardWidth) return; 
+//     currentTransform -= cardWidth;
+//     carousel.style.transform = `translateX(${currentTransform}px)`;
 
-    // Desactivar el botón de "next" si llegamos al final
-    if (Math.abs(currentTransform) >= (totalCards - visibleCards) * cardWidth) {
-      nextButton.disabled = true;
+//     // Desactivar el botón de "next" si llegamos al final
+//     if (Math.abs(currentTransform) >= (totalCards - visibleCards) * cardWidth) {
+//       nextButton.disabled = true;
+//     }
+//     prevButton.disabled = false;
+//   }
+
+//   // Función para mover el carrusel a la izquierda
+//   function moveLeft() {
+//     // Evitar que se desplace más allá del inicio
+//     if (currentTransform >= 0) return; 
+//     currentTransform += cardWidth;
+//     carousel.style.transform = `translateX(${currentTransform}px)`;
+
+//     // Desactivar el botón de "prev" si estamos en el inicio
+//     if (currentTransform >= 0) {
+//       prevButton.disabled = true;
+//     }
+//     nextButton.disabled = false;
+//   }
+
+//   // Añadir eventos de clic a los botones de navegación
+//   prevButton.addEventListener('click', moveLeft);
+//   nextButton.addEventListener('click', moveRight);
+
+//   // Desactivar el botón de "prev" al principio
+//   if (currentTransform >= 0) {
+//     prevButton.disabled = true;
+//   }
+// });
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const popupOverlay = document.getElementById("popupOverlay");
+  const closePopup = document.getElementById("closePopup");
+  const questionIcon = document.querySelector(".question-icon");
+
+  // Mostrar el popup
+  questionIcon.addEventListener("click", () => {
+    popupOverlay.classList.add("show"); // Agregar la clase para mostrar
+  });
+
+  // Cerrar el popup
+  closePopup.addEventListener("click", () => {
+    popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
+  });
+
+  // Cerrar al hacer clic fuera del popup
+  popupOverlay.addEventListener("click", (e) => {
+    if (e.target === popupOverlay) {
+      popupOverlay.classList.remove("show");
     }
-    prevButton.disabled = false;
-  }
-
-  // Función para mover el carrusel a la izquierda
-  function moveLeft() {
-    // Evitar que se desplace más allá del inicio
-    if (currentTransform >= 0) return; 
-    currentTransform += cardWidth;
-    carousel.style.transform = `translateX(${currentTransform}px)`;
-
-    // Desactivar el botón de "prev" si estamos en el inicio
-    if (currentTransform >= 0) {
-      prevButton.disabled = true;
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { // Si la tecla presionada es "Esc"
+      popupOverlay.classList.remove("show"); // Cierra el popup
     }
-    nextButton.disabled = false;
-  }
-
-  // Añadir eventos de clic a los botones de navegación
-  prevButton.addEventListener('click', moveLeft);
-  nextButton.addEventListener('click', moveRight);
-
-  // Desactivar el botón de "prev" al principio
-  if (currentTransform >= 0) {
-    prevButton.disabled = true;
-  }
+  });
 });
 
+
+/*CARRUSEL*/
+let indiceActual = 0;
+const cards = document.querySelectorAll('.card'); // Seleccionamos todas las cards
+const totalCards = cards.length; // Total de cards
+const flechaIzquierda = document.querySelector('.arrow-left'); // Flecha izquierda
+const flechaDerecha = document.querySelector('.arrow-right'); // Flecha derecha
+const carrusel = document.querySelector('.busquedas'); // Contenedor del carrusel
+
+const cardsPorPagina = 4; // Número de cards visibles al mismo tiempo
+
+// Función para mover el carrusel
+function moverCarrusel(direccion) {
+  indiceActual += direccion; // Cambiar el índice
+
+  // Limitar el índice dentro del rango válido
+  if (indiceActual < 0) {
+    indiceActual = 0; // No permitir desplazarse más allá del inicio
+  }
+  if (indiceActual > totalCards - cardsPorPagina) {
+    indiceActual = totalCards - cardsPorPagina; // No permitir desplazarse más allá del final
+  }
+
+  // Desplazar el carrusel
+  carrusel.style.transform = `translateX(-${indiceActual * (100 / cardsPorPagina)}%)`;
+
+  // Actualizar visibilidad de las flechas
+  actualizarFlechas();
+}
+
+// Función para actualizar la visibilidad de las flechas
+function actualizarFlechas() {
+  // Flecha izquierda: ocultar si estamos en el inicio
+  if (indiceActual === 0) {
+    flechaIzquierda.classList.add('disabled');
+  } else {
+    flechaIzquierda.classList.remove('disabled');
+  }
+
+  // Flecha derecha: ocultar si estamos en el final
+  if (indiceActual === totalCards - cardsPorPagina) {
+    flechaDerecha.classList.add('disabled');
+  } else {
+    flechaDerecha.classList.remove('disabled');
+  }
+}
+
+// Inicializamos las flechas en el estado correcto
+actualizarFlechas();
+
+// Agregar evento a las flechas
+flechaIzquierda.addEventListener('click', () => moverCarrusel(-1)); // Flecha izquierda
+flechaDerecha.addEventListener('click', () => moverCarrusel(1)); // Flecha derecha

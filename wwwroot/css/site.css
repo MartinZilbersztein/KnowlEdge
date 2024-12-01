@@ -416,15 +416,11 @@ a{
 .feature {
   display: flex;
   align-items: center;
-  gap: 10px;
+  flex-direction: column;
 }
 
-.icon-placeholder {
-  width: 9vh;
-  height: 9vh;
-  background-color: white;
-  border-radius: 50%;
-  opacity: 0.7;
+.icono{
+  width:9vh;
 }
 
 .feature-p {
@@ -432,15 +428,147 @@ a{
   font-size: 1.3rem;
 }
 
+/*POPUP/
+/* Estilo del overlay */
+/* Overlay (popup oculto inicialmente) */
+/* Overlay (popup oculto inicialmente) */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+
+  /* Animación inicial (oculto) */
+  opacity: 0;  /* Totalmente transparente */
+  pointer-events: none; /* No permite clics cuando está oculto */
+  visibility: hidden; /* Invisible */
+  transform: translateY(30px); /* Desplazado hacia abajo */
+  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0.5s; /* Control de animaciones */
+}
+
+/* Mostrar el popup con deslizamiento desde abajo */
+.popup-overlay.show {
+  opacity: 1;  /* Visible */
+  pointer-events: auto; /* Habilitar interacciones */
+  visibility: visible; /* Hacerlo visible */
+  transform: translateY(0);  /* Deslizar al lugar original */
+  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0s; /* Animación de apertura */
+}
+
+/* Contenido del popup */
+.popup-content {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90vh;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+/* Botón de cerrar */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Estilo del contenido del popup */
+
+
+/* Botón de cerrar */
+.cerrar-container{
+  display:flex;
+  justify-content: start;
+  align-items:start;
+}
+.cerrar-container .close-btn {
+  position: absolute;
+  background: none;
+  border: none;
+  font-size:4vh;
+  cursor: pointer;
+}
+
+/* Título del popup */
+.popup-content h2 {
+  color: #002e87;
+  font-family: Arial, sans-serif;
+}
+
+/* Texto del popup */
+.popup-content p {
+  font-size: 16px;
+  color: #333333;
+  font-family: Arial, sans-serif;
+  margin: 10px 0;
+}
+
+
+/*CONTENIDO DE POPUP*/
+.instrucciones{
+  display:flex;
+  flex-direction: column;
+  margin-top:10%;
+  gap:50px;
+}
+.instrucciones .instruccion{
+  display:flex;
+  justify-content: space-around;
+}
+
+.instrucciones .instruccion .imagen-instruccion img{
+  width:30vh;
+}
+.texto-instruccion{
+  display:flex;
+  align-items:center;
+  width:30vh;
+}
+
 /*VERIFICAR (Index)*/
-.buscar{
+.buscar {
   margin-top: 5%;
 }
+
+.contenedor-centro {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.buscar .buscador-icono {
+  display: flex;
+  justify-content: center; 
+  width: 100%;
+}
+
+.texto-buscar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.question-icon {
+}
+
+
 
 .buscar .textoBuscar{
   font-size: 250%;
   color: #1924A5;
   font-weight: bold;
+  text-align:center;
 }
 
 .buscar .buscador input {
@@ -448,7 +576,7 @@ a{
   height: 3.5rem;
   border-radius: 7px;
   border: 1px solid #1924A5;
-  font-size: 1.8rem;
+  font-size: 1.4rem;
   box-sizing: border-box;
 }
 
@@ -458,15 +586,25 @@ a{
 
 .input-container {
   position: relative;
+  display:flex;
+  justify-content: center;
 }
-
+.contenedor-busqueda{
+  display:flex;
+  justify-content: end;
+  align-items:center;
+}
 .input-container i {
-  position: absolute;
-  right: 10px;
-  top: 50%;
-  transform: translateY(-50%);
   font-size: 1.8rem; 
   color: #1924A5;
+  position:absolute;
+  margin-right:1%;
+}
+.lupa-verificar{
+  font-size: 1.8rem; 
+  color: #1924A5;
+  position:absolute;
+  margin-right:1%;
 }
 
 
@@ -1159,4 +1297,50 @@ input {
 }
 .camp-card{
   margin-bottom: 3%;
+}
+
+
+
+/*PROBANDO CARDS*/
+.carrusel-container {
+  position: relative;
+  width: 80%; /* Puedes ajustar el ancho a tu gusto */
+  margin: auto;
+  overflow: hidden;
+}
+
+.carrusel {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.cardPrueba {
+  flex: 0 0 25%; /* Cada card ocupa el 25% del ancho del carrusel */
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 5px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-size: 2rem;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.izquierda {
+  left: 0;
+}
+
+.derecha {
+  right: 0;
 }
