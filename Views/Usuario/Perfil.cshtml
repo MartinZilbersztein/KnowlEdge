@@ -14,42 +14,130 @@
       </div>
     </div>
     
-    <form class="profile-form">
-      <div class="inputusuario">
-        <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" placeholder="Placeholder" />
-      </div>
-      <div class="inputusuario">
-        <label for="apellido">Apellido</label>
-        <input type="text" id="apellido" placeholder="Placeholder" />
-      </div>
-      <div class="inputusuario">
-        <label for="usuario">Usuario</label>
-        <input type="text" id="usuario" placeholder="Placeholder" />
-      </div>
-      <div class="inputusuario">
-        <label for="mail">Mail</label>
-        <input type="email" id="mail" placeholder="Placeholder" />
-      </div>
-      <div class="contenedor-guardar">
-        <button class="guardar btn btn-primary">Guardar</button>
-      </div>
-    </form>
-      <button type="button" class="history-button">
+    <div class="perfil-editando">
+        <form class="profile-form">
+          <div class="inputusuario">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Placeholder" />
+          </div>
+          <div class="inputusuario">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Placeholder" />
+          </div>
+          <div class="inputusuario">
+            <label for="usuario">Usuario</label>
+            <input type="text" id="usuario" name="usuario"placeholder="Placeholder" />
+          </div>
+          <div class="inputusuario">
+            <label for="mail">Mail</label>
+            <input type="email" id="mail" name="mail"placeholder="Placeholder" />
+          </div>
+          <div class="contenedor-guardar">
+            <button class="guardar btn btn-primary">Guardar</button>
+          </div>
+      </form>
+    </div>
+  
+      <button type="button" class="history-button" id="changePasswordBtn">
         <i class="fa-solid fa-lock"></i>Cambiar contraseña 
       </button>
       <button type="button" class="history-button">
         <i class="fa-regular fa-clock"></i>Historial
       </button>
-      <button type="button" class="history-button">
+      <button type="button" class="history-button" id="deleteAccountBtn">
         <i class="fa-solid fa-trash"></i>Eliminar cuenta</i> 
       </button>
-      <button type="button" class="history-button">
+      <button type="button" class="history-button" id="logOutBtn">
         <i class="fa-solid fa-right-from-bracket"></i>Cerrar sesión 
       </button>
       
     
   </div>
 </div>
+
+@*Popup de eliminar cuenta*@
+<div class="delete-account-overlay" id="deleteAccountOverlay">
+  <div class="delete-account-content">
+    <div class="cerrar-container">
+      <button class="close-btn" id="closePopup">&times;</button> <!-- Botón de cerrar -->
+    </div>
+    <div class="imagen-advertencia">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="12vh" fill="#f66151"><path d="m40-120 440-760 440 760H40Zm115.33-66.67h649.34L480-746.67l-324.67 560ZM482.78-238q14.22 0 23.72-9.62 9.5-9.61 9.5-23.83 0-14.22-9.62-23.72-9.61-9.5-23.83-9.5-14.22 0-23.72 9.62-9.5 9.62-9.5 23.83 0 14.22 9.62 23.72 9.62 9.5 23.83 9.5Zm-33.45-114H516v-216h-66.67v216ZM480-466.67Z"/></svg>
+    </div>
+    
+    <h3>¿Deseás eliminar tu cuenta?</h3>
+    <p>Este proceso no se puede deshacer.</p>
+    <p>Si así lo querés, escribí "delete".</p>
+    <form class="formeliminarcuenta" id="deleteAccountForm">
+      <input required type="text" name="confirmacion" class="input-eliminar-cuenta" placeholder="Escribí 'delete' para borrar definitivamente tu cuenta">
+      <div class="delete-account-actions">
+        <button class="cancel-delete-btn" id="cancelDeleteBtn">Cancelar</button>
+        <button type="submit" class="confirm-delete-btn" id="confirmDeleteBtn">Eliminar cuenta</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+@*POPUP CUENTA ELIMINADA*@
+<div class="deleted-account-overlay" id="deletedAccountOverlay">
+  <div class="deleted-account-content">
+    <div class="cerrar-container">
+      <button class="close-btn" id="closePopup">&times;</button> <!-- Botón de cerrar -->
+    </div>
+    <div class="imagen-advertencia">
+      <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#0e8d21"><path d="M422-297.33 704.67-580l-49.34-48.67L422-395.33l-118-118-48.67 48.66L422-297.33ZM480-80q-82.33 0-155.33-31.5-73-31.5-127.34-85.83Q143-251.67 111.5-324.67T80-480q0-83 31.5-156t85.83-127q54.34-54 127.34-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 82.33-31.5 155.33-31.5 73-85.5 127.34Q709-143 636-111.5T480-80Zm0-66.67q139.33 0 236.33-97.33t97-236q0-139.33-97-236.33t-236.33-97q-138.67 0-236 97-97.33 97-97.33 236.33 0 138.67 97.33 236 97.33 97.33 236 97.33ZM480-480Z"/></svg>    
+    </div>
+    <h3>Tu cuenta ha sido eliminada satisfactoriamente</h3>
+    <button class="primary-btn">Inicio</button>
+    <button class="secondary-btn">Crear una nueva cuenta</button>
+  </div>
+</div>
+
+@*POPUP CERRAR SESIÓN*@
+<div class="log-out-overlay" id="logOutOverlay">
+  <div class="delete-account-content">
+    <div class="cerrar-container">
+      <button class="close-btn" id="cerrarPopup">&times;</button> <!-- Botón de cerrar -->
+    </div>
+    <div class="imagen-advertencia">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="10vh" fill="#E0E809"><path d="M428.67-326.67q.66-75 15.83-108.83t59.5-73.83q41.67-37.34 63.83-67.84 22.17-30.5 22.17-66.5 0-43.66-29.17-72.66-29.16-29-81.5-29-51.66 0-79.16 30t-39.84 62L270-692.67q21.67-60.66 75.33-104Q399-840 479.33-840q101.67 0 156.5 56.5 54.84 56.5 54.84 135.83 0 48.67-20.84 86.5-20.83 37.84-66.16 81.5-49 47-59.17 71.84-10.17 24.83-10.83 81.16h-105ZM479.33-80Q449-80 427.5-101.5T406-153.33q0-30.34 21.5-51.84 21.5-21.5 51.83-21.5 30.34 0 51.84 21.5 21.5 21.5 21.5 51.84 0 30.33-21.5 51.83T479.33-80Z"/></svg>    
+    </div>
+    <h3>¿Deseás cerrar sesión?</h3>
+      <div class="delete-account-actions">
+        <button class="secondary-btn" id="cancelLogOutBtn">Cancelar</button>
+        <a asp-area="" asp-controller="Usuario" asp-action="CerrarSesion"><button class="primary-btn">Confirmar</button></a>
+      </div>
+  </div>
+</div>
+
+@*POPUP CAMBIAR CONTRASEÑA*@
+<div class="change-password-overlay" id="changePasswordOverlay">
+  <div class="delete-account-content">
+    <div class="cerrar-container">
+      <button class="close-btn" id="cerrarPopupPassword">&times;</button> <!-- Botón de cerrar -->
+    </div>
+    <div class="imagen-advertencia">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="10vh" fill="#3280FF"><path d="M280-408q-29.67 0-50.83-21.17Q208-450.33 208-480q0-29.67 21.17-50.83Q250.33-552 280-552q29.67 0 50.83 21.17Q352-509.67 352-480q0 29.67-21.17 50.83Q309.67-408 280-408Zm0 168q-100 0-170-70T40-480q0-100 70-170t170-70q70.33 0 124.5 33.67 54.17 33.66 85.5 97.66h354.67L960-473.33l-171.33 162L703.33-374 618-311.33l-78.33-60H490q-27.33 58-81.17 94.66Q355-240 280-240Zm0-66.67q57.33 0 104.17-37Q431-380.67 445-438h117.67L618-394.33l86-62.34L782.33-397 864-474.67 816.67-522H445q-12.67-54.67-58.83-93Q340-653.33 280-653.33q-72 0-122.67 50.66Q106.67-552 106.67-480t50.66 122.67Q208-306.67 280-306.67Z"/></svg>    
+    </div>
+    <h3>Cambiar contraseña</h3>
+      <form id="cambiarContraseña">
+        <div class="inputscontraseña"
+          <div class="contraseñaInput">
+            <label>Nueva contraseña</label>
+            <input type="password" name="contraseña">
+          </div>
+          <div class="contraseñaInput">
+            <label>Confirmar contraseña</label>
+            <input type="password" name="confirmacionContraseña">
+          </div>
+        
+        <div class="delete-account-actions">
+          <button class="secondary-btn" id="cancelChangePasswordBtn">Cancelar</button>
+          <a asp-area="" asp-controller="Usuario" asp-action="CerrarSesion"><button class="primary-btn">Confirmar</button></a>
+        </div>
+      </form>
+  </div>
+</div>
+
 
 

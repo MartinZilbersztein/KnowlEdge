@@ -51,5 +51,23 @@ namespace KnowlEdge.Models
         {
             return BD.TraerImagenXUsuario(idUsuario);
         }
+        public static void EliminarCuenta()
+        {
+            BD.EliminarCuenta(Sesion.UsuarioActual.IdUsuario);
+        }
+        public static void CerrarSesion()
+        {
+            Sesion.CerrarSesion(Sesion.UsuarioActual);
+        }
+        public static bool CambiarContraseña(string contraseña, string confirmacionContraseña)
+        {
+            bool sePudoCambiar = false;
+            if (contraseña == confirmacionContraseña)
+            {
+                BD.CambiarContraseña(contraseña);
+                sePudoCambiar = true;
+            }
+            return sePudoCambiar;
+        }   
     }
 }

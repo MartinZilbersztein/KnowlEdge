@@ -35,7 +35,8 @@ public class UsuarioController : Controller
     public IActionResult Perfil()
     {
         HeaderViewBag();
-        return View();
+        if (Sesion.UsuarioActual.IdUsuario != null) return View();
+        else return RedirectToAction("IniciarSesion");
     }
 
     public void HeaderViewBag()
@@ -46,5 +47,30 @@ public class UsuarioController : Controller
             ViewBag.Foto = Sesion.UsuarioActual.URLImagen;
             ViewBag.InicioSesion = true;
         }
+    }
+    [HttpPost]
+    public IActionResult EliminarCuenta(string confirmacion)
+    {
+        if (confirmacion == "delete")
+        {
+            Models.Usuarios.EliminarCuenta();
+            return Json(new {success=true});
+        }
+        else
+        return Json(new { success = false, message = "Confirmación incorrecta." });
+    }
+    public IActionResult CerrarSesion()
+    {
+        Usuarios.CerrarSesion();
+        return View("IniciarSesion");
+    }
+    [HttpPost]
+    public IActionResult CambiarContraseña(string contraseña, string confirmacionContraseña)
+    {
+        bool sePudoCambiar = Usuarios.CambiarContraseña(contraseña, confirmacionContraseña);
+        if (sePudoCambiar)
+        return Json(new{success =true} );
+        else
+        return Json(new {success=false});
     }
 }

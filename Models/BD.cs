@@ -60,6 +60,25 @@ namespace KnowlEdge.Models
             return linkImagen;
         }
 
+        public static void CambiarContraseña(string contraseña)
+        {
+            int idUsuario = Sesion.UsuarioActual.IdUsuario;
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_CambiarContraseña";
+                db.Execute(sql, new {@Contraseña = contraseña, @IdUsuario = idUsuario});
+            }
+        }
+
+        public static void EliminarCuenta(int pidUsuario)
+        {
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_EliminarCuenta";
+                db.Execute(sql, new {@IdUsuario = pidUsuario});
+            }
+        }
+
         //DEBATES
         public static void CrearDebate(int idUsuario, string nombre, string descripcion, string? foto, int idTema, DateTime fechaCreacion)
         {

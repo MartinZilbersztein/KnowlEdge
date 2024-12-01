@@ -126,85 +126,226 @@
 //   }
 // });
 
+/*POPUP INDEX*/
+if (document.querySelector('.question-icon'))
+{
+  document.addEventListener("DOMContentLoaded", () => {
+    const popupOverlay = document.getElementById("popupOverlay");
+    const closePopup = document.getElementById("closePopup");
+    const questionIcon = document.querySelector(".question-icon");
 
-document.addEventListener("DOMContentLoaded", () => {
-  const popupOverlay = document.getElementById("popupOverlay");
-  const closePopup = document.getElementById("closePopup");
-  const questionIcon = document.querySelector(".question-icon");
-
-  // Mostrar el popup
-  questionIcon.addEventListener("click", () => {
-    popupOverlay.classList.add("show"); // Agregar la clase para mostrar
-  });
-
-  // Cerrar el popup
-  closePopup.addEventListener("click", () => {
-    popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
-  });
-
-  // Cerrar al hacer clic fuera del popup
-  popupOverlay.addEventListener("click", (e) => {
-    if (e.target === popupOverlay) {
-      popupOverlay.classList.remove("show");
+    if (!questionIcon) {
+      console.error("El botón 'question-icon' no se encontró.");
     }
+
+    // Mostrar el popup
+    questionIcon.addEventListener("click", () => {
+      console.log("¡Clic en el icono de pregunta!");
+      popupOverlay.classList.add("show"); // Agregar la clase para mostrar
+    });
+
+    // Cerrar el popup
+    closePopup.addEventListener("click", () => {
+      console.log("Cerrando el popup...");
+      popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
+    });
+
+    // Cerrar al hacer clic fuera del popup
+    popupOverlay.addEventListener("click", (e) => {
+      if (e.target === popupOverlay) {
+        console.log("Clic fuera del popup, cerrando...");
+        popupOverlay.classList.remove("show");
+      }
+    });
+
+    // Cerrar con la tecla "Esc"
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") { // Si la tecla presionada es "Esc"
+        console.log("Tecla ESC presionada, cerrando popup...");
+        popupOverlay.classList.remove("show"); // Cierra el popup
+      }
+    });
   });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") { // Si la tecla presionada es "Esc"
-      popupOverlay.classList.remove("show"); // Cierra el popup
-    }
-  });
-});
-
-
-/*CARRUSEL*/
-let indiceActual = 0;
-const cards = document.querySelectorAll('.card'); // Seleccionamos todas las cards
-const totalCards = cards.length; // Total de cards
-const flechaIzquierda = document.querySelector('.arrow-left'); // Flecha izquierda
-const flechaDerecha = document.querySelector('.arrow-right'); // Flecha derecha
-const carrusel = document.querySelector('.busquedas'); // Contenedor del carrusel
-
-const cardsPorPagina = 4; // Número de cards visibles al mismo tiempo
-
-// Función para mover el carrusel
-function moverCarrusel(direccion) {
-  indiceActual += direccion; // Cambiar el índice
-
-  // Limitar el índice dentro del rango válido
-  if (indiceActual < 0) {
-    indiceActual = 0; // No permitir desplazarse más allá del inicio
-  }
-  if (indiceActual > totalCards - cardsPorPagina) {
-    indiceActual = totalCards - cardsPorPagina; // No permitir desplazarse más allá del final
-  }
-
-  // Desplazar el carrusel
-  carrusel.style.transform = `translateX(-${indiceActual * (100 / cardsPorPagina)}%)`;
-
-  // Actualizar visibilidad de las flechas
-  actualizarFlechas();
 }
 
-// Función para actualizar la visibilidad de las flechas
-function actualizarFlechas() {
-  // Flecha izquierda: ocultar si estamos en el inicio
-  if (indiceActual === 0) {
-    flechaIzquierda.classList.add('disabled');
-  } else {
-    flechaIzquierda.classList.remove('disabled');
-  }
+/*POPUP ELIMINAR CUENTA*/
+// if (document.getElementById('deleteAccountBtn'))
+{
+    document.addEventListener("DOMContentLoaded", () => {
+    const deleteAccountOverlay = document.getElementById("deleteAccountOverlay");
+    const closeDeleteAccountPopup = document.getElementById("closePopup");
+    const deleteAccountBtn = document.getElementById("deleteAccountBtn");
+    const confirmDeleteBtn = document.getElementById("confirmDeleteBtn");
+    const cancelDeleteBtn = document.getElementById("cancelDeleteBtn");
 
-  // Flecha derecha: ocultar si estamos en el final
-  if (indiceActual === totalCards - cardsPorPagina) {
-    flechaDerecha.classList.add('disabled');
-  } else {
-    flechaDerecha.classList.remove('disabled');
-  }
+    deleteAccountBtn.addEventListener("click", () => {
+      deleteAccountOverlay.classList.add("show"); // Mostrar el popup
+    });
+
+    // Cerrar el popup
+    closeDeleteAccountPopup.addEventListener("click", () => {
+      deleteAccountOverlay.classList.remove("show"); // Ocultar el popup
+    });
+
+    // Cancelar la acción de eliminación
+    cancelDeleteBtn.addEventListener("click", () => {
+      deleteAccountOverlay.classList.remove("show"); // Ocultar el popup
+    });
+
+    // Confirmar la eliminación
+    confirmDeleteBtn.addEventListener("click", () => {
+      deleteAccountOverlay.classList.remove("show"); // Ocultar el popup
+      
+      document.addEventListener("DOMContentLoaded", () => {
+        const deleteAccountForm = document.getElementById("deleteAccountForm");
+    
+        // Enviar el formulario con AJAX
+        deleteAccountForm.addEventListener("submit", (e) => {
+          e.preventDefault(); // Prevenir el comportamiento por defecto del formulario
+      
+          // Obtener el valor de confirmación
+          const confirmacion = document.querySelector('input[name="confirmacion"]').value.trim();
+      
+          if (confirmacion === "delete") {
+              // Si la confirmación es correcta, hacer la solicitud AJAX
+              fetch('/Usuario/EliminarCuenta', {
+                  method: 'POST', // Método POST
+                  body: new FormData(deleteAccountForm), // Enviar el formulario
+                  headers: {
+                      // Si es necesario, agrega el CSRF token u otros encabezados aquí
+                  }
+              })
+              .then(response => response.json()) // Convertir la respuesta en formato JSON
+              .then(data => {
+                  if (data.success) {
+                      // Si la eliminación fue exitosa, mostrar un mensaje o popup
+                      const deletedAccountOverlay = document.getElementById("deleteAccountOverlay");
+                      deletedAccountOverlay.classList.add("show"); // Mostrar el popup
+                  } else {
+                      // Si la eliminación falló, mostrar el mensaje de error
+                      alert("Error: " + data.message);
+                  }
+              })
+              .catch(error => {
+                  console.error('Error al eliminar la cuenta:', error);
+                  alert('Hubo un problema al procesar tu solicitud.');
+              });
+          } else {
+              alert("Por favor, escribe 'delete' para confirmar.");
+          }
+      });
+    });
+    
+      
+    });
+
+    // Cerrar al hacer clic fuera del popup
+    deleteAccountOverlay.addEventListener("click", (e) => {
+      if (e.target === deleteAccountOverlay) {
+        deleteAccountOverlay.classList.remove("show");
+      }
+    });
+
+    // Cerrar con la tecla "Esc"
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        deleteAccountOverlay.classList.remove("show"); // Cerrar el popup
+      }
+    });
+  });
 }
 
-// Inicializamos las flechas en el estado correcto
-actualizarFlechas();
 
-// Agregar evento a las flechas
-flechaIzquierda.addEventListener('click', () => moverCarrusel(-1)); // Flecha izquierda
-flechaDerecha.addEventListener('click', () => moverCarrusel(1)); // Flecha derecha
+/*POPUP CERRAR SESIÓN*/
+if (document.querySelector('.log-out-overlay'))
+  {
+    document.addEventListener("DOMContentLoaded", () => {
+      const popupOverlay = document.getElementById("logOutOverlay");
+      const closePopup = document.getElementById("cerrarPopup");
+      const questionIcon = document.getElementById("logOutBtn");
+      const botonCancelar = document.getElementById("cancelLogOutBtn");
+      if (!questionIcon) {
+        console.error("El botón 'question-icon' no se encontró.");
+      }
+  
+      // Mostrar el popup
+      questionIcon.addEventListener("click", () => {
+        popupOverlay.classList.add("show"); // Agregar la clase para mostrar
+      });
+  
+      // Cerrar el popup
+      closePopup.addEventListener("click", () => {
+        console.log("Cerrando el popup...");
+        popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
+      });
+  
+      // Cerrar al hacer clic fuera del popup
+      popupOverlay.addEventListener("click", (e) => {
+        if (e.target === popupOverlay) {
+          console.log("Clic fuera del popup, cerrando...");
+          popupOverlay.classList.remove("show");
+        }
+      });
+  
+      // Cerrar con la tecla "Esc"
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") { // Si la tecla presionada es "Esc"
+          console.log("Tecla ESC presionada, cerrando popup...");
+          popupOverlay.classList.remove("show"); // Cierra el popup
+        }
+      });
+      
+      botonCancelar.addEventListener("click", () => {
+        console.log("Cerrando el popup...");
+        popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
+      });
+      
+    });
+  }
+
+  /*POPUP CAMBIAR CONTRASEÑA*/
+  if (document.querySelector('.change-password-overlay'))
+    {
+      document.addEventListener("DOMContentLoaded", () => {
+        const popupOverlay = document.getElementById("changePasswordOverlay");
+        const closePopup = document.getElementById("cerrarPopupPassword");
+        const questionIcon = document.getElementById("changePasswordBtn");
+        const botonCancelar = document.getElementById("cancelChangePasswordBtn");
+        if (!questionIcon) {
+          console.error("El botón 'question-icon' no se encontró.");
+        }
+    
+        // Mostrar el popup
+        questionIcon.addEventListener("click", () => {
+          popupOverlay.classList.add("show"); // Agregar la clase para mostrar
+        });
+    
+        // Cerrar el popup
+        closePopup.addEventListener("click", () => {
+          console.log("Cerrando el popup...");
+          popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
+        });
+    
+        // Cerrar al hacer clic fuera del popup
+        popupOverlay.addEventListener("click", (e) => {
+          if (e.target === popupOverlay) {
+            console.log("Clic fuera del popup, cerrando...");
+            popupOverlay.classList.remove("show");
+          }
+        });
+    
+        // Cerrar con la tecla "Esc"
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") { // Si la tecla presionada es "Esc"
+            console.log("Tecla ESC presionada, cerrando popup...");
+            popupOverlay.classList.remove("show"); // Cierra el popup
+          }
+        });
+        
+        botonCancelar.addEventListener("click", () => {
+          console.log("Cerrando el popup...");
+          popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
+        });
+        
+      });
+    }
