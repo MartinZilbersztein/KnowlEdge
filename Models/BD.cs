@@ -4,7 +4,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-06;DataBase='Knowl Edge';Trusted_Connection=true;";
+        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=ContraseñaDeQuienUseEstoEnLinux;";
 
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
@@ -60,6 +60,16 @@ namespace KnowlEdge.Models
             return linkImagen;
         }
 
+        public static int CambiarDatos(int idusuario, string usuario, string apodo, string mail)
+        {
+            int sePudoCambiar;
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_CambiarDatos";
+                sePudoCambiar = db.QueryFirstOrDefault(sql, new {IdUsuario = @idusuario, NombreUsuario = @usuario, Apodo = @apodo, Mail = @mail });
+            }
+            return sePudoCambiar;
+        }
         public static void CambiarContraseña(string contraseña)
         {
             int idUsuario = Sesion.UsuarioActual.IdUsuario;

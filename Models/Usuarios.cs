@@ -59,6 +59,12 @@ namespace KnowlEdge.Models
         {
             Sesion.CerrarSesion(Sesion.UsuarioActual);
         }
+        
+        public static int CambiarDatos(string? usuario, string? nombre, string? apodo, string? mail)
+        {
+            int sePudoCambiar = BD.CambiarDatos(Sesion.UsuarioActual.IdUsuario, usuario, apodo, mail);
+            return sePudoCambiar;
+        }
         public static bool CambiarContraseña(string contraseña, string confirmacionContraseña)
         {
             bool sePudoCambiar = false;

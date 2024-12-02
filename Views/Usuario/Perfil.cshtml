@@ -15,22 +15,30 @@
     </div>
     
     <div class="perfil-editando">
-        <form class="profile-form">
-          <div class="inputusuario">
-            <label for="nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" placeholder="Placeholder" />
-          </div>
-          <div class="inputusuario">
-            <label for="apellido">Apellido</label>
-            <input type="text" id="apellido" name="apellido" placeholder="Placeholder" />
-          </div>
+        <form class="profile-form" action="@Url.Action("CambiarDatos", "Usuario")">
           <div class="inputusuario">
             <label for="usuario">Usuario</label>
-            <input type="text" id="usuario" name="usuario"placeholder="Placeholder" />
+            <input type="text" id="usuario" name="usuario" placeholder="@ViewBag.Nombre" />
+          </div>
+          <div class="inputusuario">
+            <label for="nombre">Nombre (por plan gratuito, Usuario)</label>
+            <input type="text" id="nombre" name="nombre" placeholder="@ViewBag.Nombre" />
+          </div>
+          <div class="inputusuario">
+            <label for="apellido">Apodo</label>
+            @if (@ViewBag.Apodo == null)
+            {
+              <input type="text" id="apodo" name="apodo" placeholder="Ingrese un apodo"/>
+
+            }
+            else
+            {
+              <input type="text" id="apodo" name="apodo" placeholder="@ViewBag.Apodo" />
+            }
           </div>
           <div class="inputusuario">
             <label for="mail">Mail</label>
-            <input type="email" id="mail" name="mail"placeholder="Placeholder" />
+            <input type="email" id="mail" name="mail"placeholder="@ViewBag.mail" />
           </div>
           <div class="contenedor-guardar">
             <button class="guardar btn btn-primary">Guardar</button>

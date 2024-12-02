@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using KnowlEdge.Models;
+using System.Reflection.Metadata.Ecma335;
 
 namespace KnowlEdge.Controllers;
 
@@ -35,7 +36,13 @@ public class UsuarioController : Controller
     public IActionResult Perfil()
     {
         HeaderViewBag();
-        if (Sesion.UsuarioActual.IdUsuario != null) return View();
+        if (Sesion.UsuarioActual.IdUsuario != null) 
+        {
+            ViewBag.Nombre = Sesion.UsuarioActual.NombreUsuario;
+            ViewBag.Apodo = Sesion.UsuarioActual.Apodo;
+            ViewBag.Mail = Sesion.UsuarioActual.Mail;
+            return View();
+        }
         else return RedirectToAction("IniciarSesion");
     }
 
@@ -64,6 +71,21 @@ public class UsuarioController : Controller
         Usuarios.CerrarSesion();
         return View("IniciarSesion");
     }
+    public IActionResult CambiarDatos(string? usuario, string? nombre, string? apodo, string? mail)
+    {
+        int sePudoCambiar = Usuarios.CambiarDatos(usuario, nombre, apodo, mail);
+        HeaderViewBag();
+        if (sePudoCambiar == 1)
+        {
+            return View("miperfil");
+        }
+        else
+        {
+            return View("vistadeprueba");
+        }
+        
+    }
+    
     [HttpPost]
     public IActionResult CambiarContraseña(string contraseña, string confirmacionContraseña)
     {
