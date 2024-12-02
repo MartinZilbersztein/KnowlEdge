@@ -42,7 +42,7 @@ namespace KnowlEdge.Models
             Usuarios usuario;
 
             usuario = BD.TraerUsuario(mail);
-            if (usuario != null) usuario.URLImagen = TraerImagen(Sesion.UsuarioActual.IdUsuario);
+            if (usuario != null) usuario.URLImagen = TraerImagen(usuario.IdUsuario);
             exito = usuario != null && contraseña == usuario.Contraseña;
             if (exito) Sesion.IniciarSesion(usuario);
             return exito;

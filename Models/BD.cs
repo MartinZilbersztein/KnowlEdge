@@ -5,7 +5,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=ContraseñaDeLinux";
+        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-06;DataBase='Knowl Edge';Trusted_Connection=true;";
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {
@@ -65,7 +65,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerImagenXUsuario";
-                linkImagen = db.QueryFirstOrDefault<string>(sql, new {@IdUsuario = pidUsuario});
+                linkImagen = db.QuerySingleOrDefault<string>(sql, new {@IdUsuario = pidUsuario});
             }
             return linkImagen;
         }

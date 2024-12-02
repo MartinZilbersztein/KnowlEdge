@@ -12,41 +12,40 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search_check_2" />
 </head>
 <body>
-    <div class="contenedor-total">
-        <header class="container-header">
-            <div class="logo">
+    <header class="container-header">
+        <div class="logo">
             <img class="icono" src="/images/Knowl Edge.png">
-            </div>
-            <nav class="menu">
-                <a asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
-                <a asp-area="" asp-controller="Debate" asp-action="Debates">Debates</a>
-                <a asp-area="" asp-controller="Home" asp-action="Campanias">Campaña</a>
-                <a asp-area="" asp-controller="Home" asp-action="Juegos">Juegos</a>
-            </nav>
-            <div class="search-login">
-                <form class="header-form" action="@Url.Action("VerificarNoticia", "Verificar")" style="margin-left: 6%;">
-                    <div class="search-bar">
-                        <input class="input" type="text" aria-label="Buscar">
-                        <div class="contenedor-busqueda-pequeño"
-                            <a class="lupa-verificar-pequeño" asp-area="" asp-controller="Verificar" asp-action="VerificarNoticia"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="4.1vh" fill="#1924A5"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></a>
-                        </div>
+        </div>
+        <nav class="menu">
+            <a asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
+            <a asp-area="" asp-controller="Debate" asp-action="Debates">Debates</a>
+            <a asp-area="" asp-controller="Home" asp-action="Campanias">Campaña</a>
+            <a asp-area="" asp-controller="Home" asp-action="Juegos">Juegos</a>
+        </nav>
+        <div class="search-login">
+            <form class="header-form" action="@Url.Action("VerificarNoticia", "Verificar")" style="margin-left: 6%;">
+                <div class="search-bar">
+                    <input class="input" type="text" aria-label="Buscar">
+                    <div class="contenedor-busqueda-pequeño"
+                        <a class="lupa-verificar-pequeño" asp-area="" asp-controller="Verificar" asp-action="VerificarNoticia"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="4.1vh" fill="#1924A5"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></a>
                     </div>
-                </form>
-                @if (ViewBag.InicioSesion)
-                {
-                    <div class="fotoPerfil">
-                        <a asp-area="" asp-controller="Usuario" asp-action="Perfil"><img src=@ViewBag.Foto class="imgperfil"></a>
-                    </div>
-                }
-                else
-                {
-                    <div class="login">
-                        <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
-                    </div>
-                }
-            </div>
-        </header>
-
+                </div>
+            </form>
+            @if (ViewBag.InicioSesion)
+            {
+                <div class="fotoPerfil">
+                    <a asp-area="" asp-controller="Usuario" asp-action="Perfil" class="imgperfil-a"><img src=@ViewBag.Foto class="imgperfil icono logo"></a>
+                </div>
+            }
+            else
+            {
+                <div class="login">
+                    <a class="loginTexto" asp-area="" asp-controller="Usuario" asp-action="IniciarSesion">Iniciar sesión</a>
+                </div>
+            }
+        </div>
+    </header>
+    <div class="contenedor-total">
         <div class="container">
             <main role="main" class="pb-3">
                 @RenderBody()
