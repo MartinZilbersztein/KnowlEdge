@@ -36,7 +36,7 @@ public class UsuarioController : Controller
     public IActionResult Perfil()
     {
         HeaderViewBag();
-        if (Sesion.UsuarioActual.IdUsuario != null) 
+        if (Sesion.UsuarioActual.IdUsuario > 0) 
         {
             ViewBag.Nombre = Sesion.UsuarioActual.NombreUsuario;
             ViewBag.Apodo = Sesion.UsuarioActual.Apodo;
@@ -69,7 +69,7 @@ public class UsuarioController : Controller
     public IActionResult CerrarSesion()
     {
         Usuarios.CerrarSesion();
-        return View("IniciarSesion");
+        return RedirectToAction("IniciarSesion");
     }
     public IActionResult CambiarDatos(string? usuario, string? nombre, string? apodo, string? mail)
     {
@@ -95,8 +95,8 @@ public class UsuarioController : Controller
     [HttpPost]
     public IActionResult CambiarContraseña(string contraseña)
     {
-        // Usuarios.CambiarContraseña(contraseña);
-        // return Json(new {sePudoCambiar = true});
-        return View("vistadeprueba");
+        HeaderViewBag();
+        Usuarios.CambiarContraseña(contraseña);
+        return Json(new {sePudoCambiar = true});
     }
 }

@@ -159,12 +159,15 @@ if (document.querySelector('.question-icon'))
     });
 
     // Cerrar con la tecla "Esc"
-    document.addEventListener("keydown", (e) => {
+    
+    
+      document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") { // Si la tecla presionada es "Esc"
         console.log("Tecla ESC presionada, cerrando popup...");
         popupOverlay.classList.remove("show"); // Cierra el popup
       }
     });
+  
   });
 }
 
@@ -381,14 +384,14 @@ if (document.querySelector('.log-out-overlay'))
 
 
   /*CAMBIAR CONTRASEÑA*/
-  document.getElementById('asa').addEventListener('submit', async function (event) {
+  document.getElementById('cambiarContraseña').addEventListener('submit', async function (event) {
     event.preventDefault();
 
     const formData = new FormData(event.target);
     const contraseña = formData.get('contraseña');
     const confirmacionContraseña = formData.get('confirmacionContraseña');
     const alerta = document.getElementById("alertacontraseña");
-    const popup = document.getElementById("popupExito");
+    const popupExito = document.getElementById("popupExito");
 
     // Verificar contraseñas
     if (contraseña !== confirmacionContraseña) {
@@ -399,29 +402,70 @@ if (document.querySelector('.log-out-overlay'))
     }
 
     try {
-        const response = await fetch('@Url.Action("CambiarContraseña", "Usuario")', {
-          method: 'POST',
-          body: formData
-      });
-      console.log('Respuesta del servidor:', response);
+        const response = await fetch('/Usuario/CambiarContraseña', {
+            method: 'POST',
+            body: formData
+        });
 
-        const data = await response.json();
+        // Verificar si la respuesta fue exitosa
+        if (!response.ok) {
+            throw new Error('La solicitud no fue exitosa');
+        }
 
-        if (data.sePudoCambiar) {
-            popup.querySelector('p').textContent = data.message; // Mostrar el mensaje del servidor
-            popup.classList.add('show'); // Mostrar el popup
+        // Intentar leer la respuesta como texto
+        const text = await response.text();
+        console.log('Respuesta del servidor (texto):', text);
+
+        // Si la respuesta no está vacía, intentar convertirla en JSON
+        let data;
+        try {
+            data = text ? JSON.parse(text) : null;
+        } catch (error) {
+            console.error("Error al parsear JSON:", error);
+            data = { sePudoCambiar: false, message: 'Error al procesar la respuesta del servidor' };
+        }
+
+        // Verificar si la respuesta contiene datos exitosos
+        if (data && data.sePudoCambiar) {
+            // Cerrar el formulario de cambiar contraseña (si deseas ocultarlo)
+            document.getElementById("changePasswordOverlay").classList.remove('show');
+            popupExito.classList.add('show'); // Mostrar el popup de éxito
         } else {
-            alert("Error: " + data.message); // Mostrar un mensaje de error
+            alert("Error: " + (data ? data.message : "Respuesta vacía o inválida"));
         }
     } catch (error) {
         console.error('Error al cambiar la contraseña:', error);
-        alert('Hubo un problema al procesar tu solicitud.' + error);
+        alert('Hubo un problema al procesar tu solicitud.');
     }
 });
 
-// Cerrar el popup
-document.getElementById("cerrarPopup").addEventListener('click', function () {
-    document.getElementById("popupExito").classList.remove('mostrar');
+// Cerrar el popup de éxito cuando se haga clic en el botón de cerrar
+document.getElementById("cerrarPopupExitoPassword").addEventListener('click', () => {
+  document.getElementById("popupExito").classList.remove('show');
 });
 
+document.getElementById("volver").addEventListener('click', () => {
+  document.getElementById("popupExito").classList.remove('show');
+});
+
+// Cerrar el popup de éxito si se hace clic fuera del área del popup
+
+popupExito.addEventListener("click", (e) => {
+  if (e.target === popupExito) {
+    console.log("Clic fuera del popup, cerrando...");
+    popupExito.classList.remove("show");
+  }
+});
+
+
+// Cerrar el popup de éxito con la tecla "Esc"
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { // Si la tecla presionada es "Esc"
+    console.log("Tecla ESC presionada, cerrando popup...");
+    popupExito.classList.remove("show"); // Cierra el popup
+  }
+});
+
+
   
+

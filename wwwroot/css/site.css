@@ -1435,26 +1435,37 @@ input {
 
 /*POPUP CAMBIO CONTRASEÑA*/
 .popupExitoContraseña {
+  top: 0;
+  left:0;
   position: fixed;
-  top: 50%;
-  left: 50%;
   transform: translate(-50%, -50%);
   background: white;
   border: 1px solid #ddd;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   padding: 20px;
   z-index: 1000;
-  display: none;
+  visibility: hidden;
 }
 
 .popupExitoContraseña.show {
-  display: block;
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transform: scale(1);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0s;
+}
+.popupExitoContraseña h3{
+  margin-top:1%;
+}
+.contenedorboton{
+  margin-top:3%;
+  display:flex;
+  justify-content: center;
 }
 
-.oculto {
-  display: none;
-}
+.botonVolver{
 
+}
 
 
 /* Verificar Noticia */
