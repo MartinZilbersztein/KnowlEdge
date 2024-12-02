@@ -6,7 +6,6 @@ namespace KnowlEdge.Models
     public static class BD
     {
         private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=ContraseñaDeLinux";
-
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {

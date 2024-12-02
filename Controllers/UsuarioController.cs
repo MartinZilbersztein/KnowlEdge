@@ -56,15 +56,11 @@ public class UsuarioController : Controller
         }
     }
     [HttpPost]
-    public IActionResult EliminarCuenta(string confirmacion)
+    public IActionResult EliminarCuenta()
     {
-        if (confirmacion == "delete")
-        {
-            Models.Usuarios.EliminarCuenta();
-            return Json(new {success=true});
-        }
-        else
-        return Json(new { success = false, message = "Confirmación incorrecta." });
+        HeaderViewBag();
+        Usuarios.EliminarCuenta();
+        return Json(new {sePudoCambiar = true});
     }
     public IActionResult CerrarSesion()
     {

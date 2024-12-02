@@ -1269,6 +1269,13 @@ input {
   transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0s;
 }
 
+.alertaborrarcuenta{
+  display:none;
+}
+.alertaborrarcuenta.show{
+  display:block;
+}
+
 /* Contenido del popup */
 .delete-account-content {
   background: #ffffff;
@@ -1463,9 +1470,6 @@ input {
   justify-content: center;
 }
 
-.botonVolver{
-
-}
 
 
 /* Verificar Noticia */

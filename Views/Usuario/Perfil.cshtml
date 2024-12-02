@@ -69,6 +69,7 @@
     <div class="cerrar-container">
       <button class="close-btn" id="closePopup">&times;</button> <!-- Botón de cerrar -->
     </div>
+        <div id="alertaborrarcuenta" class="alert alert-danger alertaborrarcuenta">Error: autenticación incorrecta</div>
     <div class="imagen-advertencia">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="12vh" fill="#f66151"><path d="m40-120 440-760 440 760H40Zm115.33-66.67h649.34L480-746.67l-324.67 560ZM482.78-238q14.22 0 23.72-9.62 9.5-9.61 9.5-23.83 0-14.22-9.62-23.72-9.61-9.5-23.83-9.5-14.22 0-23.72 9.62-9.5 9.62-9.5 23.83 0 14.22 9.62 23.72 9.62 9.5 23.83 9.5Zm-33.45-114H516v-216h-66.67v216ZM480-466.67Z"/></svg>
     </div>
@@ -76,7 +77,7 @@
     <h3>¿Deseás eliminar tu cuenta?</h3>
     <p>Este proceso no se puede deshacer.</p>
     <p>Si así lo querés, escribí "delete".</p>
-    <form class="formeliminarcuenta" id="deleteAccountForm">
+    <form method="post" class="formeliminarcuenta" id="deleteAccountForm">
       <input required type="text" name="confirmacion" class="input-eliminar-cuenta" placeholder="Escribí 'delete' para borrar definitivamente tu cuenta">
       <div class="delete-account-actions">
         <button class="cancel-delete-btn" id="cancelDeleteBtn">Cancelar</button>
@@ -90,14 +91,14 @@
 <div class="deleted-account-overlay" id="deletedAccountOverlay">
   <div class="deleted-account-content">
     <div class="cerrar-container">
-      <button class="close-btn" id="closePopup">&times;</button> <!-- Botón de cerrar -->
+      <button class="close-btn" id="cerrarPopUpEliminada">&times;</button> <!-- Botón de cerrar -->
     </div>
     <div class="imagen-advertencia">
       <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#0e8d21"><path d="M422-297.33 704.67-580l-49.34-48.67L422-395.33l-118-118-48.67 48.66L422-297.33ZM480-80q-82.33 0-155.33-31.5-73-31.5-127.34-85.83Q143-251.67 111.5-324.67T80-480q0-83 31.5-156t85.83-127q54.34-54 127.34-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 82.33-31.5 155.33-31.5 73-85.5 127.34Q709-143 636-111.5T480-80Zm0-66.67q139.33 0 236.33-97.33t97-236q0-139.33-97-236.33t-236.33-97q-138.67 0-236 97-97.33 97-97.33 236.33 0 138.67 97.33 236 97.33 97.33 236 97.33ZM480-480Z"/></svg>    
     </div>
     <h3>Tu cuenta ha sido eliminada satisfactoriamente</h3>
-    <button class="primary-btn">Inicio</button>
-    <button class="secondary-btn">Crear una nueva cuenta</button>
+    <button id="botonSalir" class="primary-btn">Inicio</button>
+    <button id ="botonSalir2" class="secondary-btn">Crear una nueva cuenta</button>
   </div>
 </div>
 
