@@ -36,6 +36,12 @@ public class HomeController : Controller
         return View();
     }
 
+    public IActionResult Campania()
+    {
+        HeaderViewBag();
+        return View();
+    }
+
     public IActionResult Juegos(){
         HeaderViewBag();
         return View();
