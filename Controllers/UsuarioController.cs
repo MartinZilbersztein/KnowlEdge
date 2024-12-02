@@ -77,22 +77,26 @@ public class UsuarioController : Controller
         HeaderViewBag();
         if (sePudoCambiar == 1)
         {
-            return View("miperfil");
+            ViewBag.ClaseAlerta ="alert alert-success show";
+            ViewBag.Mensaje ="¡Perfil actualizado!";
         }
         else
         {
-            return View("vistadeprueba");
+            ViewBag.ClaseAlerta="alert alert-danger show";
+            ViewBag.Mensaje="Error: mail o usuario ya usados por otra persona";
         }
+        ViewBag.Nombre = Sesion.UsuarioActual.NombreUsuario;
+        ViewBag.Apodo = Sesion.UsuarioActual.Apodo;
+        ViewBag.Mail = Sesion.UsuarioActual.Mail;
+        return View("Perfil");
         
     }
     
     [HttpPost]
-    public IActionResult CambiarContraseña(string contraseña, string confirmacionContraseña)
+    public IActionResult CambiarContraseña(string contraseña)
     {
-        bool sePudoCambiar = Usuarios.CambiarContraseña(contraseña, confirmacionContraseña);
-        if (sePudoCambiar)
-        return Json(new{success =true} );
-        else
-        return Json(new {success=false});
+        // Usuarios.CambiarContraseña(contraseña);
+        // return Json(new {sePudoCambiar = true});
+        return View("vistadeprueba");
     }
 }

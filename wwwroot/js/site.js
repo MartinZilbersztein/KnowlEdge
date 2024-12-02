@@ -349,3 +349,79 @@ if (document.querySelector('.log-out-overlay'))
         
       });
     }
+
+
+
+
+    /*PREVENIR EL ENVÍO DEL FORMULARIO SIN DATOS*/
+    document.addEventListener("DOMContentLoaded", function () {
+      document.getElementById('form-perfil').addEventListener('submit', function (event) {
+          const inputs = document.querySelectorAll('#form-perfil input[type="text"], #form-perfil input[type="email"]');
+          let algunoConDatos = false;
+  
+          
+          inputs.forEach(input => {
+              if (input.value.trim() !== '') {
+                  algunoConDatos = true;
+              }
+          });
+  
+          
+          if (!algunoConDatos) {
+              event.preventDefault();
+              let alerta = document.getElementById("alerta");
+              alerta.classList.add("alert-warning");
+              alerta.classList.remove("alert-danger");
+              alerta.classList.remove("alert-success");
+              alerta.classList.add("show");
+              alerta.innerHTML = "Por favor, ingresá algún dato";
+          }
+      });
+  });
+
+
+  /*CAMBIAR CONTRASEÑA*/
+  document.getElementById('asa').addEventListener('submit', async function (event) {
+    event.preventDefault();
+
+    const formData = new FormData(event.target);
+    const contraseña = formData.get('contraseña');
+    const confirmacionContraseña = formData.get('confirmacionContraseña');
+    const alerta = document.getElementById("alertacontraseña");
+    const popup = document.getElementById("popupExito");
+
+    // Verificar contraseñas
+    if (contraseña !== confirmacionContraseña) {
+        alerta.classList.add("show");
+        return;
+    } else {
+        alerta.classList.remove("show");
+    }
+
+    try {
+        const response = await fetch('@Url.Action("CambiarContraseña", "Usuario")', {
+          method: 'POST',
+          body: formData
+      });
+      console.log('Respuesta del servidor:', response);
+
+        const data = await response.json();
+
+        if (data.sePudoCambiar) {
+            popup.querySelector('p').textContent = data.message; // Mostrar el mensaje del servidor
+            popup.classList.add('show'); // Mostrar el popup
+        } else {
+            alert("Error: " + data.message); // Mostrar un mensaje de error
+        }
+    } catch (error) {
+        console.error('Error al cambiar la contraseña:', error);
+        alert('Hubo un problema al procesar tu solicitud.' + error);
+    }
+});
+
+// Cerrar el popup
+document.getElementById("cerrarPopup").addEventListener('click', function () {
+    document.getElementById("popupExito").classList.remove('mostrar');
+});
+
+  

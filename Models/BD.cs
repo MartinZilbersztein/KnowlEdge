@@ -1,10 +1,11 @@
 using System.Data.SqlClient;
 using Dapper;
+using Microsoft.AspNetCore.Mvc.TagHelpers;
 namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=ContraseñaDeQuienUseEstoEnLinux;";
+        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=ContraseñaParaLinux";
 
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
@@ -49,6 +50,16 @@ namespace KnowlEdge.Models
             }
             return Usuario;
         }
+        public static Usuarios TraerUsuarioXId(int idUsuario)
+        {
+            Usuarios Usuario = new Usuarios();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerUsuarioXId";
+                Usuario = db.QueryFirstOrDefault<Usuarios>(sql, new {IdUsuario = @idUsuario});
+            }
+            return Usuario; 
+        }
         public static string TraerImagenXUsuario(int pidUsuario)
         {
             string linkImagen;
@@ -66,17 +77,16 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_CambiarDatos";
-                sePudoCambiar = db.QueryFirstOrDefault(sql, new {IdUsuario = @idusuario, NombreUsuario = @usuario, Apodo = @apodo, Mail = @mail });
+                sePudoCambiar = db.QueryFirstOrDefault<int>(sql, new {IdUsuario = @idusuario, NombreUsuario = @usuario, Apodo = @apodo, Mail = @mail });
             }
             return sePudoCambiar;
         }
-        public static void CambiarContraseña(string contraseña)
+        public static void CambiarContraseña(int idUsuario, string contraseña)
         {
-            int idUsuario = Sesion.UsuarioActual.IdUsuario;
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_CambiarContraseña";
-                db.Execute(sql, new {@Contraseña = contraseña, @IdUsuario = idUsuario});
+                db.Execute(sql, new {@IdUsuario = idUsuario, @Contraseña = contraseña});
             }
         }
 

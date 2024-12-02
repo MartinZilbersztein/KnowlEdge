@@ -15,14 +15,15 @@
     </div>
     
     <div class="perfil-editando">
-        <form class="profile-form" action="@Url.Action("CambiarDatos", "Usuario")">
+      <div id="alerta" class="alert @ViewBag.ClaseAlerta alertaPerfil">@ViewBag.Mensaje</div>
+        <form id="form-perfil" class="profile-form" action="@Url.Action("CambiarDatos", "Usuario")">
           <div class="inputusuario">
             <label for="usuario">Usuario</label>
             <input type="text" id="usuario" name="usuario" placeholder="@ViewBag.Nombre" />
           </div>
           <div class="inputusuario">
-            <label for="nombre">Nombre (por plan gratuito, Usuario)</label>
-            <input type="text" id="nombre" name="nombre" placeholder="@ViewBag.Nombre" />
+            <label for="nombre">Nombre (premium)</label>
+            <input disabled type="text" id="nombre" name="nombre" placeholder="@ViewBag.Nombre" />
           </div>
           <div class="inputusuario">
             <label for="apellido">Apodo</label>
@@ -41,7 +42,7 @@
             <input type="email" id="mail" name="mail"placeholder="@ViewBag.mail" />
           </div>
           <div class="contenedor-guardar">
-            <button class="guardar btn btn-primary">Guardar</button>
+            <button type="submit" class="guardar btn btn-primary">Guardar</button>
           </div>
       </form>
     </div>
@@ -122,29 +123,39 @@
 <div class="change-password-overlay" id="changePasswordOverlay">
   <div class="delete-account-content">
     <div class="cerrar-container">
-      <button class="close-btn" id="cerrarPopupPassword">&times;</button> <!-- Botón de cerrar -->
+      <button class="close-btn" id="cerrarPopupPassword">&times;</button>
     </div>
+    <div id="alertacontraseña" class="alert alert-danger alertacontraseña">Las contraseñas no coinciden</div>
     <div class="imagen-advertencia">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="10vh" fill="#3280FF"><path d="M280-408q-29.67 0-50.83-21.17Q208-450.33 208-480q0-29.67 21.17-50.83Q250.33-552 280-552q29.67 0 50.83 21.17Q352-509.67 352-480q0 29.67-21.17 50.83Q309.67-408 280-408Zm0 168q-100 0-170-70T40-480q0-100 70-170t170-70q70.33 0 124.5 33.67 54.17 33.66 85.5 97.66h354.67L960-473.33l-171.33 162L703.33-374 618-311.33l-78.33-60H490q-27.33 58-81.17 94.66Q355-240 280-240Zm0-66.67q57.33 0 104.17-37Q431-380.67 445-438h117.67L618-394.33l86-62.34L782.33-397 864-474.67 816.67-522H445q-12.67-54.67-58.83-93Q340-653.33 280-653.33q-72 0-122.67 50.66Q106.67-552 106.67-480t50.66 122.67Q208-306.67 280-306.67Z"/></svg>    
     </div>
     <h3>Cambiar contraseña</h3>
-      <form id="cambiarContraseña">
-        <div class="inputscontraseña"
+      <form method="post" id="cambiarContraseña" action="@Url.Action("CambiarContraseña", "Usuario")">
+        <div class="inputscontraseña">
           <div class="contraseñaInput">
             <label>Nueva contraseña</label>
-            <input type="password" name="contraseña">
+            <input type="password" name="contraseña" required>
           </div>
           <div class="contraseñaInput">
             <label>Confirmar contraseña</label>
-            <input type="password" name="confirmacionContraseña">
+            <input type="password" name="confirmacionContraseña" required>
           </div>
-        
+        </div>
         <div class="delete-account-actions">
           <button class="secondary-btn" id="cancelChangePasswordBtn">Cancelar</button>
-          <a asp-area="" asp-controller="Usuario" asp-action="CerrarSesion"><button class="primary-btn">Confirmar</button></a>
+          <button type="submit" class="primary-btn">Confirmar</button>        
         </div>
       </form>
   </div>
+</div>
+
+
+<div id="popupExito" class="popupExitoContraseña oculto">
+    <div class="cerrar-container">
+      <button class="close-btn" id="cerrarPopupPassword">&times;</button>
+    </div>
+    <p>Contraseña cambiada con éxito.</p>
+    <button id="">Cerrar</button>
 </div>
 
 

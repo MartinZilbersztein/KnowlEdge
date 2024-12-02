@@ -62,18 +62,14 @@ namespace KnowlEdge.Models
         
         public static int CambiarDatos(string? usuario, string? nombre, string? apodo, string? mail)
         {
-            int sePudoCambiar = BD.CambiarDatos(Sesion.UsuarioActual.IdUsuario, usuario, apodo, mail);
+            int sePudoCambiar = BD.CambiarDatos(Sesion.UsuarioActual.IdUsuario, usuario, apodo, mail);           
+            Usuarios sesionNueva = BD.TraerUsuarioXId(Sesion.UsuarioActual.IdUsuario);
+            Sesion.IniciarSesion(sesionNueva);
             return sePudoCambiar;
         }
-        public static bool CambiarContraseña(string contraseña, string confirmacionContraseña)
+        public static void CambiarContraseña(string contraseña)
         {
-            bool sePudoCambiar = false;
-            if (contraseña == confirmacionContraseña)
-            {
-                BD.CambiarContraseña(contraseña);
-                sePudoCambiar = true;
-            }
-            return sePudoCambiar;
+            BD.CambiarContraseña(Sesion.UsuarioActual.IdUsuario, contraseña);
         }   
     }
 }
