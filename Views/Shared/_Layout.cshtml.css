@@ -9,6 +9,11 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
   grid-template-rows: auto 1fr auto;
 }
 */
+
+.contenedor-total{
+  padding-top: 8vh;
+}
+
 /*HEADER*/
 :root {
   --columns: 12;
@@ -19,7 +24,7 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
 }
 .container-header {
   display: grid;
-  position: relative;
+  position: fixed;
   grid-template-columns: repeat(var(--columns), 1fr);
   gap: var(--gutter-width);
   padding: var(--container-padding);
@@ -28,6 +33,7 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
   align-items: center;
   background-color: #000649;
   z-index:10;
+  border-bottom: solid 1px rgb(151, 151, 151);
 }
 
 .container-header .logo {
@@ -104,11 +110,12 @@ Es para mandar el footer abajo, lo expande un poco asi que se puede usar si no l
 .container-header .login:hover {
   text-decoration: underline;
 }
-.fotoPerfil{
-  
-}
 .imgperfil{
-
+  border-radius: 7px;
+}
+.imgperfil-a
+{
+  width: 9vw;
 }
 
 

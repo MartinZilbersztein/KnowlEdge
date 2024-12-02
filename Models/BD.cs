@@ -65,7 +65,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerImagenXUsuario";
-                linkImagen = db.QueryFirstOrDefault<string>(sql, new {@IdUsuario = pidUsuario});
+                linkImagen = db.QuerySingleOrDefault<string>(sql, new {@IdUsuario = pidUsuario});
             }
             return linkImagen;
         }
