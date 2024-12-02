@@ -2,24 +2,6 @@
 // for details on configuring this project to bundle and minify static web assets.
 
 // Write your JavaScript code.
-// const html = document.querySelector("#tema");
-// const htmlColorMode = document.querySelector(".site-theme");
-// html.setAttribute("data-bs-theme",localStorage.getItem("tema"));
-// document.getElementById("themeSelector").src= localStorage.getItem("img");
-
-// htmlColorMode.addEventListener("click", () => {
-//     if(html.getAttribute("data-bs-theme") === "dark"){
-//         localStorage.setItem("tema","light");
-//         localStorage.setItem("img","/images/luna.png");
-//     }
-//     else{
-//         localStorage.setItem("tema","dark");
-//         localStorage.setItem("img","/images/sol.png");
-//     }
-//     html.setAttribute("data-bs-theme",localStorage.getItem("tema"));
-//     document.getElementById("themeSelector").src= localStorage.getItem("img");
-// })
-
 /*VISTA DE PRUEBA*/
 // const carousel = document.querySelector('.busquedas');
 // const cards = document.querySelectorAll('.card');
@@ -553,5 +535,13 @@ if (e.key === "Escape") {
 }
 });
 
-  
+/* Carrusel */
+var carouselWidth = $('.carousel-inner')[0].scrollWidth;
+var cardWidth = $('.carousel-item').width();
 
+var scrollPosition = 0;
+$('.carousel-control-next').on('click', function() {
+  console.log('next')
+  scrollPosition = scrollPosition + cardWidth;
+  $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
+});
