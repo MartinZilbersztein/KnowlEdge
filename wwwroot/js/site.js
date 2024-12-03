@@ -431,7 +431,7 @@ document.getElementById("volver").addEventListener('click', () => {
 
 
 
-popupExito.addEventListener("click", (e) => {
+document.getElementById("popupExito").addEventListener("click", (e) => {
   if (e.target === popupExito) {
     console.log("Clic fuera del popup, cerrando...");
     popupExito.classList.remove("show");
@@ -449,91 +449,7 @@ document.addEventListener("keydown", (e) => {
 
 
 
-/*ELIMINAR CUENTA*/
-document.getElementById('deleteAccountForm').addEventListener('submit', async function (event) {
-  event.preventDefault();
 
-  const formData = new FormData(event.target);
-  const contraseña = formData.get('confirmacion');
-  const alerta = document.getElementById("alertaborrarcuenta");
-  const popupExito = document.getElementById("deletedAccountOverlay");
-
-  
-  if (contraseña !== "delete") {
-      alerta.classList.add("show");
-      return;
-  } else {
-      alerta.classList.remove("show");
-  }
-
-  try {
-      const response = await fetch('/Usuario/EliminarCuenta', {
-          method: 'POST',
-          body: formData
-      });
-
-      
-      if (!response.ok) {
-          throw new Error('La solicitud no fue exitosa');
-      }
-
-      
-      const text = await response.text();
-      console.log('Respuesta del servidor (texto):', text);
-
-      
-      let data;
-      try {
-          data = text ? JSON.parse(text) : null;
-      } catch (error) {
-          console.error("Error al parsear JSON:", error);
-          data = { sePudoCambiar: false, message: 'Error al procesar la respuesta del servidor' };
-      }
-
-      
-      if (data && data.sePudoCambiar) {
-          
-          document.getElementById("deleteAccountOverlay").classList.remove('show');
-          popupExito.classList.add('show'); 
-      } else {
-          alert("Error: " + (data ? data.message : "Respuesta vacía o inválida"));
-      }
-  } catch (error) {
-      console.error('Error al cambiar la contraseña:', error);
-      alert('Hubo un problema al procesar tu solicitud.');
-  }
-});
-
-
-document.getElementById("cerrarPopUpEliminada").addEventListener('click', () => {
-document.getElementById("deletedAccountOverlay").classList.remove('show');
-});
-
-document.getElementById("botonSalir").addEventListener('click', () => {
-document.getElementById("deletedAccountOverlay").classList.remove('show');
-});
-document.getElementById("botonSalir2").addEventListener('click', () => {
-  document.getElementById("deletedAccountOverlay").classList.remove('show');
-});
-  
-
-
-
-popupExito.addEventListener("click", (e) => {
-if (e.target === popupExito) {
-  console.log("Clic fuera del popup, cerrando...");
-  popupExito.classList.remove("show");
-}
-});
-
-
-
-document.addEventListener("keydown", (e) => {
-if (e.key === "Escape") { 
-  console.log("Tecla ESC presionada, cerrando popup...");
-  popupExito.classList.remove("show"); 
-}
-});
 
 /* Carrusel */
 var carouselWidth = $('.carousel-inner')[0].scrollWidth;
