@@ -538,10 +538,6 @@ a{
   width: 100%;
 }
 
-.question-icon {
-}
-
-
 
 .buscar .textoBuscar{
   font-size: 250%;
@@ -1309,6 +1305,19 @@ input {
   visibility: visible;
   transform: scale(1);
   transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0s;
+}
+.deleted-account-content {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 60vh;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+  min-width:10vw;
+}
+.deleted-account-overlay .botones{
+  margin-top:3%;
 }
 
 

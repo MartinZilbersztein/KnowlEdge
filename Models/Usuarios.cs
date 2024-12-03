@@ -63,7 +63,7 @@ namespace KnowlEdge.Models
         public static int CambiarDatos(string? usuario, string? nombre, string? apodo, string? mail)
         {
             int sePudoCambiar = BD.CambiarDatos(Sesion.UsuarioActual.IdUsuario, usuario, apodo, mail);           
-            Usuarios sesionNueva = BD.TraerUsuarioXId(Sesion.UsuarioActual.IdUsuario);
+            Usuarios sesionNueva = Sesion.UsuarioActual;
             Sesion.IniciarSesion(sesionNueva);
             return sePudoCambiar;
         }

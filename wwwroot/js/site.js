@@ -1,4 +1,5 @@
 ﻿/* Carrusel */
+<<<<<<< HEAD
 const Carrusel = document.querySelectorAll('.carousel');
 if (window.matchMedia("(min-width:576px)").matches) {
   var carouselWidth = $('.carousel-inner')[0].scrollWidth;
@@ -32,6 +33,26 @@ if (window.matchMedia("(min-width:576px)").matches) {
 else{
   $(CarruselDeportes).addClass('slide');
 }
+=======
+// var carouselWidth = $('.carousel-inner')[0].scrollWidth;
+// var cardWidth = $('.carousel-item').width();
+
+// var scrollPosition = 0;
+// $('.carousel-control-next').on('click', function() {
+//   if (scrollPosition < (carouselWidth - (cardWidth * 3))) {
+//     console.log('next');
+//     scrollPosition = scrollPosition + cardWidth;
+//     $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
+//   }
+// });
+// $('.carousel-control-prev').on('click', function() {
+//   if (scrollPosition < 0) {
+//     console.log('next');
+//     scrollPosition = scrollPosition - cardWidth;
+//     $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
+//   }
+// });
+>>>>>>> e04c563e1d6e8eb80dee5846d51e4888c7554abb
 
 /*POPUP INDEX*/
 if (document.querySelector('.question-icon'))
@@ -78,91 +99,87 @@ if (document.querySelector('.question-icon'))
 }
 
 /*POPUP ELIMINAR CUENTA*/
+document.addEventListener("DOMContentLoaded", () => {
+  const deleteAccountOverlay = document.getElementById("deleteAccountOverlay");
+  const closeDeleteAccountPopup = document.getElementById("closePopup");
+  const deleteAccountBtn = document.getElementById("deleteAccountBtn");
+  const confirmDeleteBtn = document.getElementById("confirmDeleteBtn");
+  const cancelDeleteBtn = document.getElementById("cancelDeleteBtn");
+  const alertaError = document.getElementById("alertaborrarcuenta"); // Mensaje de error
 
-{
-    document.addEventListener("DOMContentLoaded", () => {
-    const deleteAccountOverlay = document.getElementById("deleteAccountOverlay");
-    const closeDeleteAccountPopup = document.getElementById("closePopup");
-    const deleteAccountBtn = document.getElementById("deleteAccountBtn");
-    const confirmDeleteBtn = document.getElementById("confirmDeleteBtn");
-    const cancelDeleteBtn = document.getElementById("cancelDeleteBtn");
-
-    deleteAccountBtn.addEventListener("click", () => {
+  // Mostrar popup de confirmación
+  deleteAccountBtn.addEventListener("click", () => {
       deleteAccountOverlay.classList.add("show");
-    });
-
-    
-    closeDeleteAccountPopup.addEventListener("click", () => {
-      deleteAccountOverlay.classList.remove("show"); 
-    });
-
-    // Cancelar la acción de eliminación
-    cancelDeleteBtn.addEventListener("click", () => {
-      deleteAccountOverlay.classList.remove("show"); 
-    });
-
-    // Confirmar la eliminación
-    confirmDeleteBtn.addEventListener("click", () => {
-      deleteAccountOverlay.classList.remove("show"); 
-      
-      document.addEventListener("DOMContentLoaded", () => {
-        const deleteAccountForm = document.getElementById("deleteAccountForm");
-    
-        // Enviar el formulario con AJAX
-        deleteAccountForm.addEventListener("submit", (e) => {
-          e.preventDefault(); 
-      
-          // Obtener el valor de confirmación
-          const confirmacion = document.querySelector('input[name="confirmacion"]').value.trim();
-      
-          if (confirmacion === "delete") {
-              
-              fetch('/Usuario/EliminarCuenta', {
-                  method: 'POST', 
-                  body: new FormData(deleteAccountForm), 
-                  headers: {
-                      
-                  }
-              })
-              .then(response => response.json()) 
-              .then(data => {
-                  if (data.success) {
-                      
-                      const deletedAccountOverlay = document.getElementById("deleteAccountOverlay");
-                      deletedAccountOverlay.classList.add("show"); 
-                  } else {
-                      
-                      alert("Error: " + data.message);
-                  }
-              })
-              .catch(error => {
-                  console.error('Error al eliminar la cuenta:', error);
-                  alert('Hubo un problema al procesar tu solicitud.');
-              });
-          } else {
-              alert("Por favor, escribe 'delete' para confirmar.");
-          }
-      });
-    });
-    
-      
-    });
-
-    
-    deleteAccountOverlay.addEventListener("click", (e) => {
-      if (e.target === deleteAccountOverlay) {
-        deleteAccountOverlay.classList.remove("show");
-      }
-    });
-
-    
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") {
-        deleteAccountOverlay.classList.remove("show"); 
-      }
-    });
   });
-}
+
+  // Cerrar el popup de confirmación
+  closeDeleteAccountPopup.addEventListener("click", () => {
+      deleteAccountOverlay.classList.remove("show");
+      alertaError.classList.remove("show"); // Ocultar error
+  });
+
+  // Cancelar la acción de eliminación
+  cancelDeleteBtn.addEventListener("click", () => {
+      deleteAccountOverlay.classList.remove("show");
+      alertaError.classList.remove("show"); // Ocultar error
+  });
+
+  // Enviar el formulario con validación
+  const deleteAccountForm = document.getElementById("deleteAccountForm");
+
+  deleteAccountForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const confirmacion = document.querySelector('input[name="confirmacion"]').value.trim();
+
+      // Validar que el input sea igual a "delete"
+      if (confirmacion.toLowerCase() !== "delete") {
+          alertaError.classList.add("show"); // Mostrar error
+          return;
+      }
+
+      alertaError.classList.remove("show"); // Ocultar error si es válido
+
+      // Enviar datos al servidor
+      fetch('/Usuario/EliminarCuenta', {
+          method: 'POST',
+          body: new FormData(deleteAccountForm),
+      })
+          .then(response => response.json())
+          .then(data => {
+              if (data.sePudoCambiar) {
+                  deleteAccountOverlay.classList.remove("show"); // Ocultar popup actual
+                  const deletedAccountOverlay = document.getElementById("deletedAccountOverlay");
+                  deletedAccountOverlay.classList.add("show"); // Mostrar popup de éxito
+              } else {
+                  alertaError.textContent = data.message || "Ocurrió un error desconocido.";
+                  alertaError.classList.add("show");
+              }
+          })
+          .catch(error => {
+              console.error('Error al eliminar la cuenta:', error);
+              alertaError.textContent = "Hubo un problema al procesar tu solicitud.";
+              alertaError.classList.add("show");
+          });
+  });
+
+  // Cerrar popup al hacer clic fuera de él
+  deleteAccountOverlay.addEventListener("click", (e) => {
+      if (e.target === deleteAccountOverlay) {
+          deleteAccountOverlay.classList.remove("show");
+          alertaError.classList.remove("show"); // Ocultar error
+      }
+  });
+
+  // Cerrar popup con tecla Escape
+  document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+          deleteAccountOverlay.classList.remove("show");
+          alertaError.classList.remove("show"); // Ocultar error
+      }
+  });
+});
+
 
 
 /*POPUP CERRAR SESIÓN*/
@@ -356,7 +373,7 @@ document.getElementById("volver").addEventListener('click', () => {
 
 
 
-popupExito.addEventListener("click", (e) => {
+document.getElementById("popupExito").addEventListener("click", (e) => {
   if (e.target === popupExito) {
     console.log("Clic fuera del popup, cerrando...");
     popupExito.classList.remove("show");
@@ -373,89 +390,3 @@ document.addEventListener("keydown", (e) => {
 });
 
 
-
-/*ELIMINAR CUENTA*/
-document.getElementById('deleteAccountForm').addEventListener('submit', async function (event) {
-  event.preventDefault();
-
-  const formData = new FormData(event.target);
-  const contraseña = formData.get('confirmacion');
-  const alerta = document.getElementById("alertaborrarcuenta");
-  const popupExito = document.getElementById("deletedAccountOverlay");
-
-  
-  if (contraseña !== "delete") {
-      alerta.classList.add("show");
-      return;
-  } else {
-      alerta.classList.remove("show");
-  }
-
-  try {
-      const response = await fetch('/Usuario/EliminarCuenta', {
-          method: 'POST',
-          body: formData
-      });
-
-      
-      if (!response.ok) {
-          throw new Error('La solicitud no fue exitosa');
-      }
-
-      
-      const text = await response.text();
-      console.log('Respuesta del servidor (texto):', text);
-
-      
-      let data;
-      try {
-          data = text ? JSON.parse(text) : null;
-      } catch (error) {
-          console.error("Error al parsear JSON:", error);
-          data = { sePudoCambiar: false, message: 'Error al procesar la respuesta del servidor' };
-      }
-
-      
-      if (data && data.sePudoCambiar) {
-          
-          document.getElementById("deleteAccountOverlay").classList.remove('show');
-          popupExito.classList.add('show'); 
-      } else {
-          alert("Error: " + (data ? data.message : "Respuesta vacía o inválida"));
-      }
-  } catch (error) {
-      console.error('Error al cambiar la contraseña:', error);
-      alert('Hubo un problema al procesar tu solicitud.');
-  }
-});
-
-
-document.getElementById("cerrarPopUpEliminada").addEventListener('click', () => {
-document.getElementById("deletedAccountOverlay").classList.remove('show');
-});
-
-document.getElementById("botonSalir").addEventListener('click', () => {
-document.getElementById("deletedAccountOverlay").classList.remove('show');
-});
-document.getElementById("botonSalir2").addEventListener('click', () => {
-  document.getElementById("deletedAccountOverlay").classList.remove('show');
-});
-  
-
-
-
-popupExito.addEventListener("click", (e) => {
-if (e.target === popupExito) {
-  console.log("Clic fuera del popup, cerrando...");
-  popupExito.classList.remove("show");
-}
-});
-
-
-
-document.addEventListener("keydown", (e) => {
-if (e.key === "Escape") { 
-  console.log("Tecla ESC presionada, cerrando popup...");
-  popupExito.classList.remove("show"); 
-}
-});

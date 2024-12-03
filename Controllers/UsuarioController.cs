@@ -59,7 +59,9 @@ public class UsuarioController : Controller
     public IActionResult EliminarCuenta()
     {
         HeaderViewBag();
+        Sesion.CerrarSesion(Sesion.UsuarioActual);
         Usuarios.EliminarCuenta();
+
         return Json(new {sePudoCambiar = true});
     }
     public IActionResult CerrarSesion()
@@ -70,7 +72,6 @@ public class UsuarioController : Controller
     public IActionResult CambiarDatos(string? usuario, string? nombre, string? apodo, string? mail)
     {
         int sePudoCambiar = Usuarios.CambiarDatos(usuario, nombre, apodo, mail);
-        HeaderViewBag();
         if (sePudoCambiar == 1)
         {
             ViewBag.ClaseAlerta ="alert alert-success show";
@@ -84,6 +85,7 @@ public class UsuarioController : Controller
         ViewBag.Nombre = Sesion.UsuarioActual.NombreUsuario;
         ViewBag.Apodo = Sesion.UsuarioActual.Apodo;
         ViewBag.Mail = Sesion.UsuarioActual.Mail;
+        HeaderViewBag();
         return View("Perfil");
         
     }
