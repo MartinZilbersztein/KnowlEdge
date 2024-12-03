@@ -1,22 +1,37 @@
 ﻿/* Carrusel */
-var carouselWidth = $('.carousel-inner')[0].scrollWidth;
-var cardWidth = $('.carousel-item').width();
+const Carrusel = document.querySelectorAll('.carousel');
+if (window.matchMedia("(min-width:576px)").matches) {
+  var carouselWidth = $('.carousel-inner')[0].scrollWidth;
+  var cardWidth = $('.carousel-item').width();
 
-var scrollPosition = 0;
-$('.carousel-control-next').on('click', function() {
-  if (scrollPosition < (carouselWidth - (cardWidth * 3))) {
-    console.log('next');
-    scrollPosition = scrollPosition + cardWidth;
-    $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
-  }
-});
-$('.carousel-control-prev').on('click', function() {
-  if (scrollPosition < 0) {
-    console.log('next');
-    scrollPosition = scrollPosition - cardWidth;
-    $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
-  }
-});
+  var scrollPositionPolitica = 0;
+  var scrollPositionDeportes = 0;
+  $('.carousel-control-next').on('click', function() {
+      console.log('next');
+      if($('#carouselPolitica')){
+        scrollPositionPolitica = scrollPositionPolitica + cardWidth;
+        $(Carrusel[0]).animate({scrollLeft: scrollPositionPolitica}, 600)
+      }
+      else if($('#carouselDeportes')){
+        scrollPositionDeportes = scrollPositionDeportes + cardWidth;
+        $(Carrusel[1]).animate({scrollLeft: scrollPositionDeportes}, 600)
+      }
+  });
+  $('.carousel-control-prev').on('click', function() {
+      console.log('next');
+      if($('#carouselPolitica')){
+        scrollPositionPolitica = scrollPositionPolitica - cardWidth;
+        $('.carousel-inner').animate({scrollLeft: scrollPositionPolitica}, 600)
+      }
+      else if($('#carouselDeportes')){
+        scrollPositionDeportes = scrollPositionDeportes - cardWidth;
+        $('#carouselDeportes .carousel-inner').animate({scrollLeft: scrollPositionDeportes}, 600)
+      }
+  });
+}
+else{
+  $(CarruselDeportes).addClass('slide');
+}
 
 /*POPUP INDEX*/
 if (document.querySelector('.question-icon'))
