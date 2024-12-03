@@ -1,110 +1,20 @@
-﻿// Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
-// for details on configuring this project to bundle and minify static web assets.
+﻿/* Carrusel */
+// var carouselWidth = $('.carousel-inner')[0].scrollWidth;
+// var cardWidth = $('.carousel-item').width();
 
-// Write your JavaScript code.
-/*VISTA DE PRUEBA*/
-// const carousel = document.querySelector('.busquedas');
-// const cards = document.querySelectorAll('.card');
-// const leftArrow = document.querySelector('.arrow-left');
-// const rightArrow = document.querySelector('.arrow-right');
-// let currentIndex = 0;
-// const cardsVisible = 4; // Número de cards visibles
-// const cardWidth = cards[0].offsetWidth + 10; // Incluye margen
-
-// // Función para actualizar la posición del carrusel
-// const updateCarousel = () => {
-//   const offset = currentIndex * cardWidth;
-//   carousel.style.transform = `translateX(-${offset}px)`;
-// };
-
-// // Función para actualizar el estado de las flechas
-// const updateArrows = () => {
-//   leftArrow.classList.toggle('disabled', currentIndex === 0);
-//   rightArrow.classList.toggle('disabled', currentIndex >= cards.length - cardsVisible);
-// };
-
-// // Inicializa el carrusel
-// updateCarousel();
-// updateArrows();
-
-// // Mueve el carrusel hacia la derecha
-// rightArrow.addEventListener('click', () => {
-//   // Solo se mueve si no hemos llegado al final
-//   if (currentIndex < cards.length) {
-//     currentIndex++;
-//     updateCarousel();
-//     updateArrows();
+// var scrollPosition = 0;
+// $('.carousel-control-next').on('click', function() {
+//   if (scrollPosition < (carouselWidth - (cardWidth * 3))) {
+//     console.log('next');
+//     scrollPosition = scrollPosition + cardWidth;
+//     $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
 //   }
 // });
-
-// // Mueve el carrusel hacia la izquierda
-// leftArrow.addEventListener('click', () => {
-//   // Solo se mueve si no hemos llegado al principio
-//   if (currentIndex > 0) {
-//     currentIndex--;
-//     updateCarousel();
-//     updateArrows();
-//   }
-// });
-
-// // Ajusta el carrusel cuando cambia el tamaño de la ventana
-// window.addEventListener('resize', () => {
-//   // Se vuelve a recalcular el desplazamiento
-//   carousel.style.transition = 'none';
-//   updateCarousel();
-//   setTimeout(() => carousel.style.transition = 'transform 0.5s ease-in-out', 50); // Para restaurar la transición
-// });
-// Selecciona todos los contenedores de carruseles
-// Selecciona todos los contenedores de carruseles
-// document.querySelectorAll('.busquedas-contenedor').forEach(carouselContainer => {
-//   const prevButton = carouselContainer.querySelector('.arrow-left');
-//   const nextButton = carouselContainer.querySelector('.arrow-right');
-//   const carousel = carouselContainer.querySelector('.busquedas');
-//   const cards = carousel.querySelectorAll('.card');
-  
-//   // Ajustamos el cálculo de cardWidth para que se alinee correctamente con el diseño
-//   const cardWidth = cards[0].offsetWidth + parseInt(getComputedStyle(cards[0]).marginRight) * 2; // El doble de margen, ya que hay un margen a ambos lados
-  
-//   const visibleCards = 4;  // Número de cards visibles
-//   const totalCards = cards.length;
-
-//   let currentTransform = 0;
-
-//   // Función para mover el carrusel a la derecha
-//   function moveRight() {
-//     // Evitar que se desplace más allá del final
-//     if (Math.abs(currentTransform) >= (totalCards - visibleCards) * cardWidth) return; 
-//     currentTransform -= cardWidth;
-//     carousel.style.transform = `translateX(${currentTransform}px)`;
-
-//     // Desactivar el botón de "next" si llegamos al final
-//     if (Math.abs(currentTransform) >= (totalCards - visibleCards) * cardWidth) {
-//       nextButton.disabled = true;
-//     }
-//     prevButton.disabled = false;
-//   }
-
-//   // Función para mover el carrusel a la izquierda
-//   function moveLeft() {
-//     // Evitar que se desplace más allá del inicio
-//     if (currentTransform >= 0) return; 
-//     currentTransform += cardWidth;
-//     carousel.style.transform = `translateX(${currentTransform}px)`;
-
-//     // Desactivar el botón de "prev" si estamos en el inicio
-//     if (currentTransform >= 0) {
-//       prevButton.disabled = true;
-//     }
-//     nextButton.disabled = false;
-//   }
-
-//   // Añadir eventos de clic a los botones de navegación
-//   prevButton.addEventListener('click', moveLeft);
-//   nextButton.addEventListener('click', moveRight);
-
-//   // Desactivar el botón de "prev" al principio
-//   if (currentTransform >= 0) {
-//     prevButton.disabled = true;
+// $('.carousel-control-prev').on('click', function() {
+//   if (scrollPosition < 0) {
+//     console.log('next');
+//     scrollPosition = scrollPosition - cardWidth;
+//     $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
 //   }
 // });
 
@@ -153,91 +63,87 @@ if (document.querySelector('.question-icon'))
 }
 
 /*POPUP ELIMINAR CUENTA*/
+document.addEventListener("DOMContentLoaded", () => {
+  const deleteAccountOverlay = document.getElementById("deleteAccountOverlay");
+  const closeDeleteAccountPopup = document.getElementById("closePopup");
+  const deleteAccountBtn = document.getElementById("deleteAccountBtn");
+  const confirmDeleteBtn = document.getElementById("confirmDeleteBtn");
+  const cancelDeleteBtn = document.getElementById("cancelDeleteBtn");
+  const alertaError = document.getElementById("alertaborrarcuenta"); // Mensaje de error
 
-{
-    document.addEventListener("DOMContentLoaded", () => {
-    const deleteAccountOverlay = document.getElementById("deleteAccountOverlay");
-    const closeDeleteAccountPopup = document.getElementById("closePopup");
-    const deleteAccountBtn = document.getElementById("deleteAccountBtn");
-    const confirmDeleteBtn = document.getElementById("confirmDeleteBtn");
-    const cancelDeleteBtn = document.getElementById("cancelDeleteBtn");
-
-    deleteAccountBtn.addEventListener("click", () => {
+  // Mostrar popup de confirmación
+  deleteAccountBtn.addEventListener("click", () => {
       deleteAccountOverlay.classList.add("show");
-    });
-
-    
-    closeDeleteAccountPopup.addEventListener("click", () => {
-      deleteAccountOverlay.classList.remove("show"); 
-    });
-
-    // Cancelar la acción de eliminación
-    cancelDeleteBtn.addEventListener("click", () => {
-      deleteAccountOverlay.classList.remove("show"); 
-    });
-
-    // Confirmar la eliminación
-    confirmDeleteBtn.addEventListener("click", () => {
-      deleteAccountOverlay.classList.remove("show"); 
-      
-      document.addEventListener("DOMContentLoaded", () => {
-        const deleteAccountForm = document.getElementById("deleteAccountForm");
-    
-        // Enviar el formulario con AJAX
-        deleteAccountForm.addEventListener("submit", (e) => {
-          e.preventDefault(); 
-      
-          // Obtener el valor de confirmación
-          const confirmacion = document.querySelector('input[name="confirmacion"]').value.trim();
-      
-          if (confirmacion === "delete") {
-              
-              fetch('/Usuario/EliminarCuenta', {
-                  method: 'POST', 
-                  body: new FormData(deleteAccountForm), 
-                  headers: {
-                      
-                  }
-              })
-              .then(response => response.json()) 
-              .then(data => {
-                  if (data.success) {
-                      
-                      const deletedAccountOverlay = document.getElementById("deleteAccountOverlay");
-                      deletedAccountOverlay.classList.add("show"); 
-                  } else {
-                      
-                      alert("Error: " + data.message);
-                  }
-              })
-              .catch(error => {
-                  console.error('Error al eliminar la cuenta:', error);
-                  alert('Hubo un problema al procesar tu solicitud.');
-              });
-          } else {
-              alert("Por favor, escribe 'delete' para confirmar.");
-          }
-      });
-    });
-    
-      
-    });
-
-    
-    deleteAccountOverlay.addEventListener("click", (e) => {
-      if (e.target === deleteAccountOverlay) {
-        deleteAccountOverlay.classList.remove("show");
-      }
-    });
-
-    
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") {
-        deleteAccountOverlay.classList.remove("show"); 
-      }
-    });
   });
-}
+
+  // Cerrar el popup de confirmación
+  closeDeleteAccountPopup.addEventListener("click", () => {
+      deleteAccountOverlay.classList.remove("show");
+      alertaError.classList.remove("show"); // Ocultar error
+  });
+
+  // Cancelar la acción de eliminación
+  cancelDeleteBtn.addEventListener("click", () => {
+      deleteAccountOverlay.classList.remove("show");
+      alertaError.classList.remove("show"); // Ocultar error
+  });
+
+  // Enviar el formulario con validación
+  const deleteAccountForm = document.getElementById("deleteAccountForm");
+
+  deleteAccountForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const confirmacion = document.querySelector('input[name="confirmacion"]').value.trim();
+
+      // Validar que el input sea igual a "delete"
+      if (confirmacion.toLowerCase() !== "delete") {
+          alertaError.classList.add("show"); // Mostrar error
+          return;
+      }
+
+      alertaError.classList.remove("show"); // Ocultar error si es válido
+
+      // Enviar datos al servidor
+      fetch('/Usuario/EliminarCuenta', {
+          method: 'POST',
+          body: new FormData(deleteAccountForm),
+      })
+          .then(response => response.json())
+          .then(data => {
+              if (data.sePudoCambiar) {
+                  deleteAccountOverlay.classList.remove("show"); // Ocultar popup actual
+                  const deletedAccountOverlay = document.getElementById("deletedAccountOverlay");
+                  deletedAccountOverlay.classList.add("show"); // Mostrar popup de éxito
+              } else {
+                  alertaError.textContent = data.message || "Ocurrió un error desconocido.";
+                  alertaError.classList.add("show");
+              }
+          })
+          .catch(error => {
+              console.error('Error al eliminar la cuenta:', error);
+              alertaError.textContent = "Hubo un problema al procesar tu solicitud.";
+              alertaError.classList.add("show");
+          });
+  });
+
+  // Cerrar popup al hacer clic fuera de él
+  deleteAccountOverlay.addEventListener("click", (e) => {
+      if (e.target === deleteAccountOverlay) {
+          deleteAccountOverlay.classList.remove("show");
+          alertaError.classList.remove("show"); // Ocultar error
+      }
+  });
+
+  // Cerrar popup con tecla Escape
+  document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+          deleteAccountOverlay.classList.remove("show");
+          alertaError.classList.remove("show"); // Ocultar error
+      }
+  });
+});
+
 
 
 /*POPUP CERRAR SESIÓN*/
@@ -448,16 +354,3 @@ document.addEventListener("keydown", (e) => {
 });
 
 
-
-
-
-/* Carrusel */
-var carouselWidth = $('.carousel-inner')[0].scrollWidth;
-var cardWidth = $('.carousel-item').width();
-
-var scrollPosition = 0;
-$('.carousel-control-next').on('click', function() {
-  console.log('next')
-  scrollPosition = scrollPosition + cardWidth;
-  $('.carousel-inner').animate({scrollLeft: scrollPosition}, 600)
-});

@@ -59,7 +59,9 @@ public class UsuarioController : Controller
     public IActionResult EliminarCuenta()
     {
         HeaderViewBag();
+        Sesion.CerrarSesion(Sesion.UsuarioActual);
         Usuarios.EliminarCuenta();
+
         return Json(new {sePudoCambiar = true});
     }
     public IActionResult CerrarSesion()
