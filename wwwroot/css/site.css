@@ -972,6 +972,15 @@ box-shadow: 0px 0px 5px 4px rgba(0,0,0,0.75) inset;
   }
 }
 
+.alertaregistrarse{
+  display:none;
+  position:fixed;
+}
+.alertaregistrarse.show{
+  display:block;
+  position:static;
+}
+
 
 /*INICIAR SESIÓN*/
 .fondo-azul-login {
@@ -1007,6 +1016,16 @@ box-shadow: 0px 0px 5px 4px rgba(0,0,0,0.75) inset;
 .social-buttons a:hover {
   background: #555;
 }
+
+.alertasesion{
+  visibility: hidden;
+  position:absolute;
+}
+.alertasesion.show{
+  visibility: visible;
+  position:static;
+}
+
 
 /*SUGERENCIAS Y REPORTAR*/
 .inputdetallado{

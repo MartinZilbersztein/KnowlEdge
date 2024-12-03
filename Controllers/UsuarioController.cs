@@ -12,16 +12,25 @@ public class UsuarioController : Controller
         HeaderViewBag();
         return RedirectToAction("Index", "Home");
     }
+    [HttpPost]
     public IActionResult AccederCuenta(string mail, string contraseña)
     {
         bool exito = Usuarios.AccederCuenta(mail, contraseña);
         HeaderViewBag();
-        if (exito) {return RedirectToAction("Index", "Home");}
-        else
+        if (exito)  
         {
-            ViewBag.error = "Correo electrónico o contraseña incorrectos.";
-            return View("IniciarSesion");
+            return Json(new{sePudoAcceder=true});
         }
+        else
+            return Json(new { sePudoAcceder = false});
+        
+        
+        // {return RedirectToAction("Index", "Home");}
+        // else
+        // {
+        //     ViewBag.error = "Correo electrónico o contraseña incorrectos.";
+        //     return View("IniciarSesion");
+        // }
     }
     public IActionResult Registrarse()
     {

@@ -5,7 +5,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=A-PHZ2-AMI-02;DataBase='Knowl Edge';Trusted_Connection=true;";
+        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-06;DataBase='Knowl Edge';Trusted_Connection=true;";
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {
@@ -25,7 +25,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_CrearUsuario";
-                idUsuario = db.Execute(sql, new { NombreUsuario = usuario, Mail = mail, Contraseña = contraseña, FechaCreacion = fechaRegistro });
+                idUsuario = db.QueryFirstOrDefault<int>(sql, new { NombreUsuario = usuario, Mail = mail, Contraseña = contraseña, FechaCreacion = fechaRegistro });
             }
             return idUsuario;
         }

@@ -15,7 +15,7 @@
     
     <div class="perfil-editando">
       <div id="alerta" class="alert @ViewBag.ClaseAlerta alertaPerfil">@ViewBag.Mensaje</div>
-        <form id="form-perfil" class="profile-form" action="@Url.Action("CambiarDatos", "Usuario")">
+        <form id="form-perfil" class="profile-form" action='@Url.Action("CambiarDatos", "Usuario")'>
           <div class="inputusuario">
             <label for="usuario">Usuario</label>
             <input type="text" id="usuario" name="usuario" placeholder="@ViewBag.Nombre" />
@@ -99,7 +99,7 @@
       <a href="/Usuario/IniciarSesion"><button id ="botonSalir2" class="secondary-btn">Crear una nueva cuenta</button></a>
   </div>
 </div>
-
+</div>
 @*POPUP CERRAR SESIÓN*@
 <div class="log-out-overlay" id="logOutOverlay">
   <div class="delete-account-content">
