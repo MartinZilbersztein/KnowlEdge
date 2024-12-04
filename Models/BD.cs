@@ -177,5 +177,15 @@ namespace KnowlEdge.Models
                 db.Execute(sql, new {IdUsuario = idUsuario, tituloSugerencia = tituloSugerencia, ContenidoSugerencia = contenidoSugerencia});
             }
         }
+
+        //REPORTAR
+        public static void CrearReporte(int idUsuario, string tituloReporte, string contenidoReporte)
+        {
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_InsertarReporte";
+                db.Execute(sql, new {IdUsuario = @idUsuario, TituloReporte = @tituloReporte, ContenidoReporte = @contenidoReporte});
+            }
+        }
     }
 }
