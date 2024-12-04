@@ -1,91 +1,77 @@
 @{
     ViewData["Title"] = "Resultados";
 }
-<img class="warning" src="/images/warning.png">
-    <p class="porentajes">Obtuvo el 52% de los votos electorales</p>
-    </section>
-    <section class="Fuentes">
-        <h2>Nuestras fuentes</h2>
-        <div class="Fuente"></div>
-        <div class="Fuente"></div>
-        <div class="Fuente"></div>
-    </section>
+<div class="contenedor-principal">
+  <!-- Encabezado -->
+  <header class="encabezado">
+    <h1>Resultados de tu búsqueda</h1>
+    <p>Hay un 36% de coincidencia entre las fuentes consultadas</p>
+  </header>
 
- <div class="contenedor-debates">
-    <!-- Contenido principal -->
-    <div class="contenido-principal">
-        <h1>Cuándo murió Perón</h1>
-        <h2>¿El expresidente Juan Domingo Perón murió el 30 de junio o el 1º de julio de 1974?</h2>
-        <img src="/images/Perón.jpeg" alt="Imagen principal de Perón" class="imagen-principal">
-
-        <div class="input-comentario">
-            <img src="/images/Perfil.png" alt="Usuario" class="perfil-imagen">
-            <input class="ingresarcomentario" type="text" placeholder="Ingrese un comentario...">
-            <button>Comentar</button>
-        </div>
-
-        <div class="comentarios">
-            <div class="comentario">
-                <img src="/images/Martincho.png" alt="Usuario">
-                <div class="contenido-comentario">
-                    <h3>Santino</h3>
-                    <p>Murió el 30 de junio.</p>
-                    <div class="acciones-comentario">
-                        <i class="fa fa-thumbs-up"></i>
-                        <i class="fa fa-thumbs-down"></i>
-                        <i class="fa fa-reply"></i>
-                        <i class="fa fa-flag"></i>
-                    </div>
-                </div>
-            </div>
-            <div class="comentario">
-                <img src="/images/Martincho.png" alt="Usuario">
-                <div class="contenido-comentario">
-                    <h3>Fernanda</h3>
-                    <p>El anuncio realizado por Isabel Perón no dice lo mismo.</p>
-                    <div class="acciones-comentario">
-                        <i class="fa fa-thumbs-up"></i>
-                        <i class="fa fa-thumbs-down"></i>
-                        <i class="fa fa-reply"></i>
-                        <i class="fa fa-flag"></i>
-                    </div>
-                </div>
-            </div>
-            <div class="comentario">
-                <img src="/images/Martincho.png" alt="Usuario">
-                <div class="contenido-comentario">
-                    <h3>Gabriel</h3>
-                    <p>Correcto. Esta es la fuente: <a href="https://www.youtube.com/watch?v=gjxiAgUlBg" target="_blank">Ver fuente</a></p>
-                    <div class="acciones-comentario">
-                        <i class="fa fa-thumbs-up"></i>
-                        <i class="fa fa-thumbs-down"></i>
-                        <i class="fa fa-reply"></i>
-                        <i class="fa fa-flag"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <!-- Resultado destacado -->
+  <section class="resultado-destacado">
+    <div class="imagen-destacada">
+      <img src="imagen-principal.jpg" alt="Noticia destacada" />
+      <div class="alerta-destacado">⚠</div>
     </div>
-
-    <!-- Barra lateral: Debates relacionados -->
-    <div class="barra-lateral">
-        <h2>Debates</h2>
-        <div class="debates">
-            <div class="tarjeta-debate">
-                <img src="/images/Perón.jpeg" alt="Debate">
-                <h3>¿Cuándo murió Eva Perón?</h3>
-                <button>Ver Más</button>
-            </div>
-            <div class="tarjeta-debate">
-                <img src="/images/Perón.jpeg" alt="Debate">
-                <h3>¿Fue Rawson presidente?</h3>
-                <button>Ver Más</button>
-            </div>
-            <div class="tarjeta-debate">
-                <img src="/images/Perón.jpeg" alt="Debate">
-                <h3>El Primer Plan Quinquenal</h3>
-                <button>Ver Más</button>
-            </div>
-        </div>
+    <div class="detalle-destacado">
+      <h2>Ganó Trump</h2>
+      <p>Obtuvo el 52% de los votos electorales</p>
+      <div class="grafico-destacado">
+        <img src="grafico-destacado.jpg" alt="Gráfico circular" />
+      </div>
     </div>
+  </section>
+
+  <!-- Nuestras fuentes -->
+  <section class="contenedor-nuestras-fuentes">
+    <h2>Nuestras fuentes</h2>
+    <div class="fuente-individual">
+      <div class="logo-y-texto">
+        <img class="logo-fuente" src="logo-ln.jpg" alt="Logo La Nación" />
+        <p>La Nación ha contraargumentado dicho suceso en varias ocasiones.</p>
+      </div>
+      <img class="grafico-fuente" src="grafico-ln.jpg" alt="Gráfico circular La Nación" />
+    </div>
+    <div class="fuente-individual">
+      <div class="logo-y-texto">
+        <img class="logo-fuente" src="logo-clarin.jpg" alt="Logo Clarín" />
+        <p>Clarín no niega dicho suceso, pero se encuentra en duda.</p>
+      </div>
+      <img class="grafico-fuente" src="grafico-clarin.jpg" alt="Gráfico circular Clarín" />
+    </div>
+    <div class="fuente-individual">
+      <div class="logo-y-texto">
+        <img class="logo-fuente" src="logo-infobae.jpg" alt="Logo Infobae" />
+        <p>Infobae afirma que nunca ocurrió lo mencionado ni algo similar.</p>
+      </div>
+      <img class="grafico-fuente" src="grafico-infobae.jpg" alt="Gráfico circular Infobae" />
+    </div>
+  </section>
+
+  <!-- Noticias relacionadas -->
+  <aside class="contenedor-noticias-relacionadas">
+    <h2>Noticias</h2>
+    <div class="noticia-relacionada">
+      <img class="imagen-noticia" src="noticia1.jpg" alt="Ganó Trump" />
+      <div class="contenido-noticia">
+        <h3>Ganó Trump</h3>
+        <button>Ver más</button>
+      </div>
+    </div>
+    <div class="noticia-relacionada">
+      <img class="imagen-noticia" src="noticia2.jpg" alt="El plan de Bukele" />
+      <div class="contenido-noticia">
+        <h3>El plan de Bukele</h3>
+        <button>Ver más</button>
+      </div>
+    </div>
+    <div class="noticia-relacionada">
+      <img class="imagen-noticia" src="noticia3.jpg" alt="CFK, condenada" />
+      <div class="contenido-noticia">
+        <h3>CFK, condenada</h3>
+        <button>Ver más</button>
+      </div>
+    </div>
+  </aside>
 </div>
