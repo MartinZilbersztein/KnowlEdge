@@ -5,7 +5,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-06;DataBase='Knowl Edge';Trusted_Connection=true;";
+        private static string _connectionString { get; set; } = @"Server=A-PHZ2-LUM-04;DataBase='Knowl Edge';Trusted_Connection=true;";
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {

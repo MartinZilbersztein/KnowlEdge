@@ -1,38 +1,48 @@
 ﻿/* Carrusel */
 
-// const Carrusel = document.querySelectorAll('.carousel');
-// if (window.matchMedia("(min-width:576px)").matches) {
-//   var carouselWidth = $('.carousel-inner')[0].scrollWidth;
-//   var cardWidth = $('.carousel-item').width();
+const Carrusel = document.querySelectorAll('.carousel');
+if (window.matchMedia("(min-width:576px)").matches) {
+  var carouselWidth = $('.carousel-inner')[0].scrollWidth;
+  var cardWidth = $('.carousel-item').width();
 
-//   var scrollPositionPolitica = 0;
-//   var scrollPositionDeportes = 0;
-//   $('.carousel-control-next').on('click', function() {
-//       console.log('next');
-//       if($('#carouselPolitica')){
-//         scrollPositionPolitica = scrollPositionPolitica + cardWidth;
-//         $(Carrusel[0]).animate({scrollLeft: scrollPositionPolitica}, 600)
-//       }
-//       else if($('#carouselDeportes')){
-//         scrollPositionDeportes = scrollPositionDeportes + cardWidth;
-//         $(Carrusel[1]).animate({scrollLeft: scrollPositionDeportes}, 600)
-//       }
-//   });
-//   $('.carousel-control-prev').on('click', function() {
-//       console.log('next');
-//       if($('#carouselPolitica')){
-//         scrollPositionPolitica = scrollPositionPolitica - cardWidth;
-//         $('.carousel-inner').animate({scrollLeft: scrollPositionPolitica}, 600)
-//       }
-//       else if($('#carouselDeportes')){
-//         scrollPositionDeportes = scrollPositionDeportes - cardWidth;
-//         $('#carouselDeportes .carousel-inner').animate({scrollLeft: scrollPositionDeportes}, 600)
-//       }
-//   });
-// }
-// else{
-//   $(CarruselDeportes).addClass('slide');
-// }
+  var scrollPositionPolitica = 0;
+  var scrollPositionDeportes = 0;
+  $('#politica-next').on('click', function() {
+    if (scrollPositionPolitica < (carouselWidth - (cardWidth * 5))) {
+      $('#politica-prev').prop('disabled', false);
+      console.log('next');
+      scrollPositionPolitica = scrollPositionPolitica + cardWidth;
+      $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
+    } else {
+      $('#politica-next').prop('disabled', true);
+    }
+  });
+    
+  $('#deportes-next').on('click', function() {
+    console.log('next');
+    scrollPositionDeportes = scrollPositionDeportes + cardWidth;
+    $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
+  });
+
+  $('#politica-prev').on('click', function() {
+    if (scrollPositionPolitica > 0) {
+      $('#politica-next').prop('disabled', false);
+      console.log('prev');
+      scrollPositionPolitica = scrollPositionPolitica - cardWidth;
+      $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
+    } else {
+      $('#politica-prev').prop('disabled', true);
+    }
+  });
+  $('#deportes-prev').on('click', function() {
+    console.log('prev');
+    scrollPositionDeportes = scrollPositionDeportes - cardWidth;
+    $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
+  });
+}
+else{
+  $(CarruselDeportes).addClass('slide');
+}
 
 
 /*POPUP INDEX*/
