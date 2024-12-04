@@ -1,49 +1,62 @@
 ﻿/* Carrusel */
-
-const Carrusel = document.querySelectorAll('.carousel');
-if (window.matchMedia("(min-width:576px)").matches) {
-  var carouselWidth = $('.carousel-inner')[0].scrollWidth;
-  var cardWidth = $('.carousel-item').width();
-
-  var scrollPositionPolitica = 0;
-  var scrollPositionDeportes = 0;
-  $('#politica-next').on('click', function() {
-    if (scrollPositionPolitica < (carouselWidth - (cardWidth * 5))) {
-      $('#politica-prev').prop('disabled', false);
-      console.log('next');
-      scrollPositionPolitica = scrollPositionPolitica + cardWidth;
-      $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
-    } else {
-      $('#politica-next').prop('disabled', true);
-    }
-  });
-    
-  $('#deportes-next').on('click', function() {
-    console.log('next');
-    scrollPositionDeportes = scrollPositionDeportes + cardWidth;
-    $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
-  });
-
-  $('#politica-prev').on('click', function() {
-    if (scrollPositionPolitica > 0) {
-      $('#politica-next').prop('disabled', false);
-      console.log('prev');
-      scrollPositionPolitica = scrollPositionPolitica - cardWidth;
-      $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
-    } else {
-      $('#politica-prev').prop('disabled', true);
-    }
-  });
-  $('#deportes-prev').on('click', function() {
-    console.log('prev');
-    scrollPositionDeportes = scrollPositionDeportes - cardWidth;
-    $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
-  });
+if(document.querySelector('.carousel')){
+  if (window.matchMedia("(min-width:576px)").matches) {
+    var carouselWidth = $('.carousel-inner')[0].scrollWidth;
+    var cardWidth = $('.carousel-item').width();
+  
+    var scrollPositionPolitica = 0;
+    var scrollPositionDeportes = 0;
+    $('#politica-next').on('click', function() {
+      if (scrollPositionPolitica < (carouselWidth - (cardWidth * 5))) {
+        $('#politica-prev').prop('disabled', false);
+        console.log('next');
+        scrollPositionPolitica = scrollPositionPolitica + cardWidth;
+        $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
+      }
+      if (scrollPositionPolitica >= (carouselWidth - (cardWidth * 5))){
+        $('#politica-next').prop('disabled', true);
+      }
+    });
+      
+    $('#deportes-next').on('click', function() {
+      if (scrollPositionDeportes < (carouselWidth - (cardWidth * 5))) {
+        $('#deportes-prev').prop('disabled', false);
+        console.log('next');
+        scrollPositionDeportes = scrollPositionDeportes + cardWidth;
+        $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
+      }
+      if (scrollPositionDeportes >= (carouselWidth - (cardWidth * 5))){
+        $('#deportes-next').prop('disabled', true);
+      }
+    });
+  
+    $('#politica-prev').on('click', function() {
+      if (scrollPositionPolitica > 0) {
+        $('#politica-next').prop('disabled', false);
+        console.log('prev');
+        scrollPositionPolitica = scrollPositionPolitica - cardWidth;
+        $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
+      } 
+      if (scrollPositionPolitica == 0) {
+        $('#politica-prev').prop('disabled', true);
+      }
+    });
+    $('#deportes-prev').on('click', function() {
+      if (scrollPositionDeportes > 0) {
+        $('#deportes-next').prop('disabled', false);
+        console.log('prev');
+        scrollPositionDeportes = scrollPositionDeportes - cardWidth;
+        $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
+      }
+      if (scrollPositionDeportes == 0) {
+        $('#deportes-prev').prop('disabled', true);
+      }
+    });
+  }
+  else{
+    $(CarruselDeportes).addClass('slide');
+  }
 }
-else{
-  $(CarruselDeportes).addClass('slide');
-}
-
 
 /*POPUP INDEX*/
 if (document.querySelector('.question-icon'))
@@ -411,7 +424,6 @@ if (document.querySelector('.alertasesion'))
   });
 }
 
-
 /*REGISTRARSE CONTRASEÑAS NO COINCIDENTES*/
 document.getElementById("formregistrarse").addEventListener("submit", function (event) {
   const confirmacion = document.querySelector('input[name="contraseña"]').value.trim();
@@ -443,6 +455,4 @@ document.getElementById("formregistrarse").addEventListener("submit", function (
       });
   }
 })
-
-  
 
