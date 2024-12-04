@@ -6,11 +6,15 @@ namespace KnowlEdge.Controllers;
 
 public class UsuarioController : Controller
 {
+    [HttpPost]
     public IActionResult CrearCuenta(string nombreUsuario, string mail, string contraseña)
     {
-        Usuarios.CrearCuenta(nombreUsuario, mail, contraseña);
+        int sePudoCrear = Usuarios.CrearCuenta(nombreUsuario, mail, contraseña);
         HeaderViewBag();
-        return RedirectToAction("Index", "Home");
+        if (sePudoCrear >= 1)
+        return Json(new{sePudoAcceder=true});
+        else
+        return Json(new {sePudoAcceder=false});
     }
     [HttpPost]
     public IActionResult AccederCuenta(string mail, string contraseña)

@@ -26,7 +26,7 @@ namespace KnowlEdge.Models
             IdImagen = idImagen;
             URLImagen = urlImagen;
         }
-        public static void CrearCuenta(string nombreUsuario, string mail, string contraseña)
+        public static int CrearCuenta(string nombreUsuario, string mail, string contraseña)
         {
             //Falta comprobar repetición de nombre de usuario y que coincidan las contraseñas
             int idUsuario;
@@ -35,6 +35,7 @@ namespace KnowlEdge.Models
             idUsuario = BD.CrearUsuario(nombreUsuario, mail, contraseña, DateTime.Today);
             usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, 1, "/images/imagenDefault.png");
             Sesion.IniciarSesion(usuario);
+            return idUsuario;
         }
         public static bool AccederCuenta(string mail, string contraseña)
         {
