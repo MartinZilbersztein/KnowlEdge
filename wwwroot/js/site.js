@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const closeDeleteAccountPopup = document.getElementById("closePopup");
   const deleteAccountBtn = document.getElementById("deleteAccountBtn");
   const cancelDeleteBtn = document.getElementById("cancelDeleteBtn");
-  const alertaError = document.getElementById("alertaborrarcuenta"); // Mensaje de error
+  const alertaError = document.getElementById("alertaborrarcuenta"); 
 
   // Mostrar popup de confirmación
   deleteAccountBtn.addEventListener("click", () => {
@@ -97,13 +97,13 @@ document.addEventListener("DOMContentLoaded", () => {
   // Cerrar el popup de confirmación
   closeDeleteAccountPopup.addEventListener("click", () => {
       deleteAccountOverlay.classList.remove("show");
-      alertaError.classList.remove("show"); // Ocultar error
+      alertaError.classList.remove("show"); 
   });
 
   // Cancelar la acción de eliminación
   cancelDeleteBtn.addEventListener("click", () => {
       deleteAccountOverlay.classList.remove("show");
-      alertaError.classList.remove("show"); // Ocultar error
+      alertaError.classList.remove("show"); 
   });
 
   // Enviar el formulario con validación
@@ -114,13 +114,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const confirmacion = document.querySelector('input[name="confirmacion"]').value.trim();
 
-      // Validar que el input sea igual a "delete"
+      
       if (confirmacion.toLowerCase() !== "delete") {
-          alertaError.classList.add("show"); // Mostrar error
+          alertaError.classList.add("show");
           return;
       }
 
-      alertaError.classList.remove("show"); // Ocultar error si es válido
+      alertaError.classList.remove("show");
 
       // Enviar datos al servidor
       fetch('/Usuario/EliminarCuenta', {
@@ -130,9 +130,9 @@ document.addEventListener("DOMContentLoaded", () => {
           .then(response => response.json())
           .then(data => {
               if (data.sePudoCambiar) {
-                  deleteAccountOverlay.classList.remove("show"); // Ocultar popup actual
+                  deleteAccountOverlay.classList.remove("show");
                   const deletedAccountOverlay = document.getElementById("deletedAccountOverlay");
-                  deletedAccountOverlay.classList.add("show"); // Mostrar popup de éxito
+                  deletedAccountOverlay.classList.add("show"); 
               } else {
                   alertaError.textContent = data.message || "Ocurrió un error desconocido.";
                   alertaError.classList.add("show");
@@ -149,7 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
   deleteAccountOverlay.addEventListener("click", (e) => {
       if (e.target === deleteAccountOverlay) {
           deleteAccountOverlay.classList.remove("show");
-          alertaError.classList.remove("show"); // Ocultar error
+          alertaError.classList.remove("show"); 
       }
   });
 
@@ -157,7 +157,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
           deleteAccountOverlay.classList.remove("show");
-          alertaError.classList.remove("show"); // Ocultar error
+          alertaError.classList.remove("show"); 
       }
   });
 });
@@ -252,7 +252,7 @@ if (document.querySelector('.log-out-overlay'))
         
         botonCancelar.addEventListener("click", () => {
           console.log("Cerrando el popup...");
-          popupOverlay.classList.remove("show"); // Eliminar la clase para ocultar
+          popupOverlay.classList.remove("show"); 
         });
         
       });
@@ -433,6 +433,7 @@ document.getElementById("formregistrarse").addEventListener("submit", function (
       });
   }
 })
+
 
   
 

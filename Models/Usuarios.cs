@@ -28,7 +28,6 @@ namespace KnowlEdge.Models
         }
         public static int CrearCuenta(string nombreUsuario, string mail, string contraseña)
         {
-            //Falta comprobar repetición de nombre de usuario y que coincidan las contraseñas
             int idUsuario;
             Usuarios usuario;
 
