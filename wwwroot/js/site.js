@@ -1,39 +1,62 @@
 ﻿/* Carrusel */
-
-// const Carrusel = document.querySelectorAll('.carousel');
-// if (window.matchMedia("(min-width:576px)").matches) {
-//   var carouselWidth = $('.carousel-inner')[0].scrollWidth;
-//   var cardWidth = $('.carousel-item').width();
-
-//   var scrollPositionPolitica = 0;
-//   var scrollPositionDeportes = 0;
-//   $('.carousel-control-next').on('click', function() {
-//       console.log('next');
-//       if($('#carouselPolitica')){
-//         scrollPositionPolitica = scrollPositionPolitica + cardWidth;
-//         $(Carrusel[0]).animate({scrollLeft: scrollPositionPolitica}, 600)
-//       }
-//       else if($('#carouselDeportes')){
-//         scrollPositionDeportes = scrollPositionDeportes + cardWidth;
-//         $(Carrusel[1]).animate({scrollLeft: scrollPositionDeportes}, 600)
-//       }
-//   });
-//   $('.carousel-control-prev').on('click', function() {
-//       console.log('next');
-//       if($('#carouselPolitica')){
-//         scrollPositionPolitica = scrollPositionPolitica - cardWidth;
-//         $('.carousel-inner').animate({scrollLeft: scrollPositionPolitica}, 600)
-//       }
-//       else if($('#carouselDeportes')){
-//         scrollPositionDeportes = scrollPositionDeportes - cardWidth;
-//         $('#carouselDeportes .carousel-inner').animate({scrollLeft: scrollPositionDeportes}, 600)
-//       }
-//   });
-// }
-// else{
-//   $(CarruselDeportes).addClass('slide');
-// }
-
+if(document.querySelector('.carousel')){
+  if (window.matchMedia("(min-width:576px)").matches) {
+    var carouselWidth = $('.carousel-inner')[0].scrollWidth;
+    var cardWidth = $('.carousel-item').width();
+  
+    var scrollPositionPolitica = 0;
+    var scrollPositionDeportes = 0;
+    $('#politica-next').on('click', function() {
+      if (scrollPositionPolitica < (carouselWidth - (cardWidth * 5))) {
+        $('#politica-prev').prop('disabled', false);
+        console.log('next');
+        scrollPositionPolitica = scrollPositionPolitica + cardWidth;
+        $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
+      }
+      if (scrollPositionPolitica >= (carouselWidth - (cardWidth * 5))){
+        $('#politica-next').prop('disabled', true);
+      }
+    });
+      
+    $('#deportes-next').on('click', function() {
+      if (scrollPositionDeportes < (carouselWidth - (cardWidth * 5))) {
+        $('#deportes-prev').prop('disabled', false);
+        console.log('next');
+        scrollPositionDeportes = scrollPositionDeportes + cardWidth;
+        $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
+      }
+      if (scrollPositionDeportes >= (carouselWidth - (cardWidth * 5))){
+        $('#deportes-next').prop('disabled', true);
+      }
+    });
+  
+    $('#politica-prev').on('click', function() {
+      if (scrollPositionPolitica > 0) {
+        $('#politica-next').prop('disabled', false);
+        console.log('prev');
+        scrollPositionPolitica = scrollPositionPolitica - cardWidth;
+        $('#carousel-inner-politica').animate({scrollLeft: scrollPositionPolitica}, 600)
+      } 
+      if (scrollPositionPolitica == 0) {
+        $('#politica-prev').prop('disabled', true);
+      }
+    });
+    $('#deportes-prev').on('click', function() {
+      if (scrollPositionDeportes > 0) {
+        $('#deportes-next').prop('disabled', false);
+        console.log('prev');
+        scrollPositionDeportes = scrollPositionDeportes - cardWidth;
+        $('#carousel-inner-deportes').animate({scrollLeft: scrollPositionDeportes}, 600)
+      }
+      if (scrollPositionDeportes == 0) {
+        $('#deportes-prev').prop('disabled', true);
+      }
+    });
+  }
+  else{
+    $(CarruselDeportes).addClass('slide');
+  }
+}
 
 /*POPUP INDEX*/
 if (document.querySelector('.question-icon'))
@@ -89,24 +112,24 @@ document.addEventListener("DOMContentLoaded", () => {
   const cancelDeleteBtn = document.getElementById("cancelDeleteBtn");
   const alertaError = document.getElementById("alertaborrarcuenta"); 
 
-  // Mostrar popup de confirmación
+  
   deleteAccountBtn.addEventListener("click", () => {
       deleteAccountOverlay.classList.add("show");
   });
 
-  // Cerrar el popup de confirmación
+  
   closeDeleteAccountPopup.addEventListener("click", () => {
       deleteAccountOverlay.classList.remove("show");
       alertaError.classList.remove("show"); 
   });
 
-  // Cancelar la acción de eliminación
+  
   cancelDeleteBtn.addEventListener("click", () => {
       deleteAccountOverlay.classList.remove("show");
       alertaError.classList.remove("show"); 
   });
 
-  // Enviar el formulario con validación
+ 
   const deleteAccountForm = document.getElementById("deleteAccountForm");
 
   deleteAccountForm.addEventListener("submit", (e) => {
@@ -122,7 +145,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       alertaError.classList.remove("show");
 
-      // Enviar datos al servidor
+      
       fetch('/Usuario/EliminarCuenta', {
           method: 'POST',
           body: new FormData(deleteAccountForm),
@@ -145,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
           });
   });
 
-  // Cerrar popup al hacer clic fuera de él
+  
   deleteAccountOverlay.addEventListener("click", (e) => {
       if (e.target === deleteAccountOverlay) {
           deleteAccountOverlay.classList.remove("show");
@@ -153,7 +176,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
   });
 
-  // Cerrar popup con tecla Escape
   document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
           deleteAccountOverlay.classList.remove("show");
@@ -400,7 +422,6 @@ if (document.querySelector('.alertasesion'))
       });
   });
 }
-
 
 /*REGISTRARSE CONTRASEÑAS NO COINCIDENTES*/
 document.getElementById("formregistrarse").addEventListener("submit", function (event) {
