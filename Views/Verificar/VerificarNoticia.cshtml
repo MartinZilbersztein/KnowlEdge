@@ -1,77 +1,81 @@
 @{
     ViewData["Title"] = "Resultados";
 }
-<div class="contenedor-principal">
-  <!-- Encabezado -->
-  <header class="encabezado">
-    <h1>Resultados de tu búsqueda</h1>
-    <p>Hay un 36% de coincidencia entre las fuentes consultadas</p>
-  </header>
-
-  <!-- Resultado destacado -->
-  <section class="resultado-destacado">
-    <div class="imagen-destacada">
-      <img src="imagen-principal.jpg" alt="Noticia destacada" />
-      <div class="alerta-destacado">⚠</div>
-    </div>
-    <div class="detalle-destacado">
-      <h2>Ganó Trump</h2>
-      <p>Obtuvo el 52% de los votos electorales</p>
-      <div class="grafico-destacado">
-        <img src="grafico-destacado.jpg" alt="Gráfico circular" />
+<div class="contenedor-debates">
+  <!-- Contenido principal -->
+  <div class="resultadosContenidoPrincipal">
+    <h1 class="resultadosTituloNoticia">Ganó Trump</h1>
+    <h2 class="resultadosSubtituloNoticia">
+      El candidato republicano ha triunfado con el 52% de los votos válidos
+    </h2>
+    <div class="resultadosImagenNoticiaWrapper">
+      <img src="/images/Perón.jpeg" alt="Ganó Trump" class="resultadosImagenNoticia" />
+      <div class="resultadosOverlay">
+        <div class="tituloNoticia"<h3 class="resultadosOverlayTitulo">Ganó Trump</h3></div>
+        <div class="resultadosPieChart" data-rojo="64" data-verde="36"></div>
       </div>
+      <p>Obtuvo el 52% de los votos electorales</p>
     </div>
-  </section>
 
-  <!-- Nuestras fuentes -->
-  <section class="contenedor-nuestras-fuentes">
-    <h2>Nuestras fuentes</h2>
-    <div class="fuente-individual">
-      <div class="logo-y-texto">
-        <img class="logo-fuente" src="logo-ln.jpg" alt="Logo La Nación" />
+    <!-- Fuentes consultadas -->
+    <section class="resultadosFuentes">
+  <h2 class="resultadosFuentesTitulo">Nuestras fuentes</h2>
+  <div class="resultadosListaFuentes">
+    <div class="resultadosFuente">
+      <div class="resultadosFuenteLogo">
+        <img src="/images/Fuentes/LaNacion.png" alt="La Nación" />
+      </div>
+      <div class="contenedortexto">
         <p>La Nación ha contraargumentado dicho suceso en varias ocasiones.</p>
       </div>
-      <img class="grafico-fuente" src="grafico-ln.jpg" alt="Gráfico circular La Nación" />
+      <div class="resultadosPieChart" data-rojo="70" data-verde="30"></div>
     </div>
-    <div class="fuente-individual">
-      <div class="logo-y-texto">
-        <img class="logo-fuente" src="logo-clarin.jpg" alt="Logo Clarín" />
+    <div class="resultadosFuente">
+      <div class="resultadosFuenteLogo">
+        <img src="/images/Fuentes/Clarin.png" alt="Clarín" />
+      </div>
+      <div class="contenedortexto">
         <p>Clarín no niega dicho suceso, pero se encuentra en duda.</p>
       </div>
-      <img class="grafico-fuente" src="grafico-clarin.jpg" alt="Gráfico circular Clarín" />
+      <div class="resultadosPieChart" data-rojo="50" data-verde="50"></div>
     </div>
-    <div class="fuente-individual">
-      <div class="logo-y-texto">
-        <img class="logo-fuente" src="logo-infobae.jpg" alt="Logo Infobae" />
-        <p>Infobae afirma que nunca ocurrió lo mencionado ni algo similar.</p>
+    <div class="resultadosFuente">
+      <div class="resultadosFuenteLogo">
+        <img src="/images/Fuentes/infobae.png" alt="Infobae" />
       </div>
-      <img class="grafico-fuente" src="grafico-infobae.jpg" alt="Gráfico circular Infobae" />
+      <div class="contenedortexto">
+        <p>Infobae afirma que nunca ocurrió lo mencionado ni similar.</p>
+      </div>
+      <div class="resultadosPieChart" data-rojo="90" data-verde="10"></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Noticias relacionadas -->
-  <aside class="contenedor-noticias-relacionadas">
-    <h2>Noticias</h2>
-    <div class="noticia-relacionada">
-      <img class="imagen-noticia" src="noticia1.jpg" alt="Ganó Trump" />
-      <div class="contenido-noticia">
-        <h3>Ganó Trump</h3>
-        <button>Ver más</button>
-      </div>
+  </div>
+
+  <!-- Barra lateral con debates -->
+  <div class="barra-lateral">
+        <h2>Debates</h2>
+        <div class="debates">
+            <div class="tarjeta-debate">
+                <img src="/images/Perón.jpeg" alt="Debate">
+                <h3>¿Cuándo murió Eva Perón?</h3>
+                <button>Ver Más</button>
+            </div>
+            <div class="tarjeta-debate">
+                <img src="/images/Perón.jpeg" alt="Debate">
+                <h3>¿Fue Rawson presidente?</h3>
+                <button>Ver Más</button>
+            </div>
+            <div class="tarjeta-debate">
+                <img src="/images/Perón.jpeg" alt="Debate">
+                <h3>El Primer Plan Quinquenal</h3>
+                <button>Ver Más</button>
+            </div>
+        </div>
     </div>
-    <div class="noticia-relacionada">
-      <img class="imagen-noticia" src="noticia2.jpg" alt="El plan de Bukele" />
-      <div class="contenido-noticia">
-        <h3>El plan de Bukele</h3>
-        <button>Ver más</button>
-      </div>
-    </div>
-    <div class="noticia-relacionada">
-      <img class="imagen-noticia" src="noticia3.jpg" alt="CFK, condenada" />
-      <div class="contenido-noticia">
-        <h3>CFK, condenada</h3>
-        <button>Ver más</button>
-      </div>
-    </div>
-  </aside>
 </div>
+
+
+  
+

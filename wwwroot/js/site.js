@@ -456,5 +456,42 @@ document.getElementById("formregistrarse").addEventListener("submit", function (
 })
 
 
-  
+//GRÁFICOS EN RESULTADOS NOTICIA
+function generarGraficos() {
+  document.querySelectorAll('.resultadosPieChart').forEach((chartElement) => {
+    const rojo = parseInt(chartElement.dataset.rojo, 10);
+    const verde = parseInt(chartElement.dataset.verde, 10);
+
+    // Crear canvas para cada gráfico
+    const canvas = document.createElement('canvas');
+    chartElement.appendChild(canvas);
+
+    // Configuración del gráfico
+    new Chart(canvas, {
+      type: 'doughnut',
+      data: {
+        labels: ['Rojo', 'Verde'],
+        datasets: [
+          {
+            data: [rojo, verde],
+            backgroundColor: ['#ff4500', '#32cd32'],
+            borderWidth: 1,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: true,
+        plugins: {
+          legend: {
+            display: false,
+          },
+        },
+      },
+    });
+  });
+}
+
+// Inicializar gráficos
+window.onload = generarGraficos;
 

@@ -1599,9 +1599,163 @@ input {
 
 
 /* Verificar Noticia */
-.noticia{
-  height: 35vh;
+
+
+
+/* Contenido principal */
+.resultadosContenidoPrincipal {
+  grid-column: span 8; /* Ocupa 8 de las 12 columnas */
+  padding:25px;
 }
+
+.resultadosTituloNoticia {
+  font-size: 340%;
+  color: #1924A5;
+  font-weight: bold;
+}
+
+.resultadosSubtituloNoticia {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+/* Imagen principal con overlay */
+.resultadosImagenNoticiaWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 704px;
+  height: 318px;
+  margin-bottom: 24px;
+}
+
+.resultadosImagenNoticia {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.resultadosOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 8px;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.resultadosOverlayTitulo {
+  font-size: 24px;
+  color: white;
+}
+
+/* Fuentes consultadas */
+.resultadosFuentes {
+  margin-top: 8%;
+  grid-column: span 8; /* Alineado con el contenido principal */
+  min-width:10vh;
+}
+
+.resultadosListaFuentes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Espacio entre las cards */
+}
+
+.resultadosFuente {
+  background-color: #000649; 
+  padding: 16px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.resultadosFuenteLogo {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.resultadosFuenteLogo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.resultadosFuentes .contenedortexto {
+  flex-grow: 1; /* Para que ocupe el espacio restante */
+  margin-left: 16px;
+}
+
+.resultadosFuentes p {
+  color: white;
+}
+
+.resultadosPieChart {
+  width: 5vh;
+  height: 5vh;
+  background-color: red; /* Pie chart visual style */
+  border-radius: 50%;
+  margin-left: 2%;
+}
+
+
+/* Barra lateral */
+.resultadosBarraLateral {
+  grid-column: span 4; /* Ocupa las 4 columnas restantes */
+}
+
+.resultadosDebatesTitulo {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.resultadosListaDebates {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.resultadosTarjetaDebate {
+  text-align: center;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.resultadosTarjetaDebate img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+.resultadosTarjetaDebate h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.resultadosTarjetaDebate button {
+  padding: 8px 16px;
+  font-size: 14px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.tituloNoticia{
+  display:flex;
+  justify-content: center;
+  color:white;
+  font-size:2rem;
+}
+
 
 /*CREAR DEBATE*/
 .select{
