@@ -406,10 +406,33 @@ if (document.querySelector('.alertasesion'))
 document.getElementById("formregistrarse").addEventListener("submit", function (event) {
   const confirmacion = document.querySelector('input[name="contraseña"]').value.trim();
   const confirmacionContraseña = document.querySelector('input[name="contraseñaconfirmar"]').value.trim();
+  const alertaContraseñaRegistrarse = document.getElementById("alertacontraseñaregistrarse");
+  let formRegistrarse = document.getElementById("formregistrarse");
+  event.preventDefault();
   if (confirmacion != confirmacionContraseña)
   {
-    event.preventDefault();
-    let alertaContraseñaRegistrarse = document.getElementById(alertacontraseñaregistrarse);
     alertaContraseñaRegistrarse.classList.add("show");
+    console.log("las contraseñas no coinciden");
+  }
+  else
+  {
+    fetch('/Usuario/CrearCuenta', {
+      method: 'POST',
+      body: new FormData(formRegistrarse),
+  })
+      .then(response => response.json())
+      .then(data => {
+          if (data.sePudoAcceder) {
+            window.location.href="/home/Index";
+          } else {
+            alertaContraseñaRegistrarse.classList.add("show");  
+          }
+      })
+      .catch((error) => {
+          console.error("Error al intentar iniciar sesión:", error);
+      });
   }
 })
+
+  
+
