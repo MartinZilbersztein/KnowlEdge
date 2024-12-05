@@ -1536,7 +1536,7 @@ input {
 }
 
 .resultadosOverlayTitulo {
-  font-size: 24px;
+  font-size: 4vh;
   color: white;
 }
 .resultadosPieChart{
