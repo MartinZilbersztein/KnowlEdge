@@ -53,6 +53,7 @@ a{
   font-weight: bold;
   text-align: center;
   margin-top: 2%;
+  margin-bottom: 2%;
 }
 
 .imgperfil-a{
@@ -612,7 +613,7 @@ a{
   font-size: 5vw;
   font-weight: bold;
   color: #FFFFFF;
-  text-shadow: 1px 1px black;
+  text-shadow: 1px 1px 5px black;
 }
 
 .card-text {
@@ -1669,6 +1670,10 @@ input {
 .carrusel {
   display: flex;
   transition: transform 0.5s ease-in-out;
+}
+
+.carousel{
+  margin-bottom: 3%;
 }
 
 .carousel-control-next, .carousel-control-prev{
