@@ -47,6 +47,18 @@ a{
   color: white;
 }
 
+.titulo{
+  color: #1924A5;
+  font-size:300%;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 2%;
+}
+
+.imgperfil-a{
+  margin-left: 69%;
+}
+
 /*GRILLA*/
 :root {
   --columns: 12;
