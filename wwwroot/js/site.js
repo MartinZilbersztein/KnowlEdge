@@ -462,11 +462,11 @@ function generarGraficos() {
     const rojo = parseInt(chartElement.dataset.rojo, 10);
     const verde = parseInt(chartElement.dataset.verde, 10);
 
-    // Crear canvas para cada gráfico
+    
     const canvas = document.createElement('canvas');
     chartElement.appendChild(canvas);
 
-    // Configuración del gráfico
+    
     new Chart(canvas, {
       type: 'doughnut',
       data: {
@@ -492,6 +492,6 @@ function generarGraficos() {
   });
 }
 
-// Inicializar gráficos
+
 window.onload = generarGraficos;
 

@@ -73,31 +73,31 @@ a{
   font-weight: bold;
 }
 .crear-debate-btn {
-  position: fixed; /* Fijado en la pantalla */
-  bottom: 10%; /* A 20px de la parte inferior */
-  right: 5%; /* A 20px de la parte derecha */
-  background-color: #007bff; /* Color de fondo azul */
-  color: white; /* Color del texto */
-  padding: 15px 25px; /* Espaciado alrededor del texto */
-  border: none; /* Sin borde */
-  border-radius: 7px; /* Bordes redondeados */
-  display: flex; /* Para alinear el ícono y el texto */
-  align-items: center; /* Centrado vertical */
-  justify-content: center; /* Centrado horizontal */
-  font-size: 16px; /* Tamaño del texto */
-  cursor: pointer; /* Cursor en forma de mano */
-  z-index: 0; /* Asegura que esté por encima de otros elementos */
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra para resaltar el botón */
+  position: fixed; 
+  bottom: 10%; 
+  right: 5%; 
+  background-color: #007bff;
+  color: white; 
+  padding: 15px 25px; 
+  border: none; 
+  border-radius: 7px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  font-size: 16px; 
+  cursor: pointer; 
+  z-index: 0; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
 }
 
-/* Estilo del ícono */
+
 .crear-debate-btn i {
-  margin-right: 10px; /* Espacio entre el ícono y el texto */
+  margin-right: 10px; 
 }
 
-/* Efecto al pasar el cursor sobre el botón */
+
 .crear-debate-btn:hover {
-  background-color: #0056b3; /* Cambia el fondo cuando se pasa el cursor */
+  background-color: #0056b3; 
 }
 
 
@@ -442,24 +442,23 @@ a{
   align-items: center;
   z-index: 1000;
 
-  /* Animación inicial (oculto) */
-  opacity: 0;  /* Totalmente transparente */
-  pointer-events: none; /* No permite clics cuando está oculto */
-  visibility: hidden; /* Invisible */
-  transform: translateY(30px); /* Desplazado hacia abajo */
-  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0.5s; /* Control de animaciones */
+
+  opacity: 0;  
+  pointer-events: none; 
+  visibility: hidden; 
+  transform: translateY(30px); 
+  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0.5s;
 }
 
-/* Mostrar el popup con deslizamiento desde abajo */
+
 .popup-overlay.show {
-  opacity: 1;  /* Visible */
-  pointer-events: auto; /* Habilitar interacciones */
-  visibility: visible; /* Hacerlo visible */
-  transform: translateY(0);  /* Deslizar al lugar original */
-  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0s; /* Animación de apertura */
+  opacity: 1;  
+  pointer-events: auto; 
+  visibility: visible; 
+  transform: translateY(0);  
+  transition: opacity 0.5s ease, transform 0.5s ease, visibility 0s linear 0s; 
 }
 
-/* Contenido del popup */
 .popup-content {
   background: #ffffff;
   padding: 20px;
@@ -472,7 +471,7 @@ a{
 
 
 
-/* Botón de cerrar */
+
 .cerrar-container{
   display:flex;
   justify-content: start;
@@ -485,13 +484,13 @@ a{
   cursor: pointer;
 }
 
-/* Título del popup */
+
 .popup-content h2 {
   color: #002e87;
   font-family: Arial, sans-serif;
 }
 
-/* Texto del popup */
+
 .popup-content p {
   font-size: 16px;
   color: #333333;
@@ -500,7 +499,7 @@ a{
 }
 
 
-/*CONTENIDO DE POPUP*/
+
 .instrucciones{
   display:flex;
   flex-direction: column;
@@ -1249,7 +1248,7 @@ input {
   display:block;
 }
 
-/* Contenido del popup */
+
 .delete-account-content {
   background: #ffffff;
   padding: 20px;
@@ -1309,13 +1308,13 @@ input {
 }
 
 
-/* Controles dentro del popup */
+
 .delete-account-actions {
   margin-top: 20px;
 }
 
 .confirm-delete-btn, .cancel-delete-btn {
-  background-color: #f44336; /* Rojo para eliminar */
+  background-color: #f44336; 
   color: white;
   border: none;
   padding: 10px 20px;
@@ -1329,7 +1328,7 @@ input {
 }
 
 .cancel-delete-btn {
-  background-color: #4caf50; /* Verde para cancelar */
+  background-color: #4caf50;
 }
 
 .cancel-delete-btn:hover {
@@ -1458,9 +1457,7 @@ input {
 
 
 
-/* Verificar Noticia */
-
-/* Contenido principal */
+/*PÁGINA VERIFICAR NOTICIA*/
 .resultadosContenidoPrincipal {
   grid-column: span 8;
   padding:25px;
@@ -1477,7 +1474,7 @@ input {
   margin-bottom: 16px;
 }
 
-/* Imagen principal con overlay */
+
 .resultadosImagenNoticiaWrapper {
   position: relative;
   width: 100%;
