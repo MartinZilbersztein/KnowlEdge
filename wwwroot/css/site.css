@@ -592,6 +592,23 @@ a{
   margin-right:1%;
 }
 
+.progress-bar-verificar {
+  width: 100%;
+  height: 1vh;
+  background-color: #e0e0e0;
+  overflow: hidden;
+  display:flex;
+  justify-content: flex-start;
+  border-radius:5px;
+}
+
+.progress-verificar {
+  width:36%;
+  height: 100%;
+  background-color: #1924A5;
+  transition: width 0.3s ease-in-out;
+}
+
 
 
 /*BÚSQUEDAS FRECUENTES (Index)*/
@@ -1566,10 +1583,16 @@ input {
 .resultadosFuentes .contenedortexto {
   flex-grow: 1;
   margin-left: 16px;
+  display:inline-block;
+  overflow:auto;
 }
 
 .resultadosFuentes p {
   color: white;
+  height:auto;
+  width:auto;
+  margin-top:2%;
+  font-size:2vh;
 }
 
 .resultadosPieChart {
@@ -1577,11 +1600,29 @@ input {
   height: 5vh;
   background-color: red;
   border-radius: 50%;
-  margin-left: 2%;
+}
+
+.progress-bar {
+  width: 102%;
+  height: 1vh;
+  margin-left:-1%;
+  background-color: #e0e0e0;
+  overflow: hidden;
+  display:flex;
+  justify-content: flex-start;
+}
+
+.progress {
+  width:36%;
+  height: 100%;
+  background-color: #1924A5;
+  transition: width 0.3s ease-in-out;
 }
 
 
-/* Barra lateral */
+.resultadosContenidoPrincipal p{
+  font-size:1.3rem;
+}
 .resultadosBarraLateral {
   grid-column: span 4;
 }
@@ -1642,8 +1683,6 @@ input {
 .select option{
   font-family:'Rosario';
 }
-
-/* Campañas */
 
 
 /*CAMPAÑA*/
