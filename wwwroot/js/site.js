@@ -205,14 +205,12 @@ if (document.querySelector('.log-out-overlay'))
   
       
       closePopup.addEventListener("click", () => {
-        console.log("Cerrando el popup...");
         popupOverlay.classList.remove("show");
       });
   
       
       popupOverlay.addEventListener("click", (e) => {
         if (e.target === popupOverlay) {
-          console.log("Clic fuera del popup, cerrando...");
           popupOverlay.classList.remove("show");
         }
       });
@@ -220,13 +218,11 @@ if (document.querySelector('.log-out-overlay'))
       
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") {
-          console.log("Tecla ESC presionada, cerrando popup...");
           popupOverlay.classList.remove("show");
         }
       });
       
       botonCancelar.addEventListener("click", () => {
-        console.log("Cerrando el popup...");
         popupOverlay.classList.remove("show");
       });
       
