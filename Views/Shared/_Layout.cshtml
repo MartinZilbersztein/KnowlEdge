@@ -15,7 +15,7 @@
 <body>
     <header class="container-header">
         <div class="logo">
-            <img class="icono" src="/images/Knowl Edge.png">
+            <a href='@Url.Action("Index", "Home")'><img class="icono" src="/images/Knowl Edge.png"></a>
         </div>
         <nav class="menu">
             <a asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
@@ -59,11 +59,11 @@
                         <img src="/images/Logo.png" class="imagenes-footer">
                     </a>
                     <div class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none redes-sociales-footer">
-                        <a href="https://www.youtube.com/"><img src="/images/youtube.png" alt="Youtube" class="imagenes-redes-sociales"></a>
-                        <a href="https://twitter.com"><img src="/images/x.png" alt="Twitter" class="imagenes-redes-sociales"></a>
-                        <a href="https://www.instagram.com/"><img src="/images/instagram.png" alt="Instagram" class="imagenes-redes-sociales"></a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noreferrer noopener"><img src="/images/youtube.png" alt="Youtube" class="imagenes-redes-sociales"></a>
+                        <a href="https://twitter.com" target="_blank" rel="noreferrer noopener"><img src="/images/x.png" alt="Twitter" class="imagenes-redes-sociales"></a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer noopener"><img src="/images/instagram.png" alt="Instagram" class="imagenes-redes-sociales"></a>
                     </div>
-                    <p class="text-body-secondary">&copy; 2024 - KnowlEdge - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a></p>
+                    <p class="text-body-secondary">&copy; 2024 - KnowlEdge</p>
                 </div>
 
                 <div class="col mb-3"></div>
