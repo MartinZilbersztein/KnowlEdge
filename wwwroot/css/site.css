@@ -189,7 +189,7 @@ a{
 
 .contenido-comentario p {
   margin: 0;
-  font-size: 14px;
+  font-size: 1.6vh;
   color: #555;
 }
 
@@ -254,9 +254,13 @@ a{
   background: #004999;
 }
 
-
+.comentarioboton{
+  
+}
 .debates {
   margin-top: 24px;
+  display:grid;
+  grid-column:span 9;
 }
 
 .tarjeta-debate {
@@ -1622,7 +1626,7 @@ input {
 
 
 .resultadosContenidoPrincipal p{
-  font-size:1.3rem;
+  font-size:1.2rem;
 }
 .resultadosBarraLateral {
   grid-column: span 4;
