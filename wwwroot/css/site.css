@@ -1467,6 +1467,8 @@ input {
   font-size: 340%;
   color: #1924A5;
   font-weight: bold;
+  display:flex;
+  align-items: end;
 }
 
 .resultadosSubtituloNoticia {
@@ -1499,18 +1501,25 @@ input {
   padding: 8px;
   border-bottom-left-radius: 8px;
   border-bottom-right-radius: 8px;
+  display:flex;
+  justify-content: center;
 }
 
 .resultadosOverlayTitulo {
   font-size: 24px;
   color: white;
 }
+.resultadosPieChart{
+  display:flex;
+  justify-content: end;
+}
 
-/* Fuentes consultadas */
+
 .resultadosFuentes {
   margin-top: 8%;
   grid-column: span 8;
   min-width:10vh;
+  height:5vh;
 }
 
 .resultadosListaFuentes {
