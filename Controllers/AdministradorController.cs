@@ -12,6 +12,19 @@ public class AdministradorController : Controller
         _logger = logger;
     }
     
-
+    public IActionResult masBuscadas()
+    {
+        HeaderViewBag();
+        return View();
+    }
+    public void HeaderViewBag()
+    {
+        ViewBag.InicioSesion = false;
+        if (Sesion.InicioSesion)
+        {
+            ViewBag.Foto = Sesion.UsuarioActual.URLImagen;
+            ViewBag.InicioSesion = true;
+        }
+    }
 
 }
