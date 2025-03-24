@@ -5,7 +5,7 @@ namespace KnowlEdge.Controllers;
 
 public class VerificarController : Controller
 {
-    public IActionResult VerificarNoticia()
+    public IActionResult VerificarNoticia(string link)
     {
         HeaderViewBag();
         return View();

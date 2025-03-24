@@ -5,7 +5,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-22;DataBase='Knowl Edge';Trusted_Connection=true;";
+        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=";
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {
@@ -16,6 +16,17 @@ namespace KnowlEdge.Models
                 fuentes = db.Query<Fuentes>(sql, new { Tema = pTema }).ToList();
             }
             return fuentes;
+        }
+        //NOTICIAS
+        public static List<Noticias> ListarNoticiasFrecuentes()
+        {
+            List<Noticias> noticias = new List<Noticias>();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerNoticiasFrecuentes";
+                noticias = db.Query<Noticias>(sql).ToList();
+            }
+            return noticias;
         }
 
         //USUARIO

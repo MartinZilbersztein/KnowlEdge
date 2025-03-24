@@ -7,6 +7,8 @@ namespace KnowlEdge.Models
         private int IdTema{get;set;}
         private bool Frecuente{get;set;}
         private string Link{get;set;}
+        private string Descripcion{get;set;}
+        private string Imagen{get;set;}
         public Noticias()
         {
 
@@ -18,6 +20,10 @@ namespace KnowlEdge.Models
             IdTema = idtema;
             Frecuente = frecuente;
             Link = link;
+        }
+        public static List<Noticias> ListarNoticiasFrecuentes()
+        {
+            return BD.ListarNoticiasFrecuentes();
         }
     }
 }

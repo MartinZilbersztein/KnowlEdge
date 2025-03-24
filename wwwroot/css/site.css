@@ -614,6 +614,12 @@ a{
   transition: width 0.3s ease-in-out;
 }
 
+.principalPieChart{
+  position: absolute;
+  margin: 0;
+  left: 33.3vw;
+  top: 27vh;
+}
 
 
 /*BÚSQUEDAS FRECUENTES (Index)*/
@@ -1597,7 +1603,7 @@ input {
   height:auto;
   width:auto;
   margin-top:2%;
-  font-size:2vh;
+  font-size:1.7vh !important;
 }
 
 .resultadosPieChart {
