@@ -9,34 +9,22 @@
       <th scope="col">Id</th>
       <th scope="col">Título</th>
       <th scope="col">Descripción</th>
-      @* <th scope="col">Búsquedas</th> *@
+      <th scope="col">Veracidad</th>
     </tr>
   </thead>
   <tbody>
-    @for (int i = 0; i < ViewBag.NoticiasFrecuentes.Count-1; i++)
+    @foreach (Noticias n in @ViewBag.NoticiasFrecuentes)
     {
-        <tr>
-            <th scope="row">@ViewBag.NoticiasFrecuentes[i].IdNoticia</th>
-            <td>@ViewBag.NoticiasFrecuentes[i].Nombre</td>
-            <td>@ViewBag.NoticiasFrecuentes[i].Descripcion</td>
-        </tr>
+      <tr>
+        <th scope="row">@n.IdNoticia</th>
+        <td>@n.Nombre</td>
+        <td>Descripción de prueba</td>
+        <td>@n.Veracidad%</td>
+      </tr>
     }
-    @* <tr>
-      <th scope="row">1</th>
-      <td>Mark</td>
-      <td>Otto</td>
-      <td>10</td>
-    </tr>
-    <tr>
-      <th scope="row">2</th>
-      <td>Jacob</td>
-      <td>Thornton</td>
-      <td></td>
-    </tr>
-    <tr>
-      <th scope="row">3</th>
-      <td colspan="2">Larry the Bird</td>
-      <td></td>
-    </tr> *@
   </tbody>
 </table>
+<p>hola</p>
+<p>@ViewBag.PorcentajeNoticiasFalsas</p>
+<p>hola</p>
+

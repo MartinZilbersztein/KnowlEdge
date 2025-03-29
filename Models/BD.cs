@@ -28,6 +28,16 @@ namespace KnowlEdge.Models
             }
             return noticias;
         }
+        public static double TraerPorcentajeFalsas()
+        {
+            double porcentaje;
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerNoticiasFalsas";
+                porcentaje = db.QueryFirstOrDefault<double>(sql);
+            }
+            return porcentaje;
+        }
 
         //USUARIO
         public static int CrearUsuario(string usuario, string mail, string contraseña, DateTime fechaRegistro)
@@ -109,6 +119,17 @@ namespace KnowlEdge.Models
             }
         }
 
+        public static List<UsuariosXNoticias> TraerUsuariosMasBusquedas()
+        {
+            List<UsuariosXNoticias> usuarios = new List<UsuariosXNoticias>();
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerUsuariosMasBusquedas";
+                usuarios = db.Query<UsuariosXNoticias>(sql).ToList();
+            }
+            return usuarios;
+        }
+        
         //DEBATES
         public static void CrearDebate(int idUsuario, string nombre, string descripcion, string? foto, int idTema, DateTime fechaCreacion)
         {

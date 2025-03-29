@@ -71,5 +71,8 @@ namespace KnowlEdge.Models
         {
             BD.CambiarContraseña(Sesion.UsuarioActual.IdUsuario, contraseña);
         }   
+        public static List<UsuariosXNoticias> TraerUsuariosMasBusquedas(){
+            return BD.TraerUsuariosMasBusquedas();
+        }
     }
 }

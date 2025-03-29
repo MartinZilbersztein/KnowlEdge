@@ -14,6 +14,14 @@ public class AdministradorController : Controller
     
     public IActionResult masBuscadas()
     {
+        ViewBag.NoticiasFrecuentes = Noticias.ListarNoticiasFrecuentes();
+        ViewBag.PorcentajeNoticiasFalsas = Noticias.TraerPorcentajeFalsas();
+        HeaderViewBag();
+        return View();
+    }
+    public IActionResult usuariosMasBuscan()
+    {
+        ViewBag.UsuariosBusquedas = Usuarios.TraerUsuariosMasBusquedas();
         HeaderViewBag();
         return View();
     }
