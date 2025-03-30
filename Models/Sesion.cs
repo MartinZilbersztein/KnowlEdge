@@ -15,5 +15,9 @@ namespace KnowlEdge.Models
             UsuarioActual = new Usuarios();
             InicioSesion = false;
         }
+        public static bool esAdministrador()
+        {
+            return UsuarioActual.Administrador;
+        }
     }
 }

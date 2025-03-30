@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using KnowlEdge.Models;
+using System.Data;
 
 namespace KnowlEdge.Controllers;
 
@@ -17,12 +18,22 @@ public class AdministradorController : Controller
         ViewBag.NoticiasFrecuentes = Noticias.ListarNoticiasFrecuentes();
         ViewBag.PorcentajeNoticiasFalsas = Noticias.TraerPorcentajeFalsas();
         HeaderViewBag();
+        // if (!verificarAutorizacion() || verificarAutorizacion() == null)
+        // {
+        //     return View("noautorizado");
+        // }
+        // else
         return View();
     }
     public IActionResult usuariosMasBuscan()
     {
-        ViewBag.UsuariosBusquedas = Usuarios.TraerUsuariosMasBusquedas();
+        ViewBag.UsuariosBusquedas = UsuariosXNoticias.TraerUsuariosMasBusquedas();
         HeaderViewBag();
+        // if (!verificarAutorizacion() || verificarAutorizacion() == null)
+        // {
+        //     return View("noautorizado");
+        // }
+        // else
         return View();
     }
     public void HeaderViewBag()
@@ -33,6 +44,10 @@ public class AdministradorController : Controller
             ViewBag.Foto = Sesion.UsuarioActual.URLImagen;
             ViewBag.InicioSesion = true;
         }
+    }
+    public bool verificarAutorizacion()
+    {
+        return Sesion.esAdministrador();
     }
 
 }

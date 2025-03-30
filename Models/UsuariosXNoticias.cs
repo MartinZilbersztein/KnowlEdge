@@ -4,7 +4,7 @@ namespace KnowlEdge.Models
     {
         public int IdUsuario{get;private set;}
         public string NombreUsuario{get;private set;}
-        public int Busquedas{get;private set;}
+        public int CantidadDeBusquedas{get;private set;}
 
         public UsuariosXNoticias()
         {
@@ -14,7 +14,10 @@ namespace KnowlEdge.Models
         {
             IdUsuario = idUsuario;
             NombreUsuario = nombreUsuario;
-            Busquedas = busquedas;
+            CantidadDeBusquedas = busquedas;
+        }
+        public static List<UsuariosXNoticias> TraerUsuariosMasBusquedas(){
+            return BD.TraerUsuariosMasBusquedas();
         }
     }
 }

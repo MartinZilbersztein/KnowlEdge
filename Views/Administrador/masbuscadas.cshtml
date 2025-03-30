@@ -24,7 +24,10 @@
     }
   </tbody>
 </table>
-<p>hola</p>
-<p>@ViewBag.PorcentajeNoticiasFalsas</p>
-<p>hola</p>
+<h3 class="text-center">El porcentaje de noticias falsas buscadas sobre el total es del @ViewBag.PorcentajeNoticiasFalsas%</h3>
+
+<div class="contenedorPie">
+  <div style="--percent: @ViewBag.PorcentajeNoticiasFalsas%;" class="pie justify-content"></div>
+</div>
+
 

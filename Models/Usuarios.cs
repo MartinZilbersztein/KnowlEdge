@@ -10,12 +10,13 @@ namespace KnowlEdge.Models
         public DateTime FechaRegistro{get;private set;}
         public int IdImagen{get;private set;}
         public string? URLImagen{get; private set;}
+        public bool Administrador{get;private set;}
 
         public Usuarios()
         {
             
         }
-        public Usuarios(int idusuario, string nombreusuario, string? apodo, string mail, string contraseña, DateTime fecharegistro, int idImagen, string? urlImagen)
+        public Usuarios(int idusuario, string nombreusuario, string? apodo, string mail, string contraseña, DateTime fecharegistro, int idImagen, string? urlImagen, bool administrador)
         {
             IdUsuario = idusuario;
             NombreUsuario = nombreusuario;
@@ -25,6 +26,7 @@ namespace KnowlEdge.Models
             FechaRegistro=fecharegistro;
             IdImagen = idImagen;
             URLImagen = urlImagen;
+            Administrador = administrador;
         }
         public static int CrearCuenta(string nombreUsuario, string mail, string contraseña)
         {
@@ -32,7 +34,7 @@ namespace KnowlEdge.Models
             Usuarios usuario;
 
             idUsuario = BD.CrearUsuario(nombreUsuario, mail, contraseña, DateTime.Today);
-            usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, 1, "/images/imagenDefault.png");
+            usuario = new Usuarios(idUsuario, nombreUsuario, null, mail, contraseña, DateTime.Today, 1, "/images/imagenDefault.png", false);
             Sesion.IniciarSesion(usuario);
             return idUsuario;
         }
@@ -71,8 +73,5 @@ namespace KnowlEdge.Models
         {
             BD.CambiarContraseña(Sesion.UsuarioActual.IdUsuario, contraseña);
         }   
-        public static List<UsuariosXNoticias> TraerUsuariosMasBusquedas(){
-            return BD.TraerUsuariosMasBusquedas();
-        }
     }
 }
