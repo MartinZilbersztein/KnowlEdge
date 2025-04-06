@@ -14,13 +14,25 @@ public class HomeController : Controller
     }
 
     //Ir a views (sólo ViewBags, sin lógica)
-    public IActionResult Index()
+
+    public async Task<IActionResult> Index()
     {
+        Gemini servicio = new Gemini();
+        string resultado = await servicio.GenerarTexto("dasasdsa");
+        ViewBag.Respuesta = resultado;
         HeaderViewBag();
         ViewBag.Temas = Temas.ListarTemas();
         ViewBag.Noticias = Noticias.ListarNoticiasFrecuentes();
         return View();
     }
+   
+    /*public IActionResult Index()
+    {
+        HeaderViewBag();
+        ViewBag.Temas = Temas.ListarTemas();
+        ViewBag.Noticias = Noticias.ListarNoticiasFrecuentes();
+        return View();
+    }*/
     public IActionResult SobreNosotros()
     {
         HeaderViewBag();
