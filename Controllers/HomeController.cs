@@ -18,11 +18,11 @@ public class HomeController : Controller
     public async Task<IActionResult> Index()
     {
         Gemini servicio = new Gemini();
-        string resultado = await servicio.GenerarTexto("dasasdsa");
+        string resultado = await servicio.GenerarTexto("Te voy a mandar enlaces de noticias. Vos me tenés que decir si dicen lo mismo o no. Tené en cuenta los hechos de los que se hablan, en lugar de si hablan de un mismo ente. Devolvé un porcentaje de veracidad, basado en la coincidencia de las noticias. Los links son https://www.espn.com.ar/futbol/argentina/nota/_/id/14965308/newells-vs-boca-torneo-apertura-2025-equipo-fecha-hora-y-tv-en-vivo y https://www.infobae.com/deportes/2025/04/06/boca-juniors-recibira-a-barracas-con-el-objetivo-de-volver-a-ganar-en-el-torneo-apertura-hora-tv-y-formaciones/. P.D.: no uses asteriscos ni modificadores de texto");
         ViewBag.Respuesta = resultado;
         HeaderViewBag();
         ViewBag.Temas = Temas.ListarTemas();
-        ViewBag.Noticias = Noticias.ListarNoticiasFrecuentes();
+        // ViewBag.Noticias = Noticias.ListarNoticiasFrecuentes();
         return View();
     }
    

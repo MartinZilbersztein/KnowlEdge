@@ -5,13 +5,13 @@ using Newtonsoft.Json;
 
 public class Gemini
 {
-    private readonly string apiKey = "AIzaSyCv0dIlv7-MYpEhso51zCBFhMQL88bfZmI";
+    private readonly string apiKey = "AIzaSyBMbf3Q0mObG9gQCbAhbqq7-2U8Unffdk4";
 
     public async Task<string> GenerarTexto(string prompt)
     {
         using (var client = new HttpClient())
         {
-            string url = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={apiKey}";
+            string url = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro-exp-03-25:generateContent?key={apiKey}";
 
             var requestBody = new
             {
