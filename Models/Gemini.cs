@@ -33,7 +33,7 @@ public class Gemini
             var response = await client.PostAsync(url, content);
             var responseJson = await response.Content.ReadAsStringAsync();
 
-            
+
             dynamic resultado = JsonConvert.DeserializeObject(responseJson);
             string texto = resultado.candidates[0].content.parts[0].text;
 

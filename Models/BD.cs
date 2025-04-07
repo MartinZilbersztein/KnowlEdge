@@ -5,7 +5,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=";
+        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-19;Database=Knowl Edge;Trusted_Connection=True";
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {
@@ -66,7 +66,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerUsuario";
-                Usuario = db.QueryFirstOrDefault<Usuarios>(sql, new {@Mail = mail});
+                Usuario = db.QueryFirstOrDefault<Usuarios>(sql, new { @Mail = mail });
             }
             return Usuario;
         }
@@ -76,9 +76,9 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerUsuarioXId";
-                Usuario = db.QueryFirstOrDefault<Usuarios>(sql, new {IdUsuario = @idUsuario});
+                Usuario = db.QueryFirstOrDefault<Usuarios>(sql, new { IdUsuario = @idUsuario });
             }
-            return Usuario; 
+            return Usuario;
         }
         public static string TraerImagenXUsuario(int pidUsuario)
         {
@@ -86,7 +86,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerImagenXUsuario";
-                linkImagen = db.QuerySingleOrDefault<string>(sql, new {@IdUsuario = pidUsuario});
+                linkImagen = db.QuerySingleOrDefault<string>(sql, new { @IdUsuario = pidUsuario });
             }
             return linkImagen;
         }
@@ -97,7 +97,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_CambiarDatos";
-                sePudoCambiar = db.QueryFirstOrDefault<int>(sql, new {IdUsuario = @idusuario, NombreUsuario = @usuario, Apodo = @apodo, Mail = @mail });
+                sePudoCambiar = db.QueryFirstOrDefault<int>(sql, new { IdUsuario = @idusuario, NombreUsuario = @usuario, Apodo = @apodo, Mail = @mail });
             }
             return sePudoCambiar;
         }
@@ -106,7 +106,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_CambiarContraseña";
-                db.Execute(sql, new {@IdUsuario = idUsuario, @Contraseña = contraseña});
+                db.Execute(sql, new { @IdUsuario = idUsuario, @Contraseña = contraseña });
             }
         }
 
@@ -115,7 +115,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_EliminarCuenta";
-                db.Execute(sql, new {@IdUsuario = pidUsuario});
+                db.Execute(sql, new { @IdUsuario = pidUsuario });
             }
         }
 
@@ -129,14 +129,14 @@ namespace KnowlEdge.Models
             }
             return usuarios;
         }
-        
+
         //DEBATES
         public static void CrearDebate(int idUsuario, string nombre, string descripcion, string? foto, int idTema, DateTime fechaCreacion)
         {
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_CrearDebate";
-                db.Execute(sql, new{IdCreador = idUsuario, Nombre = nombre, Descripcion = descripcion, Foto = foto, IdTema = idTema, FechaCreacion = fechaCreacion});
+                db.Execute(sql, new { IdCreador = idUsuario, Nombre = nombre, Descripcion = descripcion, Foto = foto, IdTema = idTema, FechaCreacion = fechaCreacion });
             }
         }
         public static List<Debates> ListarDebates()
@@ -155,7 +155,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerDebate";
-                Debate = db.QueryFirstOrDefault<Debates>(sql, new {idDebate = @piddebate});
+                Debate = db.QueryFirstOrDefault<Debates>(sql, new { idDebate = @piddebate });
             }
             return Debate;
         }
@@ -165,17 +165,17 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerImagenXDebates";
-                Imagenes = db.Query<Imagenes>(sql, new {idDebate = @pidDebate}).ToList();
+                Imagenes = db.Query<Imagenes>(sql, new { idDebate = @pidDebate }).ToList();
             }
             return Imagenes;
         }
-        public static Imagenes TraerImagenXDebate (int? idDebate)
+        public static Imagenes TraerImagenXDebate(int? idDebate)
         {
             Imagenes imagen = new Imagenes();
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_TraerImagenXDebates";
-                imagen = db.QueryFirstOrDefault<Imagenes>(sql, new {IdDebate = @idDebate});
+                imagen = db.QueryFirstOrDefault<Imagenes>(sql, new { IdDebate = @idDebate });
             }
             return imagen;
         }
@@ -196,7 +196,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_InsertarComentarioDebate";
-                db.Execute(sql, new {IdDebate = idDebate, IdUsuario = idUsuario, Contenido = contenido, IdPrevio = idPrevio, NivelNesteado = nivelNesteado});
+                db.Execute(sql, new { IdDebate = idDebate, IdUsuario = idUsuario, Contenido = contenido, IdPrevio = idPrevio, NivelNesteado = nivelNesteado });
             }
         }
 
@@ -206,7 +206,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_InsertarSugerencia";
-                db.Execute(sql, new {IdUsuario = idUsuario, tituloSugerencia = tituloSugerencia, ContenidoSugerencia = contenidoSugerencia});
+                db.Execute(sql, new { IdUsuario = idUsuario, tituloSugerencia = tituloSugerencia, ContenidoSugerencia = contenidoSugerencia });
             }
         }
 
@@ -216,7 +216,7 @@ namespace KnowlEdge.Models
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_InsertarReporte";
-                db.Execute(sql, new {IdUsuario = @idUsuario, TituloReporte = @tituloReporte, ContenidoReporte = @contenidoReporte});
+                db.Execute(sql, new { IdUsuario = @idUsuario, TituloReporte = @tituloReporte, ContenidoReporte = @contenidoReporte });
             }
         }
     }
