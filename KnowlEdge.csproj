@@ -9,6 +9,7 @@
   <ItemGroup>
     <PackageReference Include="Dapper" Version="2.1.66" />
     <PackageReference Include="DuckDuckGo.Net" Version="1.0.1" />
+    <PackageReference Include="google-search-results-dotnet" Version="2.0.1" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
     <PackageReference Include="System.Data.Sqlclient" Version="4.9.0" />
   </ItemGroup>

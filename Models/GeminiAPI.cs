@@ -4,12 +4,12 @@ using System.Threading.Tasks;
 using Newtonsoft.Json;
 
 
-public class Gemini
+public static class GeminiAPI
 {
-   private readonly string apiKey = "";
+   private static readonly string apiKey = "";
 
 
-   public async Task<string> GenerarTexto(string prompt)
+   public static async Task<string> GenerarTexto(string prompt)
    {
        using (var client = new HttpClient())
        {
