@@ -13,8 +13,7 @@ public class VerificarController : Controller
     public IActionResult VerificarNoticia(string noticia)
     {
         string resultados = BuscarNoticia(noticia);
-        Console.WriteLine(resultados);
-        ViewBag.texto = GeminiAPI.GenerarTexto("Te voy a mandar enlaces de noticias. Vos me tenés que decir si dicen lo mismo o no. Tené en cuenta los hechos de los que se hablan, en lugar de si hablan de un mismo ente. Devolvé un porcentaje de veracidad, basado en la coincidencia de las noticias. P.D.: no uses asteriscos ni modificadores de texto. Los links son " + resultados);
+        ViewBag.texto = GeminiAPI.GenerarTexto("Te voy a mandar enlaces de noticias. Ignorá los links que no puedas leer. Vos me tenés que decir si dicen lo mismo entre sí y si es lo que se estaba buscando, o son resultados a otra búsqueda. Tené en cuenta los hechos de los que se hablan, en lugar de si hablan de un mismo ente. Devolvé un porcentaje de veracidad, basado en la coincidencia de las noticias. P.D.: no uses asteriscos ni modificadores de texto. La búsqueda es: " + noticia + ". Los links son " + resultados);
         HeaderViewBag();
         return View();
     }
@@ -30,7 +29,7 @@ public class VerificarController : Controller
     }
     public string BuscarNoticia(string noticia)
     {
-        string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
+        /*string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
         Hashtable ht = new Hashtable();
         
         ht.Add("q", "Boca le ganó a Estudiantes");
@@ -39,8 +38,16 @@ public class VerificarController : Controller
         ht.Add("gl", "ar");
         ht.Add("google_domain", "google.com.ar");
         GoogleSearch search = new GoogleSearch(ht, apiKey);
-        JObject data = search.GetJson();
-        JArray results = (JArray)data["organic_results"];        
-        return results["link"].ToString();
+        JObject data = search.GetJson();*/
+        JObject data = SerpAPI.Test(); //Eliminar esta línea y el model cuando usemos las búsquedas reales.
+        JArray results = (JArray)data["organic_results"];
+        dynamic[] items = results.Select(jv => (dynamic)jv).ToArray();
+        string resultadosFinales = string.Empty;
+        foreach(dynamic resultado in items)
+        {
+            resultadosFinales += resultado.link + ", ";
+        }
+        resultadosFinales = resultadosFinales.Remove(resultadosFinales.Length - 2);
+        return resultadosFinales;
     }
 }

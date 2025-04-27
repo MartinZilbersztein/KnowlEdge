@@ -1,0 +1,433 @@
+{
+  "search_metadata": {
+    "id": "680e987cd14cde639cd67524",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/3797f332e2fa05d0/680e987cd14cde639cd67524.json",
+    "created_at": "2025-04-27 20:50:04 UTC",
+    "processed_at": "2025-04-27 20:50:04 UTC",
+    "google_url": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&oq=Boca+le+gan%C3%B3+a+Estudiantes&uule=w+CAIQICIWQnVlbm9zIEFpcmVzLEFyZ2VudGluYQ&hl=es&gl=ar&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/3797f332e2fa05d0/680e987cd14cde639cd67524.html",
+    "total_time_taken": 3.17
+  },
+  "search_parameters": {
+    "engine": "google",                                                                                                                   
+    "q": "Boca le ganó a Estudiantes",                                                                                                    
+    "location_requested": "Buenos Aires, Argentina",                                                                                      
+    "location_used": "Buenos Aires,Argentina",                                                                                            
+    "google_domain": "google.com.ar",                                                                                                     
+    "hl": "es",                                                                                                                           
+    "gl": "ar",                                                                                                                           
+    "device": "desktop"                                                                                                                   
+  },                                                                                                                                      
+  "search_information": {                                                                                                                 
+    "query_displayed": "Boca le ganó a Estudiantes",                                                                                      
+    "total_results": 117000000,                                                                                                           
+    "time_taken_displayed": 0.75,                                                                                                         
+    "organic_results_state": "Results for exact spelling"                                                                                 
+  },                                                                                                                                      
+  "sports_results": {                                                                                                                     
+    "title": "Boca Juniors vs. Estudiantes",                                                                                              
+    "games": [                                                                                                                            
+      {                                                                                                                                   
+        "tournament": "Primera División de Argentina",                                                                                    
+        "stage": "Primera fase · Jornada 14 de 16",                                                                                       
+        "lugar": "Estadio Alberto J. Armando",                                                                                            
+        "lugar_kgmid": "/m/03f06p",                                                                                                       
+        "status": "Fin",                                                                                                                  
+        "date": "Sáb 19-4",                                                                                                               
+        "video_highlights": {                                                                                                             
+          "link": "https://www.espn.com.ar/video/clip/_/id/15073273?ex_cid=GoogleOneBox_LigaAFA",                                         
+          "thumbnail": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/bb46bd925f51cb5627036c5a5aa4a3c5e7f67a6cf90ea08e6d6125f5bb0a442daa6a3282e37ad538cbee9f916dce2d7df35348febdf0e9fe.jpeg",                                                                        
+          "duration": "4:54"                                                                                                              
+        },                                                                                                                                
+        "teams": [                                                                                                                        
+          {                                                                                                                               
+            "name": "Boca Juniors",                                                                                                       
+            "score": "2",                                                                                                                 
+            "kgmid": "/m/023zd7"                                                                                                          
+          },                                                                                                                              
+          {                                                                                                                               
+            "name": "Estudiantes",                                                                                                        
+            "score": "0",                                                                                                                 
+            "kgmid": "/m/044crp"                                                                                                          
+          }                                                                                                                               
+        ]                                                                                                                                 
+      },                                                                                                                                  
+      {                                                                                                                                   
+        "tournament": "Copa Argentina de Fútbol",                                                                                         
+        "stage": "Semifinal",                                                                                                             
+        "lugar": "Estadio Mario Alberto Kempes",                                                                                          
+        "lugar_kgmid": "/m/07tc1h",                                                                                                       
+        "status": "Fin",                                                                                                                  
+        "date": "22/11/23",                                                                                                               
+        "video_highlights": {                                                                                                             
+          "link": "https://www.tycsports.com/boca-juniors/boca-vs-estudiantes-copa-argentina-formaciones-hora-tv-en-vivo-id548801.html",  
+          "thumbnail": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/bb46bd925f51cb5627036c5a5aa4a3c524d101c23c8b53a42498249ce77997b25b4b8f6a99c089508db2f9f4065659b3de31cfcdd6c6c2a0.jpeg",                                                                        
+          "duration": "12:40"                                                                                                             
+        },                                                                                                                                
+        "teams": [                                                                                                                        
+          {                                                                                                                               
+            "name": "Boca Juniors",                                                                                                       
+            "score": "2",                                                                                                                 
+            "red_card": true,                                                                                                             
+            "kgmid": "/m/023zd7"                                                                                                          
+          },                                                                                                                              
+          {                                                                                                                               
+            "name": "Estudiantes",                                                                                                        
+            "score": "3",                                                                                                                 
+            "kgmid": "/m/044crp"                                                                                                          
+          }                                                                                                                               
+        ]                                                                                                                                 
+      }                                                                                                                                   
+    ]                                                                                                                                     
+  },                                                                                                                                      
+  "short_videos": [                                                                                                                       
+    {                                                                                                                                     
+      "position": 1,                                                                                                                      
+      "title": "Boca venció a Estudiantes con goles de Palacios y Merentiel ...",                                                         
+      "source": "YouTube",                                                                                                                
+      "profile_name": "TNT Sports Argentina",                                                                                             
+      "extensions": [                                                                                                                     
+        "TNT Sports Argentina"                                                                                                            
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd535319cf7ac16257e1e4dd3eb6581b34de3b0dd4f379e1a5f7.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRA2mZVCFOFqD3m-KSPFN68KAIWQPf2XRhfAA",                               
+      "date": "20 abr 2025",                                                                                                              
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWAw6nCiW7nsQnB1N-vvi55eC5RZho_h8NbKC4q9ZoAednng&s",            
+      "link": "https://www.youtube.com/watch?v=oiTpf0KFY28"                                                                               
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 2,                                                                                                                      
+      "title": "¡Boca Juniors y Estudiantes: El Clásico que Explotó en la ... de espnargentina en TikTok. Reproducir en TikTok. . hace 1 semana",                                                                                                                                   
+      "source": "TikTok",                                                                                                                 
+      "profile_name": "espnargentina",                                                                                                    
+      "extensions": [                                                                                                                     
+        "espnargentina"                                                                                                                   
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd530aebf01b3d58b82f7ffc90f4e49870581f058641b72cd698.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRjkcf1fSjvhv9tG8-Jo2SjJfPeXNtemU3QUw",                               
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVZhhA88sOjTqPyHNJOYgsPEwzd2MzYwzx9YaEOzF-2FqRsw&s",            
+      "link": "https://www.tiktok.com/@espnargentina/video/7495191663074266373"                                                           
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 3,                                                                                                                      
+      "title": "BOCA LE GANÓ A ESTUDIANTES #futbol #bocajuniors ...",                                                                     
+      "source": "YouTube",                                                                                                                
+      "profile_name": "Tute",                                                                                                             
+      "extensions": [                                                                                                                     
+        "Tute"                                                                                                                            
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd53b912a381617fe60331fa906630b2916c03bbf84a19db07b5.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT8kGAX_fDtKwFonq1nWDMZnCbsGxyHHnexYA",                               
+      "date": "20 abr 2025",                                                                                                              
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY4oO_trGItd7xhZKCIzzXhsSQer-B74X1sGLlLJpiQ7a-IQ&s",            
+      "link": "https://www.youtube.com/watch?v=5aMvVtZ5vpw"                                                                               
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 4,                                                                                                                      
+      "title": "Resumen del partido Boca Juniors vs Estudiantes de leandro.xeneize.15 en TikTok. Reproducir en TikTok. . hace 1 semana",  
+      "source": "TikTok",                                                                                                                 
+      "profile_name": "leandro.xeneize.15",                                                                                               
+      "extensions": [                                                                                                                     
+        "leandro.xeneize.15"                                                                                                              
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd530de331c8c2d6c10138e019f8c820b8fac95255b760b13f82.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQHUw57C4pt7Y-eEIE5iyKVKVRydHFpCS3x_A",                               
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs4QHqR95OsqlECIjJGpR_WtaeA08nPPdpE5SF9hwgORP3Vg&s",            
+      "link": "https://www.tiktok.com/@leandro.xeneize.15/video/7495208392617708806"                                                      
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 5,                                                                                                                      
+      "title": "Boca juniors ( gloriosa Bombonera ) | ¡GANÓ BOCA! 💙💛💙 Fue ... de la_gloriosa_bombonera en Instagram. Reproducir en Instagram. . hace 1 semana",                                                                                                                  
+      "source": "Instagram",                                                                                                              
+      "profile_name": "la_gloriosa_bombonera",                                                                                            
+      "extensions": [                                                                                                                     
+        "la_gloriosa_bombonera"                                                                                                           
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd538646faa67d5ba2c8931147e6691a282c9c88361bd73190bb.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT9nET9ugp9CXBgK49F_t2ab1NYw7MRyTWprw",                               
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGqTGi8guyA4DvECCcUrb7ACei37xhJoY0ifvtfSrOwoNNkA&s",            
+      "link": "https://www.instagram.com/reel/DIpwBZ_tNdV/"                                                                               
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 6,                                                                                                                      
+      "title": "Así fue el GOL de Miguel Merentiel para el triunfo (2-0) de ...",                                                         
+      "source": "YouTube",                                                                                                                
+      "profile_name": "Eterno Boca Play",                                                                                                 
+      "extensions": [                                                                                                                     
+        "Eterno Boca Play"                                                                                                                
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd5315b6352111988854698f13f79667e6260e824ef11df6a619.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQZD-4_VEHpetWDghfelBKnPAxJtN3c2NVYFQ",                               
+      "date": "21 abr 2025",                                                                                                              
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuUF90io_14TH1yI0uNRp4fYsEQGXZeQeTH2jUfNSAYGsahg&s",            
+      "link": "https://www.youtube.com/watch?v=sNJa1hCQP08"                                                                               
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 7,                                                                                                                      
+      "title": "CON GOLAZOS, BOCA LE GANÓ A ESTUDIANTES EN LA ... de lapelotaenargentina en TikTok. Reproducir en TikTok. . hace 1 semana",                                                                                                                                         
+      "source": "TikTok",                                                                                                                 
+      "profile_name": "lapelotaenargentina",                                                                                              
+      "extensions": [                                                                                                                     
+        "lapelotaenargentina"                                                                                                             
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd53d5e7fe59ead1127a1ab3d956d2a57e5483b368774ec920f2.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTY-oCtrvxQV7SOwCwHGc9Ptp0Cr0WBdXFt7g",                               
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9DKu-Op05wkzZa5WgMEWdUuKPudFUimnyuvR9RN4zd45jkA&s",            
+      "link": "https://www.tiktok.com/@lapelotaenargentina/video/7495201904838954245"                                                     
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 8,                                                                                                                      
+      "title": "¡EL XENEIZE GANÓ Y SE AFIANZÓ EN LA CIMA! ✅🔵🟡 #Boca ... de espnargentina en TikTok. Reproducir en TikTok. . hace 1 semana",                                                                                                                                      
+      "source": "TikTok",                                                                                                                 
+      "profile_name": "espnargentina",                                                                                                    
+      "extensions": [                                                                                                                     
+        "espnargentina"                                                                                                                   
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd535f550993f3bf13d0314c420d0be514d4f037f7a77ab802e4.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQDWIfhGibdX7aANTx1HWTfSYwDksgValYe5w",                               
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsPYrrZhrmCFcsbCyNrlErYbkPIf07WwHTlWuVDJ7dWptNYA&s",            
+      "link": "https://www.tiktok.com/@espnargentina/video/7495203185812950277?lang=es"                                                   
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 9,                                                                                                                      
+      "title": "Boca Juniors Gana 2-0 a Estudiantes y se Consolida de guidoreba00 en TikTok. Reproducir en TikTok. . hace 1 semana",      
+      "source": "TikTok",                                                                                                                 
+      "profile_name": "guidoreba00",                                                                                                      
+      "extensions": [                                                                                                                     
+        "guidoreba00"                                                                                                                     
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd53aa7db412d37cb9449a6ca86c457712d437566e203cef9d8b.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRWggQ1OJKBt8uel1Hz1h-dJ9EaqJRDwmka0Q",                               
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB5depg0IH9-DQpGWsiUk89ODxSM1bsv0gVDm0jrkBTChKQw&s",            
+      "link": "https://www.tiktok.com/@guidoreba00/video/7495202797944589574"                                                             
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 10,                                                                                                                     
+      "title": "Boca Juniors 2 - 0 Estudiantes de La Plata | #fecha14 ...",                                                               
+      "source": "YouTube",                                                                                                                
+      "profile_name": "LOOK",                                                                                                             
+      "extensions": [                                                                                                                     
+        "LOOK"                                                                                                                            
+      ],                                                                                                                                  
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/dc00fc642bfbdd534e6975dba54e98abbe56053e30462a52ac5fd204c4524102.png",                                                                                                                           
+      "clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcT9ItU7EfCMnZszKbUx9WwITFeS6IdSZbfOSg",                               
+      "date": "20 abr 2025",                                                                                                              
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqiR3pO4CVPLICitg7QGMgRnHOODdSSR_DPLazWFYuNHSamA&s",            
+      "link": "https://www.youtube.com/shorts/izrY6DdvR3Q"                                                                                
+    }                                                                                                                                     
+  ],                                                                                                                                      
+  "related_questions": [                                                                                                                  
+    {                                                                                                                                     
+      "question": "¿Cuándo le ganó Boca a los Estudiantes?",                                                                              
+      "snippet": "Boca le ganó por 2-0 a Estudiantes en La Bombonera por la fecha 14 del Torneo Apertura 2025. Carlos Palacios fue el encargado de sentenciar el primero para los hombres de Fernando Gago.",                                                                       
+      "title": "VIDEO: Carlos Palacios marcó el 1-0 para Boca Juniors sobre ...",                                                         
+      "date": "20 abr 2025",                                                                                                              
+      "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/15073038/video-boca-vs-estudiantes-torneo-apertura-2025-gol-de-carlos-palacios#:~:text=Boca%20le%20gan%C3%B3%20por%202,los%20hombres%20de%20Fernando%20Gago.",                                                    
+      "displayed_link": "https://www.espn.com.ar › futbol › argentina › nota › v...",                                                     
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv0N1w6FuZG8gbGUgZ2Fuw7MgQm9jYSBhIGxvcyBFc3R1ZGlhbnRlcz8iLCJsayI6IkdpRmpkV0Z1Wkc4Z2JHVWdaMkZ1YnlCaWIyTmhJR0VnWlhOMGRXUnBZVzUwWlhNIiwiYnMiOiJjLU1LNGRJNnROLTU5UERDdkpSOGhaeFVoZlRFdk1PYkZaenlreE1WRWhWeThvc1ZYSXRMU2xNeUVfTktVb3Z0SmVhd0dDbExLU2FYSmlKVTV5c2tRUlNuSWhSeXhYSHBRazB0U1N4V0tFdE5UaTNHTUJ6RjRMWFpSbHBTR2lDRDBUVmdOZC1IU3dWb191SE51ZmtLeFlrNW1UQkRrWXhVeU1pdnRKZlk2MkNrS0NXZm5BOVZCelVyRlZVWmx5LVg2cUg5Z2FXWmgxZm1nV3hNTERxOFVBZWlNaF9WbFF0eVFNWVZsbWFtUWhVbXdwUWhHU25BQ0FBIiwiaWQiOiJmY19mcGdPYU1TQ0VJellzZU1QemNhOVlBXzEifQ==",                                                                                
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv0N1w6FuZG8gbGUgZ2Fuw7MgQm9jYSBhIGxvcyBFc3R1ZGlhbnRlcz8iLCJsayI6IkdpRmpkV0Z1Wkc4Z2JHVWdaMkZ1YnlCaWIyTmhJR0VnWlhOMGRXUnBZVzUwWlhNIiwiYnMiOiJjLU1LNGRJNnROLTU5UERDdkpSOGhaeFVoZlRFdk1PYkZaenlreE1WRWhWeThvc1ZYSXRMU2xNeUVfTktVb3Z0SmVhd0dDbExLU2FYSmlKVTV5c2tRUlNuSWhSeXhYSHBRazB0U1N4V0tFdE5UaTNHTUJ6RjRMWFpSbHBTR2lDRDBUVmdOZC1IU3dWb191SE51ZmtLeFlrNW1UQkRrWXhVeU1pdnRKZlk2MkNrS0NXZm5BOVZCelVyRlZVWmx5LVg2cUg5Z2FXWmgxZm1nV3hNTERxOFVBZWlNaF9WbFF0eVFNWVZsbWFtUWhVbXdwUWhHU25BQ0FBIiwiaWQiOiJmY19mcGdPYU1TQ0VJellzZU1QemNhOVlBXzEifQ%3D%3D"                                                                                                  
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "question": "¿Cuántas veces le ganó Boca a Estudiantes?",                                                                           
+      "snippet": "El Xeneize lleva 60 juegos de diferencia en el historial general, producto de las 114 victorias, contra las 54 derrotas, mientras que empataron los 56 restantes.",                                                                                               
+      "title": "Las dos caras que tiene el historial entre Boca y Estudiantes - El Gráfico",                                              
+      "link": "https://www.elgrafico.com.ar/articulo/primera-division/50294/las-dos-caras-que-tiene-el-historial-entre-boca-y-estudiantes#:~:text=El%20Xeneize%20lleva%2060%20juegos,que%20empataron%20los%2056%20restantes.",                                                      
+      "displayed_link": "https://www.elgrafico.com.ar › articulo › primera-division",                                                     
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlQBJ1kvR0zXRSJVovGIT8G-yvoTTQVcphzlBC2FaiWQ&s",                
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/b1cf7af695e1b2f42d82310c69a1c26cba2164773e02d3876e0f8460b30f012e.png",                                                                                                                           
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv0N1w6FudGFzIHZlY2VzIGxlIGdhbsOzIEJvY2EgYSBFc3R1ZGlhbnRlcz8iLCJsayI6IkdpaGpkV0Z1ZEdGeklIWmxZMlZ6SUd4bElHZGhibThnWW05allTQmhJR1Z6ZEhWa2FXRnVkR1Z6IiwiYnMiOiJjLU1LNGRJNnROLTU5UERDdkpSOGhaeFVoZlRFdk1PYkZaenlreE1WRWhWeThvc1ZYSXRMU2xNeUVfTktVb3Z0SmVhd0dDbExLU2FYSmlKVTV5c2tRUlNuSWhSeXhYSHBRazB0U1N4V0tFdE5UaTNHTUJ6RjRMWFpSbHBTR2lDRDBUVmdOZC1IU3dWb191SE51ZmtLeFlrNW1UQkRrWXhVeU1pdnRKZlk2MkNrS0NXZm5BOVZCelVyRlZVWmx5LVg2cUg5Z2FXWmgxZm1nV3hNTERxOFVBZWlNaF9WbFF0eVFNWVZsbWFtUWhVbXdwUWhHU25BQ0FBIiwiaWQiOiJmY19mcGdPYU1TQ0VJellzZU1QemNhOVlBXzEifQ==",                                                                
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv0N1w6FudGFzIHZlY2VzIGxlIGdhbsOzIEJvY2EgYSBFc3R1ZGlhbnRlcz8iLCJsayI6IkdpaGpkV0Z1ZEdGeklIWmxZMlZ6SUd4bElHZGhibThnWW05allTQmhJR1Z6ZEhWa2FXRnVkR1Z6IiwiYnMiOiJjLU1LNGRJNnROLTU5UERDdkpSOGhaeFVoZlRFdk1PYkZaenlreE1WRWhWeThvc1ZYSXRMU2xNeUVfTktVb3Z0SmVhd0dDbExLU2FYSmlKVTV5c2tRUlNuSWhSeXhYSHBRazB0U1N4V0tFdE5UaTNHTUJ6RjRMWFpSbHBTR2lDRDBUVmdOZC1IU3dWb191SE51ZmtLeFlrNW1UQkRrWXhVeU1pdnRKZlk2MkNrS0NXZm5BOVZCelVyRlZVWmx5LVg2cUg5Z2FXWmgxZm1nV3hNTERxOFVBZWlNaF9WbFF0eVFNWVZsbWFtUWhVbXdwUWhHU25BQ0FBIiwiaWQiOiJmY19mcGdPYU1TQ0VJellzZU1QemNhOVlBXzEifQ%3D%3D"                                                                                  
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "question": "¿Cómo salió Boca Estudiantes hoy?",                                                                                    
+      "snippet": "BOCA 2 - 0 ESTUDIANTES I Resumen del partido | #TorneoBetano Apertura 2025 - YouTube.",                                 
+      "title": "BOCA 2 - 0 ESTUDIANTES I Resumen del partido - YouTube",                                                                  
+      "date": "20 abr 2025",                                                                                                              
+      "link": "https://www.youtube.com/watch?v=3b-B_w3Dp5o#:~:text=BOCA%202%20%2D%200%20ESTUDIANTES%20I,%7C%20%23TorneoBetano%20Apertura%202025%20%2D%20YouTube",                                                                                                                   
+      "displayed_link": "https://www.youtube.com › watch",                                                                                
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/b1cf7af695e1b2f42d82310c69a1c26c955ab16fa033c79e7f2159c885857189.png",                                                                                                                           
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv0PDs21vIHNhbGnDsyBCb2NhIEVzdHVkaWFudGVzIGhveT8iLCJsayI6IkdoOWpiMjF2SUhOaGJHbHZJR0p2WTJFZ1pYTjBkV1JwWVc1MFpYTWdhRzk1IiwiYnMiOiJjLU1LNGRJNnROLTU5UERDdkpSOGhaeFVoZlRFdk1PYkZaenlreE1WRWhWeThvc1ZYSXRMU2xNeUVfTktVb3Z0SmVhd0dDbExLU2FYSmlKVTV5c2tRUlNuSWhSeXhYSHBRazB0U1N4V0tFdE5UaTNHTUJ6RjRMWFpSbHBTR2lDRDBUVmdOZC1IU3dWb191SE51ZmtLeFlrNW1UQkRrWXhVeU1pdnRKZlk2MkNrS0NXZm5BOVZCelVyRlZVWmx5LVg2cUg5Z2FXWmgxZm1nV3hNTERxOFVBZWlNaF9WbFF0eVFNWVZsbWFtUWhVbXdwUWhHU25BQ0FBIiwiaWQiOiJmY19mcGdPYU1TQ0VJellzZU1QemNhOVlBXzEifQ==",                                                                                            
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv0PDs21vIHNhbGnDsyBCb2NhIEVzdHVkaWFudGVzIGhveT8iLCJsayI6IkdoOWpiMjF2SUhOaGJHbHZJR0p2WTJFZ1pYTjBkV1JwWVc1MFpYTWdhRzk1IiwiYnMiOiJjLU1LNGRJNnROLTU5UERDdkpSOGhaeFVoZlRFdk1PYkZaenlreE1WRWhWeThvc1ZYSXRMU2xNeUVfTktVb3Z0SmVhd0dDbExLU2FYSmlKVTV5c2tRUlNuSWhSeXhYSHBRazB0U1N4V0tFdE5UaTNHTUJ6RjRMWFpSbHBTR2lDRDBUVmdOZC1IU3dWb191SE51ZmtLeFlrNW1UQkRrWXhVeU1pdnRKZlk2MkNrS0NXZm5BOVZCelVyRlZVWmx5LVg2cUg5Z2FXWmgxZm1nV3hNTERxOFVBZWlNaF9WbFF0eVFNWVZsbWFtUWhVbXdwUWhHU25BQ0FBIiwiaWQiOiJmY19mcGdPYU1TQ0VJellzZU1QemNhOVlBXzEifQ%3D%3D"                                                                                                              
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "question": "¿Quién ganará, boca o Estudiantes?",                                                                                   
+      "snippet": "Boca le ganó 2 a 0 a Estudiantes en La Bombonera por la fecha 14 del Torneo Apertura 2025 y se cortó en lo más alto de la Zona A, asegurando prácticamente el primer puesto en vísperas del Superclásico del próximo domingo.",                                   
+      "title": "Boca le ganó a Estudiantes y se cortó en lo más alto ... - ESPN",                                                         
+      "date": "20 abr 2025",                                                                                                              
+      "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/15056349/boca-vs-estudiantes-por-el-torneo-apertura-2025-equipo-fecha-hora-y-tv-en-vivo#:~:text=Boca%20le%20gan%C3%B3%202%20a,del%20Supercl%C3%A1sico%20del%20pr%C3%B3ximo%20domingo.",                           
+      "displayed_link": "https://www.espn.com.ar › futbol › argentina › nota › b...",                                                     
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv1F1acOpbiBnYW5hcsOhLCBib2NhIG8gRXN0dWRpYW50ZXM/IiwibGsiOiJHaDl4ZFdsbGJpQm5ZVzVoY21FZ1ltOWpZU0J2SUdWemRIVmthV0Z1ZEdWeiIsImJzIjoiYy1NSzRkSTZ0Ti01OVBEQ3ZKUjhoWnhVaGZURXZNT2JGWnp5a3hNVkVoVnk4b3NWWEl0TFNsTXlFX05LVW92dEplYXdHQ2xMS1NhWEppSlU1eXNrUVJTbkloUnl4WEhwUWswdFNTeFdLRXROVGkzR01CekY0TFhaUmxwU0dpQ0QwVFZnTmQtSFN3Vm9fdUhOdWZrS3hZazVtVEJEa1l4VXlNaXZ0SmZZNjJDa0tDV2ZuQTlWQnpVckZWVVpseS1YNnFIOWdhV1poMWZtZ1d4TUxEcThVQWVpTWhfVmxRdHlRTVlWbG1hbVFoVW13cFFoR1NuQUNBQSIsImlkIjoiZmNfZnBnT2FNU0NFSXpZc2VNUHpjYTlZQV8xIn0=",                                                                                            
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJRUzFMVkdobE16VjNlV3hQTVdVNFVpMHpSR3BXZG5WV09YaDBTREE0UlV4aFJtRklPRVZoZVcxSFQxcEhNbkpSWmtSalFuSXdhWEpyYlVWTllYVmtiemd4U2pOTVdWcGZRbTVNWTI5cVFVMXhhMVF5UldaTExUUXpVblIwZERWalFSSVdabkJuVDJGTlUwTkZTWHBaYzJWTlVIcGpZVGxaUVJvaVFVTkVXRXcwYkVSdGMxSjVjMnRyVDBWRU5tdENURUV4YVRWcWFqZzVSM0pXUVEiLCJmY3YiOiIzIiwiZWkiOiJmcGdPYU1TQ0VJellzZU1QemNhOVlBIiwicWMiOiJDaHRpYjJOaElHeGxJR2RoYnNPeklHRWdaWE4wZFdScFlXNTBaWE1RRG4xZnVpa19vZ0VDWlhNIiwicXVlc3Rpb24iOiLCv1F1acOpbiBnYW5hcsOhLCBib2NhIG8gRXN0dWRpYW50ZXM%2FIiwibGsiOiJHaDl4ZFdsbGJpQm5ZVzVoY21FZ1ltOWpZU0J2SUdWemRIVmthV0Z1ZEdWeiIsImJzIjoiYy1NSzRkSTZ0Ti01OVBEQ3ZKUjhoWnhVaGZURXZNT2JGWnp5a3hNVkVoVnk4b3NWWEl0TFNsTXlFX05LVW92dEplYXdHQ2xMS1NhWEppSlU1eXNrUVJTbkloUnl4WEhwUWswdFNTeFdLRXROVGkzR01CekY0TFhaUmxwU0dpQ0QwVFZnTmQtSFN3Vm9fdUhOdWZrS3hZazVtVEJEa1l4VXlNaXZ0SmZZNjJDa0tDV2ZuQTlWQnpVckZWVVpseS1YNnFIOWdhV1poMWZtZ1d4TUxEcThVQWVpTWhfVmxRdHlRTVlWbG1hbVFoVW13cFFoR1NuQUNBQSIsImlkIjoiZmNfZnBnT2FNU0NFSXpZc2VNUHpjYTlZQV8xIn0%3D"                                                                                                              
+    }                                                                                                                                     
+  ],                                                                                                                                      
+  "organic_results": [                                                                                                                    
+    {                                                                                                                                     
+      "position": 1,                                                                                                                      
+      "title": "BOCA 2 - 0 ESTUDIANTES I Resumen del partido ...",                                                                        
+      "link": "https://www.youtube.com/watch?v=3b-B_w3Dp5o",                                                                              
+      "displayed_link": "Más de 90,6 k vistas · hace 1 semana",                                                                           
+      "thumbnail": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee0481d01585cd8150f5483b1e4194d4316d6.jpeg",                                                                                                                            
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee0488a05fec4e114e8ddc60ad7a9934d7f06.png",                                                                                                                               
+      "snippet": "El Xeneize ganó y se afirma como líder de la Zona A! Boca superó 2 a 0 a Estudiantes con goles de Palacios y Merentiel por la #Fecha14 del ...",                                                                                                                  
+      "duration": "3:03",                                                                                                                 
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRMgK91oRmY7_PKK5CUH5GuoAZSZo3lsxJi5w",                         
+      "source": "YouTube · Liga Profesional de Fútbol de la AFA"                                                                          
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 2,                                                                                                                      
+      "title": "BOCA VENCIÓ a ESTUDIANTES en la PREVIA al ...",                                                                           
+      "link": "https://www.youtube.com/watch?v=kCQtKDch9VU",                                                                              
+      "displayed_link": "Más de 230,8 k vistas · hace 1 semana",                                                                          
+      "thumbnail": "https://i.ytimg.com/vi/kCQtKDch9VU/mqdefault.jpg?sqp=-oaymwEFCJQBEFM&rs=AMzJL3leEvlVe-Qo8FPzoaJOJzWJfLwFhg",          
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee04888cade066ec78241d1f4e9b985927010.png",                                                                                                                               
+      "snippet": "Boca venció por 2 a 0 a Estudiantes por la fecha 14 del Torneo Apertura, en lo que es la previa al Superclásico ante River.",                                                                                                                                     
+      "duration": "9:12",                                                                                                                 
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSWcJwJMo0Q4aOj7BNa-QFjfRHuw2AQV6z0SA",                         
+      "source": "YouTube · TNT Sports Argentina"                                                                                          
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 3,                                                                                                                      
+      "title": "Boca le ganó a Estudiantes y se cortó en lo más alto ...",                                                                
+      "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/15056349/boca-vs-estudiantes-por-el-torneo-apertura-2025-equipo-fecha-hora-y-tv-en-vivo",                                                                                                                         
+      "redirect_link": "https://www.google.com.ar/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.espn.com.ar/futbol/argentina/nota/_/id/15056349/boca-vs-estudiantes-por-el-torneo-apertura-2025-equipo-fecha-hora-y-tv-en-vivo&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQFnoECC8QAQ",                                                                                                                                     
+      "displayed_link": "https://www.espn.com.ar › futbol › argentina › nota › b...",                                                     
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee048cae513519400748d33415587063c6e58.png",                                                                                                                               
+      "date": "19 abr 2025",                                                                                                              
+      "snippet": "¡GANÓ BOCA!​​ El equipo de Gago dio una muestra de carácter ante Estudiantes de La Plata y lo venció por 2-0 con goles d de Palacios y Merentiel. ...",                                                                                                             
+      "snippet_highlighted_words": [                                                                                                      
+        "¡GANÓ BOCA"                                                                                                                      
+      ],                                                                                                                                  
+      "source": "ESPN Argentina"                                                                                                          
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 4,                                                                                                                      
+      "title": "Carlos Palacios marcó el 1-0 para Boca Juniors sobre ...",                                                                
+      "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/15073038/video-boca-vs-estudiantes-torneo-apertura-2025-gol-de-carlos-palacios",                                                                                                                                  
+      "displayed_link": "https://www.espn.com.ar · 19 abr 2025",                                                                          
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6OXmz0GsxI8geutZXxqxn4T-0SNUjI4ZyQDEYIxufuzSz&s",              
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee0484d54ed869d30aa9f2d76e7ea48f4c36c.png",                                                                                                                               
+      "snippet": "Boca le ganó por 2-0 a Estudiantes en La Bombonera por la fecha 14 del Torneo Apertura 2025. Carlos Palacios fue el encargado de sentenciar ...",                                                                                                                 
+      "duration": "1:11",                                                                                                                 
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcS1Dpf7xE1zws6StIP0cLmUS9bI5LyPacGnFQ",                         
+      "source": "ESPN"                                                                                                                    
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 5,                                                                                                                      
+      "title": "AZZARO REACCIÓN - BOCA SACA PECHO: LE GANÓ 2-0 A ...",                                                                    
+      "link": "https://www.youtube.com/watch?v=gWOT3zEX3VU",                                                                              
+      "displayed_link": "Más de 122,3 k vistas · hace 1 semana",                                                                          
+      "thumbnail": "https://i.ytimg.com/vi/gWOT3zEX3VU/mqdefault.jpg?sqp=-oaymwEFCJQBEFM&rs=AMzJL3n1nFtsTQkyLmIfLWBfJbWnkKyAfw",          
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee0486d08f5db15459b839651b77e27168929.png",                                                                                                                               
+      "snippet": "AZZARO REACCIÓN - BOCA SACA PECHO: LE GANÓ 2-0 A ESTUDIANTES Y ES PUNTERO CÓMODO · Comments463.",                       
+      "duration": "19:26",                                                                                                                
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQwxoSbz6sjPVPnOvzV-bzseLOxUS3JLG3zuA",                         
+      "source": "YouTube · AZZ"                                                                                                           
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 6,                                                                                                                      
+      "title": "Boca le ganó a Estudiantes en La Bombonera y llega en ...",                                                               
+      "link": "https://www.youtube.com/watch?v=qJk7qze0HE0",                                                                              
+      "displayed_link": "Más de 2,9 K vistas · hace 6 días",                                                                              
+      "thumbnail": "https://i.ytimg.com/vi/qJk7qze0HE0/mqdefault.jpg?sqp=-oaymwEFCJQBEFM&rs=AMzJL3lzhE2LkRHwHIjEVCJX5JP6vPcpFw",          
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee048c5bc4c10b1666a5d1a671061d662c1d5.png",                                                                                                                               
+      "snippet": "El xeneize recibió a Estudiantes de La Plata en La Bombonera, en el partido correspondiente a la decimotercera fecha del Torneo Apertura.",                                                                                                                       
+      "duration": "20:11",                                                                                                                
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcROMl9Shak-ylYjnYyZ5udSl-he4-4nETCXcQ",                         
+      "source": "YouTube · B-Noticias"                                                                                                    
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 7,                                                                                                                      
+      "title": "REACCIÓN CON LOS HINCHAS / BOCA 2-0 ESTUDIANTES LP",                                                                      
+      "link": "https://www.youtube.com/watch?v=5gadU8JfrGY",                                                                              
+      "displayed_link": "Más de 88,1 k vistas · hace 1 semana",                                                                           
+      "thumbnail": "https://i.ytimg.com/vi/5gadU8JfrGY/mqdefault.jpg?sqp=-oaymwEFCJQBEFM&rs=AMzJL3nQDEKPH38F6Lcsrr7gKHIsAYkHoA",          
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee048ffd465b27551302d6a3b919cb51cb87a.png",                                                                                                                               
+      "snippet": "REACCIÓN CON LOS HINCHAS / BOCA 2-0 ESTUDIANTES LP · Comments446.",                                                     
+      "duration": "18:04",                                                                                                                
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRsT0jazfVqhdMSEBdCUoN2vP-PZ7uKQ43MVw",                         
+      "source": "YouTube · Gonzalo Cardozo"                                                                                               
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "position": 8,                                                                                                                      
+      "title": "Boca Juniors le ganó 2-0 a Estudiantes de La Plata en ...",                                                               
+      "link": "https://www.infobae.com/deportes/2025/04/19/boca-juniors-tendra-una-dura-prueba-ante-estudiantes-de-la-plata-hora-tv-y-formaciones/",                                                                                                                                
+      "redirect_link": "https://www.google.com.ar/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.infobae.com/deportes/2025/04/19/boca-juniors-tendra-una-dura-prueba-ante-estudiantes-de-la-plata-hora-tv-y-formaciones/&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQFnoECC4QAQ",  
+      "displayed_link": "https://www.infobae.com › Deportes",                                                                             
+      "favicon": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/5ef8dd1e7829b8ee86164c2e46fee0486a7751901778ac8eefb891592b09cf39.png",                                                                                                                               
+      "date": "19 abr 2025",                                                                                                              
+      "snippet": "Boca Juniors le ganó 2-0 a Estudiantes de La Plata en la antesala del Superclásico · El Xeneize desniveló la balanza en la Bombonera a través de ...",                                                                                                            
+      "snippet_highlighted_words": [                                                                                                      
+        "Boca Juniors le ganó 2-0 a Estudiantes de La Plata"                                                                              
+      ],                                                                                                                                  
+      "source": "Infobae"                                                                                                                 
+    }                                                                                                                                     
+  ],                                                                                                                                      
+  "top_stories": [                                                                                                                        
+    {                                                                                                                                     
+      "title": "Festeja Boca: la certeza de último momento antes de jugar contra River",                                                  
+      "link": "https://www.ole.com.ar/boca-juniors/boca-resultados-ganador-cerca-clasificar-primero-zona_0_t672PnDCX2.html",              
+      "source": "Olé",                                                                                                                    
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee84e1af6f6acd3927d2611790f73578a3e64b69df0a0877e64.png",                                                                                                                           
+      "date": "hace 21 horas",                                                                                                            
+      "thumbnail": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee81482ae858b767da4f5a2cca072b15e0e.jpeg"   
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "title": "Boca tendría un premio extra en caso de ganarle a River el Superclásico",                                                 
+      "link": "https://www.tycsports.com/boca-juniors/el-superclasico-y-algo-mas-el-otro-premio-para-boca-si-le-gana-a-river-id653608.html",                                                                                                                                        
+      "source": "TyC Sports",                                                                                                             
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee88095f9fe4f83bb603ef738255a4779f1e19e6e27959fbca2.png",                                                                                                                           
+      "date": "hace 4 horas",                                                                                                             
+      "thumbnail": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee806184d229f0e04a36cb080cd2ded1d98.jpeg"   
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "title": "Boca le ganó a Estudiantes por 2 a 0 en la Bombonera",                                                                    
+      "link": "https://www.eldiarioar.com/deportes/futbol/boca-le-gano-estudiantes-2-0-bombonera_1_12232373.html",                        
+      "source": "elDiarioAR.com",                                                                                                         
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee81576609f0def07cd820792c7922a65f22a53cbccc8b0150f.png",                                                                                                                           
+      "date": "hace 1 semana",                                                                                                            
+      "thumbnail": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee824424fc9fdb3a04f64a22a6f380911e0.jpeg"   
+    },                                                                                                                                    
+    {                                                                                                                                     
+      "title": "Boca le ganó a Estudiantes y llega entonado al clásico",                                                                  
+      "link": "https://www.diariopopular.com.ar/futbol/boca-le-gano-estudiantes-y-llega-entonado-al-clasico-n838779",                     
+      "source": "www.diariopopular.com.ar",                                                                                               
+      "source_logo": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee8a186e3f1b36d8a04c3dab3505f57e9d4f4d0d7e3b7622a6e.png",                                                                                                                           
+      "date": "hace 1 semana",                                                                                                            
+      "thumbnail": "https://serpapi.com/searches/680e987cd14cde639cd67524/images/a6cdc7ec89791ee8bebce7fe81162ec25b4611c97c321fbc.jpeg"   
+    }                                                                                                                                     
+  ],                                                                                                                                      
+  "top_stories_link": "https://www.google.com.ar/search?sca_esv=69d96dd121669555&hl=es&gl=ar&q=Boca+le+gan%C3%B3+a+Estudiantes&tbm=nws&source=univ&tbo=u&sa=X&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQt8YBKAF6BAgzEAQ",                                                                
+  "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&tbm=nws",                                                                  
+  "pagination": {                                                                                                                         
+    "current": 1,                                                                                                                         
+    "next": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=10&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8NMDegQICRAW",                                                                                                  
+    "other_pages": {                                                                                                                      
+      "2": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=10&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAE",                                                                                                   
+      "3": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=20&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAG",                                                                                                   
+      "4": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=30&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAI",                                                                                                   
+      "5": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=40&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAK",                                                                                                   
+      "6": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=50&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAM",                                                                                                   
+      "7": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=60&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAO",                                                                                                   
+      "8": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=70&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAQ",                                                                                                   
+      "9": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=80&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAS",                                                                                                   
+      "10": "https://www.google.com.ar/search?q=Boca+le+gan%C3%B3+a+Estudiantes&sca_esv=69d96dd121669555&hl=es&gl=ar&ei=fpgOaMSCEIzYseMPzca9YA&start=90&sa=N&sstk=Af40H4XeAudQa5_0rMuj7jCL3tdSVcJPphYmNOHrd4Tdge_gmh-spQLpOLs1gxU_EU0AkyMb-0zerMeeaRQyxKrJ7PLx5UCS4vrWuw&ved=2ahUKEwjEufKyi_mMAxUMbGwGHU1jDwwQ8tMDegQICRAU"                                                                                                   
+    }                                                                                                                                     
+  },                                                                                                                                      
+  "serpapi_pagination": {                                                                                                                 
+    "current": 1,                                                                                                                         
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=10",                                                                              
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=10",                                                                                   
+    "other_pages": {                                                                                                                      
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=10",                                                                                    
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=20",                                                                                    
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=30",                                                                                    
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=40",                                                                                    
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=50",                                                                                    
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=60",                                                                                    
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=70",                                                                                    
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=80",                                                                                    
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=ar&google_domain=google.com.ar&hl=es&location=Buenos+Aires%2C+Argentina&q=Boca+le+gan%C3%B3+a+Estudiantes&start=90"                                                                                    
+    }                                                                                                                                     
+  }                                                                                                                                       
+}
