@@ -1,11 +1,12 @@
 using System.Data.SqlClient;
 using Dapper;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.TagHelpers;
 namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=A-PHZ2-CIDI-19;Database=Knowl Edge;Trusted_Connection=true";
+        private static string _connectionString { get; set; } = @"Server=localhost\SQLEXPRESS;Database=Knowl Edge;Trusted_Connection=true";
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {
@@ -39,6 +40,16 @@ namespace KnowlEdge.Models
             return porcentaje;
         }
 
+        public static List<Links> TraerLinksXNoticia(int idNoticia)
+        {
+            List<Links> links;
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_TraerLinksXNoticia";
+                links = db.Query<Links>(sql, new {IdNoticia = idNoticia}).ToList();
+            }
+            return links;
+        }
         //USUARIO
         public static int CrearUsuario(string usuario, string mail, string contraseña, DateTime fechaRegistro)
         {
@@ -129,6 +140,17 @@ namespace KnowlEdge.Models
             }
             return usuarios;
         }
+
+        public static void AnadirBusqueda(int idUsuario)
+        {
+            using (SqlConnection db = new SqlConnection(_connectionString))
+            {
+                string sql = "SP_AnadirBusqueda";
+                db.Execute(sql, new {IdUsuario = idUsuario});
+            }
+        }
+
+
 
         //DEBATES
         public static void CrearDebate(int idUsuario, string nombre, string descripcion, string? foto, int idTema, DateTime fechaCreacion)

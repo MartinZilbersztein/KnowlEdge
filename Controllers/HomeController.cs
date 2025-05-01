@@ -19,11 +19,8 @@ public class HomeController : Controller
 
     //Ir a views (sólo ViewBags, sin lógica)
 
-     public async Task<IActionResult> Index()
+     public IActionResult Index()
      {
-        string resultados = BuscarNoticia();
-        string resultado = await GeminiAPI.GenerarTexto("Te voy a mandar enlaces de noticias. Vos me tenés que decir si dicen lo mismo o no. Tené en cuenta los hechos de los que se hablan, en lugar de si hablan de un mismo ente. Devolvé un porcentaje de veracidad, basado en la coincidencia de las noticias. Los links son "+ resultados + "  P.D.: no uses asteriscos ni modificadores de texto");
-        ViewBag.Respuesta = resultado;
         HeaderViewBag();
         ViewBag.Temas = Temas.ListarTemas();
         // ViewBag.Noticias = Noticias.ListarNoticiasFrecuentes();

@@ -18,22 +18,22 @@ public class AdministradorController : Controller
         ViewBag.NoticiasFrecuentes = Noticias.ListarNoticiasFrecuentes();
         ViewBag.PorcentajeNoticiasFalsas = Noticias.TraerPorcentajeFalsas();
         HeaderViewBag();
-        // if (!verificarAutorizacion() || verificarAutorizacion() == null)
-        // {
-        //     return View("noautorizado");
-        // }
-        // else
+        if (!verificarAutorizacion() || verificarAutorizacion() == null)
+        {
+           return RedirectToAction("noautorizado");
+        }
+        else
         return View();
     }
     public IActionResult usuariosMasBuscan()
     {
         ViewBag.UsuariosBusquedas = UsuariosXNoticias.TraerUsuariosMasBusquedas();
         HeaderViewBag();
-        // if (!verificarAutorizacion() || verificarAutorizacion() == null)
-        // {
-        //     return View("noautorizado");
-        // }
-        // else
+        if (!verificarAutorizacion() || verificarAutorizacion() == null)
+        {
+           return RedirectToAction("noautorizado");
+        }
+         else
         return View();
     }
     public void HeaderViewBag()
@@ -48,6 +48,11 @@ public class AdministradorController : Controller
     public bool verificarAutorizacion()
     {
         return Sesion.esAdministrador();
+    }
+    public IActionResult noautorizado()
+    {
+        HeaderViewBag();
+        return View();
     }
 
 }

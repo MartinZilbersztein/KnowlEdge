@@ -41,6 +41,7 @@ public class VerificarController : Controller
         // }
         ViewBag.texto = await GeminiAPI.GenerarTexto("Te voy a mandar enlaces de noticias. Ignorá los links que no puedas leer. Vos me tenés que decir si dicen lo mismo entre sí y si es lo que se estaba buscando, o son resultados a otra búsqueda. Tené en cuenta los hechos de los que se hablan, en lugar de si hablan de un mismo ente. Devolvé un porcentaje de veracidad, basado en la coincidencia de las noticias. P.D.: no uses asteriscos ni modificadores de texto. La búsqueda es: " + noticia + ". Los links son " + resultados);
         HeaderViewBag();
+        Usuarios.AnadirBusqueda();
         return View();
     }
 

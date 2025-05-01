@@ -72,6 +72,10 @@ namespace KnowlEdge.Models
         public static void CambiarContraseña(string contraseña)
         {
             BD.CambiarContraseña(Sesion.UsuarioActual.IdUsuario, contraseña);
+        }
+        public static void AnadirBusqueda()
+        {
+            BD.AnadirBusqueda(Sesion.UsuarioActual.IdUsuario);
         }   
     }
 }
