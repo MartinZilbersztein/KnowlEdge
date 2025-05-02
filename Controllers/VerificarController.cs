@@ -12,34 +12,12 @@ public class VerificarController : Controller
 {
     public async Task<IActionResult> VerificarNoticia(string noticia)
     {
-        List<string> resultados = BuscarNoticia(noticia);
-        
-        
-        int contador = 0;
-        while (contador < resultados.Count)
-        {
-            if (resultados[contador].Substring(0, 23) == "https://www.youtube.com") resultados.RemoveAt(contador);
-            else if (resultados[contador].Substring(0, 22) == "https://www.tiktok.com") resultados.RemoveAt(contador);
-            else if (resultados[contador].Substring(0, 23) == "https://www.twitter.com") resultados.RemoveAt(contador);
-            else if (resultados[contador].Substring(0, 17) == "https://www.x.com") resultados.RemoveAt(contador);
-            else if (resultados[contador].Substring(0, 25) == "https://www.instagram.com") resultados.RemoveAt(contador);
-            else contador++;
-        }
-        foreach(string resultado in resultados) Console.WriteLine(resultado);
-        
-        
-        // for(int i = 0; i < resultados.Count(); i++)
-        // {
-            
-        //     Console.WriteLine(resultados[i].Substring(0, 23));
-        //     if (resultados[i].Substring(0, 23) == "https://www.youtube.com") 
-        //     {
-        //         Console.WriteLine("ENTRÓ");
-        //         resultados.RemoveAt(i);
-        //     }
-        //     Console.WriteLine(resultados[i]);
-        // }
-        ViewBag.texto = await GeminiAPI.GenerarTexto("Te voy a mandar enlaces de noticias. Ignorá los links que no puedas leer. Vos me tenés que decir si dicen lo mismo entre sí y si es lo que se estaba buscando, o son resultados a otra búsqueda. Tené en cuenta los hechos de los que se hablan, en lugar de si hablan de un mismo ente. Devolvé un porcentaje de veracidad, basado en la coincidencia de las noticias. P.D.: no uses asteriscos ni modificadores de texto. La búsqueda es: " + noticia + ". Los links son " + resultados);
+        List<string> links = BuscarNoticia(noticia);
+        dynamic[] resultados = GeminiAPI.JSONParse(await GeminiAPI.GenerarTexto(links, noticia));
+        int veracidad = 0;
+        foreach (dynamic resultado in resultados) veracidad += (int)resultado.veracidad / resultados.Length;
+        Console.WriteLine(veracidad);
+        //ViewBag.texto = await GeminiAPI.GenerarTexto(prompt);
         HeaderViewBag();
         Usuarios.AnadirBusqueda();
         return View();
@@ -69,9 +47,17 @@ public class VerificarController : Controller
         JObject data = search.GetJson();*/
         JObject data = SerpAPI.Test(); //Eliminar esta línea y el model cuando usemos las búsquedas reales.
         JArray results = (JArray)data["organic_results"];
-        dynamic[] items = results.Select(jv => ((dynamic)jv)).ToArray();
+        dynamic[] items = results.Select(jv => (dynamic)jv).ToArray();
         List<string> links = new List<string>();
-        for(int i = 0; i < items.Length; i++) links.Add(items[i].link.ToString()); 
+        foreach (dynamic item in items)
+        {
+            string link = item.link.ToString();
+            if (!(link.Substring(0, 23) == "https://www.youtube.com" ||
+            link.Substring(0, 22) == "https://www.tiktok.com" ||
+            link.Substring(0, 23) == "https://www.twitter.com" ||
+            link.Substring(0, 17) == "https://www.x.com" ||
+            link.Substring(0, 25) == "https://www.instagram.com")) links.Add(link);
+        }
         return links;
     }
 }
