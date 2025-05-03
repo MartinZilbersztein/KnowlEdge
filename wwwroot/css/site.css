@@ -1607,9 +1607,10 @@ input {
 }
 
 .resultadosPieChart {
-  width: 5vh;
-  height: 5vh;
-  background-color: red;
+  margin-left: 2.5vw;
+  min-width: 7vh;
+  min-height: 7vh;
+  background-image: conic-gradient(red var(--percent), green 0);
   border-radius: 50%;
 }
 

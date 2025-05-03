@@ -12,7 +12,7 @@ namespace KnowlEdge.Models
     {
         public static JObject Test()
         {
-            JObject data = JObject.Parse(File.ReadAllText("ResultadosSerpAPI.json"));
+            JObject data = JObject.Parse(File.ReadAllText("Resultados2SerpAPI.json"));
             return data;
         }
     }

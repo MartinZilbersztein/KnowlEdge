@@ -1,0 +1,257 @@
+{
+    "search_metadata": {
+        "id": "68155a92eed6a076d4418fc9",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/1446e48a8cff3555/68155a92eed6a076d4418fc9.json",
+        "created_at": "2025-05-02 23:51:46 UTC",
+        "processed_at": "2025-05-02 23:51:46 UTC",
+        "duckduckgo_url": "https://duckduckgo.com/?q=Estudiantes+le+gan%C3%B3+a+Boca&kl=ar-es",
+        "raw_html_file": "https://serpapi.com/searches/1446e48a8cff3555/68155a92eed6a076d4418fc9.html",
+        "prettify_html_file": "https://serpapi.com/searches/1446e48a8cff3555/68155a92eed6a076d4418fc9.prettify",
+        "total_time_taken": 1.78
+    },
+    "search_parameters": {
+        "engine": "duckduckgo",
+        "q": "Estudiantes le ganó a Boca",
+        "kl": "ar-es"
+    },
+    "search_information": {
+        "organic_results_state": "Results for exact spelling"
+    },
+    "organic_results": [
+        {
+            "position": 1,
+            "title": "Estudiantes, a la final de la Copa de la Liga: festejó en ... - Clarín",
+            "link": "https://www.clarin.com/deportes/estudiantes-final-copa-liga-festejo-penales-boca-partido-intenso-frenetico-cambiante-cordoba_0_k4GsKlA5M1.html",
+            "date_raw": "2024-05-01T00:00:00.0000000",
+            "date": "May 1, 2024",
+            "snippet": "Estudiantes corrió de atrás en Córdoba y le ganó a Boca un partido intenso, frenético y cambiante disputado en el estadio Mario Alberto Kempes.Arrancó perdiendo con un nuevo gol de Miguel ...",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.clarin.com.ico"
+        },
+        {
+            "position": 2,
+            "title": "Boca le ganó a Estudiantes y se cortó en lo más alto del Apertura - ESPN",
+            "link": "https://www.espn.com.pe/futbol/argentina/nota/_/id/15056349/boca-vs-estudiantes-por-el-torneo-apertura-2025-equipo-fecha-hora-y-tv-en-vivo",
+            "snippet": "Boca le ganó 2 a 0 a Estudiantes en La Bombonera por la fecha 14 del Torneo Apertura 2025 y se cortó en lo más alto de la Zona A, asegurando prácticamente el primer puesto en vísperas del Superclásico del próximo domingo.. Palacios rompió el cero en La Bombonera. Getty Images. Carlos Palacios abrió el marcador en los primeros minutos de un segundo tiempo brillante del Xeneize ...",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.espn.com.pe.ico"
+        },
+        {
+            "position": 3,
+            "title": "Cavani falló su segundo penal consecutivo en Boca ante Estudiantes",
+            "link": "https://www.espn.com.ar/futbol/argentina/nota/_/id/15072909/video-boca-vs-estudiantes-torneo-apertura-2025-penal-errado-de-cavani-mansilla",
+            "date_raw": "2025-04-20T00:27:19.0000000",
+            "date": "Apr 20, 2025",
+            "snippet": "Boca le ganó a Estudiantes en La Bombonera por la fecha 14 del Torneo Apertura 2025, aunque el nacimiento de la victoria no fue para nada simpático para el local. Edinson Cavani tuvo la chanche de redimirse tras el penal que falló ante Newell's, pero no lo consiguió: Matías Mansilla se lo atajó.. Cavani volvió a fallar un penal en Boca. Fotobaires ...",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.espn.com.ar.ico"
+        },
+        {
+            "position": 4,
+            "title": "Boca le ganó a Estudiantes por 2 a 0 en la Bombonera",
+            "link": "https://www.eldiarioar.com/deportes/futbol/boca-le-gano-estudiantes-2-0-bombonera_1_12232373.html",
+            "date_raw": "2025-04-20T04:23:46.0000000",
+            "date": "Apr 20, 2025",
+            "snippet": "Boca le ganó a Estudiantes por 2 a 0 en la Bombonera . elDiarioAR 20 de abril de 2025 01:20 h. 0. Boca venció por 2-0 a Estudiantes de La Plata en el partido correspondiente a la fecha 14 del Torneo Apertura de la Liga Profesional. Los goles del Xeneize llegaron en el segundo tiempo de la mano del chileno Carlos Palacios y Miguel ...",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.eldiarioar.com.ico"
+        },
+        {
+            "position": 5,
+            "title": "Estudiantes le ganó a Boca como más le gusta (y con la ayuda de ...",
+            "link": "https://www.lanacion.com.ar/deportes/futbol/boca-juniors/estudiantes-vs-boca-en-vivo-por-la-copa-de-la-liga-nid12042024/",
+            "date_raw": "2024-04-12T00:00:00.0000000",
+            "date": "Apr 12, 2024",
+            "snippet": "Estudiantes le ganó a Boca y lo deja afuera de la clasificación para la etapa final de la Copa de la Liga. El equipo platense se impuso por 1 a 0 sobre el gigante xeneize, con un tanto de Javier ...",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.lanacion.com.ar.ico"
+        },
+        {
+            "position": 6,
+            "title": "Boca recargó confianza: le ganó a Estudiantes antes del superclásico en ...",
+            "link": "https://www.lanacion.com.ar/deportes/futbol/boca-vs-estudiantes-en-vivo-por-el-torneo-apertura-nid19042025/",
+            "date_raw": "2025-04-19T23:19:17.0000000",
+            "date": "Apr 19, 2025",
+            "snippet": "Más acá en el tiempo, el Pincha le infligió dos duros golpes a Boca: las eliminaciones en la Copa Argentina 2023 y en la Copa de la Liga 2024. 19.30. Bienvenidos al seguimiento de Boca-Estudiantes",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.lanacion.com.ar.ico"
+        },
+        {
+            "position": 7,
+            "title": "Boca le ganó a Estudiantes en La Bombonera y llega en buena forma al ...",
+            "link": "https://www.diariouno.com.ar/ovacion/futbol/boca-le-gano-estudiantes-la-bombonera-y-llega-buena-forma-al-superclasico-n1424276",
+            "date_raw": "2025-04-20T00:00:00.0000000",
+            "date": "Apr 20, 2025",
+            "snippet": "Boca recibió a Estudiantes de La Plata en La Bombonera, en el partido correspondiente a la decimotercera fecha del Torneo Apertura. El juego finalizó 2 a 0 en favor del Xeneize, gracias a los ...",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.diariouno.com.ar.ico"
+        },
+        {
+            "position": 8,
+            "title": "Las tablas del Torneo Apertura: Argentinos goleó y le sacó la punta a Boca",
+            "link": "https://www.ole.com.ar/futbol-primera/tablas-posiciones-torneo-apertura-zona-playoffs_0_5knAaQQNBr.html",
+            "date_raw": "2025-05-02T00:00:00.0000000",
+            "date": "May 2, 2025",
+            "snippet": "El Bicho aplastó a Estudiantes y le metió presión al Xeneize. Racing ganó y trepó al tercer lugar. Acá, cómo se completa la fecha 16. PorRedacción Olé 02/05/2025 17:30hs. Este viernes se ...",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.ole.com.ar.ico"
+        },
+        {
+            "position": 9,
+            "title": "Con un Medina en el ojo del foco, Boca le ganó a Estudiantes y ahora ...",
+            "link": "https://www.bocanoticias.com/Boca-vs-Estudiantes-en-vivo-en-la-vuelta-de-Medina-los-de-Gago-igualan-ante-el-Pincha-donde-Cavani-fallo-un-penal-lb202504190002.html",
+            "date_raw": "2025-04-20T00:36:57.0000000",
+            "date": "Apr 20, 2025",
+            "snippet": "Boca Hoy En Vivo Con un Medina en el ojo del foco, Boca le ganó a Estudiantes y ahora apunta a River Con un penal errado por Edinson Cavani, el Boca de Fernando Gago le ganó 2 a 0 a Estudiantes por el Torneo Profesional, en el regreso de Cristian Medina a la Bombonera, con goles de Carlos Palacios y Miguel Merentiel.",
+            "favicon": "https://external-content.duckduckgo.com/ip3/www.bocanoticias.com.ico"
+        },
+        {
+            "position": 10,
+            "title": "Estudiantes le ganó a Boca y es finalista de la Copa Argentina",
+            "link": "https://infocielo.com/deportes/cielosports/estudiantes/estudiantes-le-gano-boca-y-es-finalista-la-copa-argentina-n775855",
+            "date_raw": "2023-11-22T00:00:00.0000000",
+            "date": "Nov 22, 2023",
+            "snippet": "Estudiantes le ganó a Boca en Córdoba por la Semifinal de la Copa Argentina. El Pincha disputará una nueva Final. Estudiantes venció a Boca en las semis de Copa Argentina y es nuevo finalista.",
+            "favicon": "https://external-content.duckduckgo.com/ip3/infocielo.com.ico"
+        }
+    ],
+    "inline_images": [
+        {
+            "position": 1,
+            "title": "Estudiantes le ganó a Boca en los penales y sacó boleto a la final de ...",
+            "link": "https://www.diariopanorama.com/noticia/481869/estudiantes-le-gano-boca-penales-saco-boleto-final-copa-liga-santiago-estero",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.5lmINVAgPw-w3V-BIN8hwQHaEK&pid=Api",
+            "image": "https://www.diariopanorama.com/fotos/notas/2024/04/30/enzo-perez-estudiantes-481869-223321.jpg"
+        },
+        {
+            "position": 2,
+            "title": "Estudiantes le ganó a Boca con un golazo de Boselli y la Bombonera ...",
+            "link": "https://www.lareforma.com.ar/Estudiantes-le-gano-a-boca-con-un-golazo-de-boselli-y-la-bombonera-exploto-contra-los-jugadores.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.CuamK3xCq62faUmIkBmLwgHaFj&pid=Api",
+            "image": "https://plataforma.iduo.com.ar/Panelcontenidos/Contenidos/1681604487.jpg"
+        },
+        {
+            "position": 3,
+            "title": "Copa de la Liga: Estudiantes le ganó a Boca en La Plata y quedó al ...",
+            "link": "https://www.canal26.com/deportes/copa-de-la-liga-estudiantes-le-gano-a-boca-en-la-plata-y-quedo-al-borde-de-la-clasificacion-a-los-cuartos-de-final--371067",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.AKh2lEj0BGT-H5zP5cjzwwHaEA&pid=Api",
+            "image": "https://cdn.canal26.com/media/image/2024/04/12/597863.jpg?s=1&a=371067"
+        },
+        {
+            "position": 4,
+            "title": "Estudiantes le ganó a Boca y le cortó una marca de más de 600 días puntero",
+            "link": "https://www.lagaceta.com.ar/nota/781071/deportes/estudiantes-le-gano-boca-le-corto-marca-mas-600-dias-puntero.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.Q7U5cX-41DyAHJTSzVStCgHaEM&pid=Api",
+            "image": "https://img.lagaceta.com.ar/fotos/notas/2018/08/20/en-cancha-de-quilmes-boca-enfrenta-estudiantes-plata-781071-160335.jpg"
+        },
+        {
+            "position": 5,
+            "title": "Estudiantes le ganó a Boca 1 a 0 y quedó a tiro de avanzar a cuartos de ...",
+            "link": "https://www.c5n.com/deportes/estudiantes-boca-reanudacion-resultado-copa-liga-profesional-abril-2024",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.8HIL54pxu2yi79Q-mdxLKQHaEK&pid=Api",
+            "image": "https://media.c5n.com/p/a10ddccac52ac18798d46099c108c64f/adjuntos/326/imagenes/000/259/0000259772/1200x675/smart/estudiantes-boca-copa-la-liga-2024.jpg"
+        },
+        {
+            "position": 6,
+            "title": "Boca le ganó a Estudiantes con tres golazos y quedó a 7 puntos de la cima",
+            "link": "https://tntsports.com.ar/ligaprofesional/boca-gano-estudiantes-tres-golazos-quedo-7-cima-20220724-0027.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.XAPTUaxa32CJUgp3dfrulwHaEK&pid=Api",
+            "image": "https://tntsports.com.ar/__export/1659919699102/sites/tntsports/img/2022/07/24/boca_estudiantes.jpg_1511768417.jpg"
+        },
+        {
+            "position": 7,
+            "title": "Estudiantes le ganó a Boca en los penales y es finalista de la Copa de ...",
+            "link": "https://infocielo.com/deportes/cielosports/estudiantes/estudiantes-le-gano-boca-los-penales-y-es-finalista-la-copa-la-liga-profesional-n784841",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.t6Lq4hvslo0hCbTDluWuSwHaEK&pid=Api",
+            "image": "https://media.infocielo.com/p/f98ac973b61efbba753dca2eecdbc793/adjuntos/299/imagenes/001/833/0001833412/1200x675/smart/estudiantes-11jpg.jpg"
+        },
+        {
+            "position": 8,
+            "title": "Estudiantes le ganó a Boca en el Kempes y es finalista - Mejor Informado",
+            "link": "https://www.mejorinformado.com/deportes/2023/11/22/estudiantes-le-gano-boca-en-el-kempes-es-finalista-114129.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.WwzpayKWzA_yjOCriqT9-gHaEK&pid=Api",
+            "image": "https://www.mejorinformado.com/u/fotografias/m/2023/11/22/f685x385-150784_188477_5050.jpg"
+        },
+        {
+            "position": 9,
+            "title": "Estudiantes le ganó a Boca y lo desplazó de los puestos de ...",
+            "link": "https://www.ole.com.ar/boca-juniors/estudiantes-vs-boca-hoy-vivo-copa-liga-hora-ver-formaciones_0_yamIpIxpf0.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.N0f_EZgtbmTuaSxtdtYdMAHaEW&pid=Api",
+            "image": "https://www.ole.com.ar/images/2024/04/12/Ak8FZut56_1290x760__2.jpg#1712967145220"
+        },
+        {
+            "position": 10,
+            "title": "Estudiantes le ganó a Boca y el Xeneize sigue sin sumar de a tres ...",
+            "link": "https://bajosietellaves.com/2021/08/16/estudiantes-le-gano-a-boca-y-el-xeneize-sigue-sin-sumar-de-a-tres/",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.9Ce8DC3lXmfrbqb6wk5tFQHaF7&pid=Api",
+            "image": "https://bajosietellaves.com/wp-content/uploads/2021/08/e83onpvweamqwqm.jpg?w=1200"
+        },
+        {
+            "position": 11,
+            "title": "Estudiantes le ganó a Boca y es finalista de la Copa Argentina | Filo News",
+            "link": "https://www.filo.news/noticia/2023/11/23/estudiantes-le-gano-a-boca-y-es-finalista-de-la-copa-argentina",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.wi-Y2o_WY9hLZ-wsFJaYbAHaHa&pid=Api",
+            "image": "https://assets.dev-filo.dift.io/img/2023/11/23/estudiantes8299_sq.jpg"
+        },
+        {
+            "position": 12,
+            "title": "Boca le ganó a Estudiantes en La Bombonera y es el único puntero",
+            "link": "http://www.notimix.com.ar/2019/09/boca-juniors-vs-estudiantes-lp-superliga-argentina-de-futbol-fecha-6.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.uqdQBWHIKLbzV_UbkSGhCQHaE7&pid=Api",
+            "image": "https://4.bp.blogspot.com/-pZSv3CKxiO0/XX9gG_fbS5I/AAAAAAABOfA/LFqqZeyAHsM_Cj6TM4Iq7f2qNlI4yCNggCNcBGAsYHQ/w1600/boca-vs-estudiantes.jpg"
+        },
+        {
+            "position": 13,
+            "title": "Boca 0 y le ganó a Estudiantes 3 a 1 • Diario Núcleo",
+            "link": "https://diarionucleo.com/mas-deportivo/futbol/236669-boca-mostro-su-mejor-version-le-gano-estudiantes-3/",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.E7UtOc4yEmnrxA_FtYB7mgHaE8&pid=Api",
+            "image": "https://diarionucleo.com/media/news/boca-estudiantes-2-487219.jpg"
+        },
+        {
+            "position": 14,
+            "title": "Estudiantes le ganó a Boca por penales y es finalista de la Copa de la ...",
+            "link": "https://www.eldestapeweb.com/deportes/copa-de-la-liga-profesional/boca-juniors-vs-estudiantes-por-la-copa-de-la-liga-horario-formaciones-y-tv-202443019480",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.5rT2FB0wQhgp1wqUnbDb0QHaEg&pid=Api",
+            "image": "https://cdn.eldestapeweb.com/eldestape/042024/1714526299894.jpg?&cw=600&ch=365"
+        },
+        {
+            "position": 15,
+            "title": "Boca le quitó el invicto a Estudiantes y ganó de visitante en la previa ...",
+            "link": "https://www.elonce.com/deportes/boca-le-quitn-el-invicto-a-estudiantes-y-gann-de-visitante-en-la-previa-de-river.htm",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.JXMiqbAzUrUl2OG75s6AeQHaEK&pid=Api",
+            "image": "https://elonce-media.elonce.com/fotos-super/2022/03/13/o_1647224731.jpg"
+        },
+        {
+            "position": 16,
+            "title": "Estudiantes ganó con justicia y acabó con la larga racha de Boca como ...",
+            "link": "https://superdeportivo.elonce.com/notas/estudiantes-gann-con-justicia-y-acabn-con-la-larga-racha-de-boca-como-puntero.htm",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.RDsvOyd8-_WWJn9R00n3twHaEK&pid=Api",
+            "image": "https://elonce-media.elonce.com/fotos-super/2018/08/20/n_1534797018.jpg"
+        },
+        {
+            "position": 17,
+            "title": "Estudiantes ganó con justicia y acabó con la larga racha de Boca como ...",
+            "link": "https://superdeportivo.elonce.com/notas/estudiantes-gann-con-justicia-y-acabn-con-la-larga-racha-de-boca-como-puntero.htm",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.VcXectQrPga_BeDDOLLoSgHaEK&pid=Api",
+            "image": "https://elonce-media.elonce.com/fotos-super/2018/08/20/n_1534797727.jpg"
+        },
+        {
+            "position": 18,
+            "title": "Boca le ganó 1 a 0 a Estudiantes y es el nuevo líder de la Superliga",
+            "link": "https://www.futbolargentino.com/primera-division/noticias/boca-le-gano-1-a-0-a-estudiantes-y-es-el-nuevo-lider-de-la-superliga-241232",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.NC_nxoF2wlVUDqgkRmEqygHaEw&pid=Api",
+            "image": "https://cdn.futbolargentino.com/sdi/2019/09/16/boca-le-gano-1-a-0-a-estudiantes-y-es-el-nuevo-lider-de-la-superliga-769470.jpg"
+        },
+        {
+            "position": 19,
+            "title": "Estudiantes le ganó a Boca y lo desplazó de los puestos de ...",
+            "link": "https://www.ole.com.ar/boca-juniors/estudiantes-vs-boca-hoy-vivo-copa-liga-hora-ver-formaciones_0_yamIpIxpf0.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.nXsNqCFwHat5wmdTEB7iFwAAAA&pid=Api",
+            "image": "https://www.ole.com.ar/images/2024/03/21/das9WVM43_720x0__1.jpg"
+        },
+        {
+            "position": 20,
+            "title": "Boca ganó 1-0 a Estudiantes y es el puntero de la Superliga",
+            "link": "https://www.lagaceta.com.ar/nota/818475/deportes/boca-gano-10-estudiantes-puntero-superliga.html",
+            "thumbnail": "https://tse1.mm.bing.net/th?id=OIP.S1o73T4KhSO8T8Io_pA80AHaHB&pid=Api",
+            "image": "https://img.lagaceta.com.ar/fotos/notas/2019/09/15/festejo-boca-puntero-superliga-818475-221958.jpg"
+        }
+    ],
+    "inline_images_link": "https://duckduckgo.com/?q=Estudiantes+le+gan%C3%B3+a+Boca&kl=ar-es&iax=images&ia=images",
+    "serpapi_pagination": {
+        "next": "https://serpapi.com/search.json?engine=duckduckgo&kl=ar-es&q=Estudiantes+le+gan%C3%B3+a+Boca&start=10"
+    }
+}

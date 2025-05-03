@@ -10,19 +10,20 @@ namespace KnowlEdge.Controllers;
 
 public class VerificarController : Controller
 {
-    public async Task<IActionResult> VerificarNoticia(string noticia)
+    public IActionResult VerificarNoticia(string noticia)
     {
-        List<string> links = BuscarNoticia(noticia);
-        dynamic[] resultados = GeminiAPI.JSONParse(await GeminiAPI.GenerarTexto(links, noticia));
+        List<dynamic> info = BuscarNoticia(noticia);
+        dynamic[] resultados = GeminiAPI.GenerarJson(info, noticia).Result;
         int veracidad = 0;
-        foreach (dynamic resultado in resultados) veracidad += (int)resultado.veracidad / resultados.Length;
-        Console.WriteLine(veracidad);
-        //ViewBag.texto = await GeminiAPI.GenerarTexto(prompt);
+        foreach (dynamic resultado in resultados) veracidad += (int)resultado.veracidad;
+        veracidad /= resultados.Length;
+        ViewBag.noticia = noticia;
+        ViewBag.veracidad = veracidad;
+        ViewBag.resultados = resultados;
         HeaderViewBag();
         Usuarios.AnadirBusqueda();
         return View();
     }
-
 
     public void HeaderViewBag()
     {
@@ -33,22 +34,21 @@ public class VerificarController : Controller
             ViewBag.InicioSesion = true;
         }
     }
-    public List<string> BuscarNoticia(string noticia)
+    public dynamic BuscarNoticia(string noticia)
     {
         /*string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
         Hashtable ht = new Hashtable();
-        
+
+        ht.Add("engine", "duckduckgo");
         ht.Add("q", "Boca le ganó a Estudiantes");
-        ht.Add("location", "Buenos Aires, Argentina");
-        ht.Add("hl", "es");
-        ht.Add("gl", "ar");
-        ht.Add("google_domain", "google.com.ar");
+        ht.Add("kl", "ar-es");
         GoogleSearch search = new GoogleSearch(ht, apiKey);
-        JObject data = search.GetJson();*/
+        JObject data = search.GetJson();
+        Console.WriteLine(data);*/
         JObject data = SerpAPI.Test(); //Eliminar esta línea y el model cuando usemos las búsquedas reales.
         JArray results = (JArray)data["organic_results"];
         dynamic[] items = results.Select(jv => (dynamic)jv).ToArray();
-        List<string> links = new List<string>();
+        List<dynamic> info = new List<dynamic>();
         foreach (dynamic item in items)
         {
             string link = item.link.ToString();
@@ -56,8 +56,14 @@ public class VerificarController : Controller
             link.Substring(0, 22) == "https://www.tiktok.com" ||
             link.Substring(0, 23) == "https://www.twitter.com" ||
             link.Substring(0, 17) == "https://www.x.com" ||
-            link.Substring(0, 25) == "https://www.instagram.com")) links.Add(link);
+            link.Substring(0, 25) == "https://www.instagram.com"))
+            {
+                dynamic objeto = new System.Dynamic.ExpandoObject();
+                objeto.link = link;
+                objeto.logo = item.favicon.ToString();
+                info.Add(objeto);
+            }
         }
-        return links;
+        return info;
     }
 }
