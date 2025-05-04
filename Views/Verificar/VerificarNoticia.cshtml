@@ -10,7 +10,7 @@
       Hay un @ViewBag.veracidad% de coincidencia entre las fuentes consultadas
     </h2>
     <div class="resultadosImagenNoticiaWrapper">
-      <img src="@ViewBag.resultados[0].imagenNoticia" alt="@ViewBag.noticia" class="resultadosImagenNoticia" />
+      <img src="@ViewBag.imagen" alt="@ViewBag.noticia" class="resultadosImagenNoticia" />
       <div class="resultadosOverlay">
         <div class="tituloNoticia">
           <h3 class="resultadosOverlayTitulo">@ViewBag.noticia</h3>
@@ -29,12 +29,15 @@
             int falsedad = 100 - (int)resultado.veracidad;
             <div class="resultadosFuente">
               <div class="resultadosFuenteLogo">
-                <img src="@resultado.imagenFuente" />
+                <img src="@resultado.imagenFuente" title="@resultado.fuente" />
               </div>
               <div class="contenedortexto">
                 <p>@resultado.descripcion</p>
               </div>
-              <div style="--percent: @falsedad%;" class="resultadosPieChart justify-content"></div>
+              <div style="--percent: @falsedad%;" class="resultadosPieChart justify-content">
+                <canvas width="37" height="37"
+                  style="display: block; box-sizing: border-box; height: 30px; width: 30px;"></canvas>
+              </div>
             </div>
           }
         }

@@ -626,6 +626,8 @@ a{
   position: absolute;
   margin-left: 39.6vw !important;
   margin-top: -40.2vh;
+  max-height: 10vh !important;
+  max-width: 10vh !important;
   height: 10vh;
   width: 10vh;
 }
@@ -1612,6 +1614,8 @@ input {
 
 .resultadosPieChart {
   margin-left: 2.5vw;
+  max-width: 7vh;
+  max-height: 7vh;
   min-width: 7vh;
   min-height: 7vh;
   background-image: conic-gradient(red var(--percent), green 0);

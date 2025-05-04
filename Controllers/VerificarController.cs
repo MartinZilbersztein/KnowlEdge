@@ -14,12 +14,14 @@ public class VerificarController : Controller
     {
         List<dynamic> info = BuscarNoticia(noticia);
         dynamic[] resultados = GeminiAPI.GenerarJson(info, noticia).Result;
+        //string imagen = CustomSearchAPI.BuscarImagen(noticia).Result;
         int veracidad = 0;
         foreach (dynamic resultado in resultados) veracidad += (int)resultado.veracidad;
         veracidad /= resultados.Length;
         ViewBag.noticia = noticia;
         ViewBag.veracidad = veracidad;
         ViewBag.resultados = resultados;
+        //ViewBag.imagen = imagen;
         HeaderViewBag();
         Usuarios.AnadirBusqueda();
         return View();
@@ -51,11 +53,12 @@ public class VerificarController : Controller
         foreach (dynamic item in items)
         {
             string link = item.link.ToString();
-            if (!(link.Substring(0, 23) == "https://www.youtube.com" ||
-            link.Substring(0, 22) == "https://www.tiktok.com" ||
-            link.Substring(0, 23) == "https://www.twitter.com" ||
-            link.Substring(0, 17) == "https://www.x.com" ||
-            link.Substring(0, 25) == "https://www.instagram.com"))
+            if (!(link.Substring(8, 15) == "www.youtube.com" ||
+            link.Substring(8, 14) == "www.tiktok.com" ||
+            link.Substring(8, 15) == "www.twitter.com" ||
+            link.Substring(8, 9) == "www.x.com" ||
+            link.Substring(8, 16) == "www.facebook.com" ||
+            link.Substring(8, 17) == "www.instagram.com"))
             {
                 dynamic objeto = new System.Dynamic.ExpandoObject();
                 objeto.link = link;
@@ -63,9 +66,10 @@ public class VerificarController : Controller
                 info.Add(objeto);
             }
         }
+
         return info;
     }
-    public async Task<ActionResult> BuscarImagenes(string q)
+    /*public async Task<ActionResult> BuscarImagenes(string q)
     {
         string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
         Hashtable ht = new Hashtable();
@@ -84,5 +88,5 @@ public class VerificarController : Controller
         // foreach (var item in items) Console.WriteLine(item);
         return View();
         
-    }
+    }*/
 }

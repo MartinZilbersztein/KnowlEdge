@@ -1,0 +1,250 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - Boca le ganó a Estudiantes",
+        "totalResults": "155000000",
+        "searchTerms": "Boca le ganó a Estudiantes",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "238e56bf2e6cd4cc6",
+        "searchType": "image",
+        "imgType": "photo"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - Boca le ganó a Estudiantes",
+        "totalResults": "155000000",
+        "searchTerms": "Boca le ganó a Estudiantes",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "238e56bf2e6cd4cc6",
+        "searchType": "image",
+        "imgType": "photo"
+      }
+    ]
+  },
+  "context": {
+    "title": "Knowl Edge"
+  },
+  "searchInformation": {
+    "searchTime": 0.305824,
+    "formattedSearchTime": "0.31",
+    "totalResults": "155000000",
+    "formattedTotalResults": "155,000,000"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Agustin.Lapietra (@AgustinLapietra) / X",
+      "htmlTitle": "Agustin.Lapietra (@AgustinLapietra) / X",
+      "link": "https://pbs.twimg.com/media/FNxsTWmVcAAWa7v?format=jpg&name=4096x4096",
+      "displayLink": "twitter.com",
+      "snippet": "Agustin.Lapietra (@AgustinLapietra) / X",
+      "htmlSnippet": "Agustin.Lapietra (@AgustinLapietra) / X",
+      "mime": "image/",
+      "fileFormat": "image/",
+      "image": {
+        "contextLink": "https://twitter.com/agustinlapietra",
+        "height": 4096,
+        "width": 3276,
+        "byteSize": 1715238,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEY6ufW-Ho6veFUPLU1gtaKf2UsIhRf8dXBoP5RC2RLYjOVqz2fizkt_0&s",
+        "thumbnailHeight": 150,
+        "thumbnailWidth": 120
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Boca vs. Estudiantes, resultado, resumen y goles del gran triunfo ...",
+      "htmlTitle": "<b>Boca</b> vs. <b>Estudiantes</b>, resultado, resumen y goles del gran triunfo ...",
+      "link": "https://i.ytimg.com/vi/gIVKjeRooec/maxresdefault.jpg",
+      "displayLink": "www.sportingnews.com",
+      "snippet": "Boca vs. Estudiantes, resultado, resumen y goles del gran triunfo ...",
+      "htmlSnippet": "<b>Boca</b> vs. <b>Estudiantes</b>, resultado, resumen y goles del gran triunfo ...",
+      "mime": "image/jpeg",
+      "fileFormat": "image/jpeg",
+      "image": {
+        "contextLink": "https://www.sportingnews.com/ar/boca-juniors-vs-estudiantes/news/boca-estudiantes-vivo-resultado-resumen-goles-liga-profesional-2022/we0kkwkltnklxm0zxscblte4",
+        "height": 720,
+        "width": 1280,
+        "byteSize": 147041,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlmqAYuUs_zLSLhjtKxb67AiGuYDnkA249FXVYZe8aCoiN1zsKJ1FN&s",
+        "thumbnailHeight": 84,
+        "thumbnailWidth": 150
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Boca le ganó a Estudiantes y también llega “envalentonado” al ...",
+      "htmlTitle": "<b>Boca</b> le <b>ganó</b> a <b>Estudiantes</b> y también llega “envalentonado” al ...",
+      "link": "https://deportv.gob.ar/thumbs/advf/imagenes/2025/04/68044a846ad6b_450.webp",
+      "displayLink": "deportv.gob.ar",
+      "snippet": "Boca le ganó a Estudiantes y también llega “envalentonado” al ...",
+      "htmlSnippet": "<b>Boca</b> le <b>ganó</b> a <b>Estudiantes</b> y también llega “envalentonado” al ...",
+      "mime": "image/webp",
+      "fileFormat": "image/webp",
+      "image": {
+        "contextLink": "https://deportv.gob.ar/futbol/boca-gano-estudiantes-envalentonado-superclasico-cavani-gago-palacios-merentiel-nid:3252",
+        "height": 253,
+        "width": 450,
+        "byteSize": 28762,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsU3ciHmOPO8HHMi9yDZHmHW-v6gK05LsmqsYXpJNa2583a4AZeqJO&s",
+        "thumbnailHeight": 71,
+        "thumbnailWidth": 127
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Ganó #Boca. Categórico triunfo del... - Leandro Tato Aguilera ...",
+      "htmlTitle": "<b>Ganó</b> #<b>Boca</b>. Categórico triunfo del... - Leandro Tato Aguilera ...",
+      "link": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1242332367255649",
+      "displayLink": "www.facebook.com",
+      "snippet": "Ganó #Boca. Categórico triunfo del... - Leandro Tato Aguilera ...",
+      "htmlSnippet": "<b>Ganó</b> #<b>Boca</b>. Categórico triunfo del... - Leandro Tato Aguilera ...",
+      "mime": "image/",
+      "fileFormat": "image/",
+      "image": {
+        "contextLink": "https://www.facebook.com/story.php?story_fbid=1242332373922315&id=100044366922051",
+        "height": 1440,
+        "width": 1440,
+        "byteSize": 236491,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJK3agsKAOeif_zinuo7TgBuk2nYJeyW8tWMEKgtV3xA0VeWmtHv509yo&s",
+        "thumbnailHeight": 150,
+        "thumbnailWidth": 150
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Estudiantes eliminó a Boca en los penales y clasificó a la final ...",
+      "htmlTitle": "<b>Estudiantes</b> eliminó a <b>Boca</b> en los penales y clasificó a la final ...",
+      "link": "https://images.pagina12.com.ar/styles/focal_content_1200x1050/public/2024-04/835547-00023543-02_0.JPG?h=1c810adb&itok=DrTFVl56",
+      "displayLink": "www.pagina12.com.ar",
+      "snippet": "Estudiantes eliminó a Boca en los penales y clasificó a la final ...",
+      "htmlSnippet": "<b>Estudiantes</b> eliminó a <b>Boca</b> en los penales y clasificó a la final ...",
+      "mime": "image/jpeg",
+      "fileFormat": "image/jpeg",
+      "image": {
+        "contextLink": "https://www.pagina12.com.ar/733067-boca-vs-estudiantes-hoy-a-que-hora-juegan-donde-ver-y-formac", 
+        "height": 1050,
+        "width": 1200,
+        "byteSize": 203111,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiz1noXKTh_c3RMPl1uITR4DI-RggmlX2_77Q5oHcAQpWvQlfuwHjZKRQ&s",
+        "thumbnailHeight": 131,
+        "thumbnailWidth": 150
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "En la previa al Superclásico: Boca le ganó a Estudiantes | OneFootball",
+      "htmlTitle": "En la previa al Superclásico: <b>Boca</b> le <b>ganó</b> a <b>Estudiantes</b> | OneFootball",
+      "link": "https://image-service.onefootball.com/transform?w=280&h=210&dpr=2&image=https%3A%2F%2Flanumero12.com.ar%2Fwp-content%2Fuploads%2F2025%2F04%2FFestejo-Palacios-Boca-vs-Estudiantes-Apertura-2025.jpg",
+      "displayLink": "onefootball.com",
+      "snippet": "En la previa al Superclásico: Boca le ganó a Estudiantes | OneFootball",
+      "htmlSnippet": "En la previa al Superclásico: <b>Boca</b> le <b>ganó</b> a <b>Estudiantes</b> | OneFootball",       
+      "mime": "image/",
+      "fileFormat": "image/",
+      "image": {
+        "contextLink": "https://onefootball.com/en/news/en-la-previa-al-superclasico-boca-le-gano-a-estudiantes-40998264",
+        "height": 420,
+        "width": 560,
+        "byteSize": 25962,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVZlfcxZ5tznJaB8_Fi36sIOQQtNs51TGjcYiiwW7oKKhwHk8ojavni0w&s",
+        "thumbnailHeight": 100,
+        "thumbnailWidth": 133
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Boca le ganó a Estudiantes en La Bombonera y llega en buena forma ...",
+      "htmlTitle": "<b>Boca</b> le <b>ganó</b> a <b>Estudiantes</b> en La Bombonera y llega en buena forma ...",
+      "link": "https://media.diariouno.com.ar/p/31a221a7bd2056d3c6e40393d103f2e2/adjuntos/298/imagenes/009/535/0009535379/1200x0/smart/boca-estudiantes-torneo-aperturajpg.jpg",
+      "displayLink": "www.diariouno.com.ar",
+      "snippet": "Boca le ganó a Estudiantes en La Bombonera y llega en buena forma ...",
+      "htmlSnippet": "<b>Boca</b> le <b>ganó</b> a <b>Estudiantes</b> en La Bombonera y llega en buena forma ...",        
+      "mime": "image/jpeg",
+      "fileFormat": "image/jpeg",
+      "image": {
+        "contextLink": "https://www.diariouno.com.ar/ovacion/futbol/boca-le-gano-estudiantes-la-bombonera-y-llega-buena-forma-al-superclasico-n1424276",
+        "height": 680,
+        "width": 1200,
+        "byteSize": 105083,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH4x2ve55Xh3hHJhL_0pE055QoN0S3-jHWdaYXN1EQChTh1C_0udUk52k&s",
+        "thumbnailHeight": 85,
+        "thumbnailWidth": 150
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "AFA | 🏆 #TorneoBetano ⚽ Boca le ganó 2-0 a Estudiantes | Instagram",
+      "htmlTitle": "AFA | 🏆 #TorneoBetano ⚽ <b>Boca</b> le <b>ganó</b> 2-0 a <b>Estudiantes</b> | Instagram",
+      "link": "https://lookaside.instagram.com/seo/google_widget/crawler/?media_id=3614588315141341957",
+      "displayLink": "www.instagram.com",
+      "snippet": "AFA | 🏆 #TorneoBetano ⚽ Boca le ganó 2-0 a Estudiantes | Instagram",
+      "htmlSnippet": "AFA | 🏆 #TorneoBetano ⚽ <b>Boca</b> le <b>ganó</b> 2-0 a <b>Estudiantes</b> | Instagram",
+      "mime": "image/",
+      "fileFormat": "image/",
+      "image": {
+        "contextLink": "https://www.instagram.com/p/DIpmOv1RwMF/",
+        "height": 993,
+        "width": 1440,
+        "byteSize": 111712,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMKluR1pEtt40DBYEUWzf8_gfcp1PKkdx87uvCfbBgPW2vkc9OpSEswMU&s",
+        "thumbnailHeight": 103,
+        "thumbnailWidth": 150
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Boca se pinchó y perdió con Estudiantes: quedó fuera de la zona de ...",
+      "htmlTitle": "<b>Boca</b> se pinchó y perdió con <b>Estudiantes</b>: quedó fuera de la zona de ...",
+      "link": "https://www.quepasasalta.com.ar/files/image/210/210440/661a912ec7a57.jpg",
+      "displayLink": "www.quepasasalta.com.ar",
+      "snippet": "Boca se pinchó y perdió con Estudiantes: quedó fuera de la zona de ...",
+      "htmlSnippet": "<b>Boca</b> se pinchó y perdió con <b>Estudiantes</b>: quedó fuera de la zona de ...",
+      "mime": "image/jpeg",
+      "fileFormat": "image/jpeg",
+      "image": {
+        "contextLink": "https://www.quepasasalta.com.ar/tiro-libre/boca-perdio-con-estudiantes-copa-liga-profesional-2024-video-gol/",
+        "height": 900,
+        "width": 1350,
+        "byteSize": 139135,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFYpMDFmw0BFI7q5zuW8GseL8Jkn-l6amLXwDBvR6H7sUnSMrm6nTv8Fk&s",
+        "thumbnailHeight": 100,
+        "thumbnailWidth": 150
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Boca Juniors reaccionó en el segundo tiempo y le a ganó a ...",
+      "htmlTitle": "<b>Boca</b> Juniors reaccionó en el segundo tiempo y le a <b>ganó</b> a ...",
+      "link": "https://image-service.onefootball.com/transform?w=280&h=210&dpr=2&image=https%3A%2F%2Fwww.iamnoticias.com.ar%2Fwp-content%2Fuploads%2F2025%2F04%2FGo8Qd2AWcAAyGnR.jpeg",
+      "displayLink": "onefootball.com",
+      "snippet": "Boca Juniors reaccionó en el segundo tiempo y le a ganó a ...",
+      "htmlSnippet": "<b>Boca</b> Juniors reaccionó en el segundo tiempo y le a <b>ganó</b> a ...",
+      "mime": "image/",
+      "fileFormat": "image/",
+      "image": {
+        "contextLink": "https://onefootball.com/en/news/boca-juniors-reacciono-en-el-segundo-tiempo-y-le-a-gano-a-estudiantes-para-afianzarse-en-la-punta-40999113",
+        "height": 420,
+        "width": 560,
+        "byteSize": 25365,
+        "thumbnailLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3nMyjqS5subXH-8S_IaxKr9gT04nqghUo_HNsbPbM1kcEoYHnIs_1bQ&s",
+        "thumbnailHeight": 100,
+        "thumbnailWidth": 133
+      }
+    }
+  ]
+}
