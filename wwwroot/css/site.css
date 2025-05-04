@@ -561,7 +561,7 @@ a{
   font-weight: bold;
 }
 
-.buscar .buscador input {
+.buscar .buscador input[type=text] {
   width: 40vw;
   height: 3.5rem;
   border-radius: 7px;
@@ -591,10 +591,18 @@ a{
   margin-right:1%;
 }
 .lupa-verificar{
-  font-size: 1.8rem; 
-  color: #1924A5;
-  position:absolute;
-  margin-right:1%;
+  width: 2.5vw;
+  background-color: transparent;
+  border-color: transparent;
+  color: transparent;
+  position: absolute;
+  margin-right: 0.4vw;
+  z-index: 1;
+}
+
+.lupa{
+  position: absolute;
+  margin-right: 0.4vw;
 }
 
 .progress-bar-verificar {
@@ -616,9 +624,10 @@ a{
 
 .principalPieChart{
   position: absolute;
-  margin: 0;
-  left: 33.3vw;
-  top: 27vh;
+  margin-left: 39.6vw !important;
+  margin-top: -40.2vh;
+  height: 10vh;
+  width: 10vh;
 }
 
 
@@ -1559,7 +1568,6 @@ input {
   margin-top: 8%;
   grid-column: span 8;
   min-width:10vh;
-  height:5vh;
 }
 
 .resultadosListaFuentes {
@@ -1578,7 +1586,6 @@ input {
 }
 
 .resultadosFuenteLogo {
-  width: 60px;
   height: 60px;
   display: flex;
   align-items: center;
@@ -1586,7 +1593,7 @@ input {
 }
 
 .resultadosFuenteLogo img {
-  width: 100%;
+  width: 4vw;
   height: 100%;
   object-fit: contain;
 }
@@ -1633,7 +1640,7 @@ input {
 
 
 .resultadosContenidoPrincipal p{
-  font-size:1.2rem;
+  font-size:0.9rem !important;
 }
 .resultadosBarraLateral {
   grid-column: span 4;

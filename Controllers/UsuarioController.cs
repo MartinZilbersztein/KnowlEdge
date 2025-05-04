@@ -9,32 +9,35 @@ public class UsuarioController : Controller
     [HttpPost]
     public IActionResult CrearCuenta(string nombreUsuario, string mail, string contraseña)
     {
-        int sePudoCrear = Usuarios.CrearCuenta(nombreUsuario, mail, contraseña);
+        /*int sePudoCrear = */
+        Usuarios.CrearCuenta(nombreUsuario, mail, contraseña);
         HeaderViewBag();
-        if (sePudoCrear >= 1)
-        return Json(new{sePudoAcceder=true});
+        /*if (sePudoCrear >= 1)
+            return Json(new { sePudoAcceder = true });
         else
-        return Json(new {sePudoAcceder=false});
+            return Json(new { sePudoAcceder = false });*/
+        return RedirectToAction("Index", "Home");
     }
     [HttpPost]
     public IActionResult AccederCuenta(string mail, string contraseña)
     {
         bool exito = Usuarios.AccederCuenta(mail, contraseña);
         HeaderViewBag();
-        if (exito)  
-        {
+        if (exito)
+        /*{
             return Json(new{sePudoAcceder=true});
         }
         else
-            return Json(new { sePudoAcceder = false});
-        
-        
-        // {return RedirectToAction("Index", "Home");}
-        // else
-        // {
-        //     ViewBag.error = "Correo electrónico o contraseña incorrectos.";
-        //     return View("IniciarSesion");
-        // }
+            return Json(new { sePudoAcceder = false});*/
+
+        {
+            return RedirectToAction("Index", "Home");
+        }
+        else
+        {
+            ViewBag.error = "Correo electrónico o contraseña incorrectos.";
+            return View("IniciarSesion");
+        }
     }
     public IActionResult Registrarse()
     {
@@ -49,7 +52,7 @@ public class UsuarioController : Controller
     public IActionResult Perfil()
     {
         HeaderViewBag();
-        if (Sesion.UsuarioActual.IdUsuario > 0) 
+        if (Sesion.InicioSesion)
         {
             ViewBag.Nombre = Sesion.UsuarioActual.NombreUsuario;
             ViewBag.Apodo = Sesion.UsuarioActual.Apodo;
@@ -75,7 +78,7 @@ public class UsuarioController : Controller
         Sesion.CerrarSesion(Sesion.UsuarioActual);
         Usuarios.EliminarCuenta();
 
-        return Json(new {sePudoCambiar = true});
+        return Json(new { sePudoCambiar = true });
     }
     public IActionResult CerrarSesion()
     {
@@ -87,27 +90,27 @@ public class UsuarioController : Controller
         int sePudoCambiar = Usuarios.CambiarDatos(usuario, nombre, apodo, mail);
         if (sePudoCambiar == 1)
         {
-            ViewBag.ClaseAlerta ="alert alert-success show";
-            ViewBag.Mensaje ="¡Perfil actualizado!";
+            ViewBag.ClaseAlerta = "alert alert-success show";
+            ViewBag.Mensaje = "¡Perfil actualizado!";
         }
         else
         {
-            ViewBag.ClaseAlerta="alert alert-danger show";
-            ViewBag.Mensaje="Error: mail o usuario ya usados por otra persona";
+            ViewBag.ClaseAlerta = "alert alert-danger show";
+            ViewBag.Mensaje = "Error: mail o usuario ya usados por otra persona";
         }
         ViewBag.Nombre = Sesion.UsuarioActual.NombreUsuario;
         ViewBag.Apodo = Sesion.UsuarioActual.Apodo;
         ViewBag.Mail = Sesion.UsuarioActual.Mail;
         HeaderViewBag();
         return View("Perfil");
-        
+
     }
-    
+
     [HttpPost]
     public IActionResult CambiarContraseña(string contraseña)
     {
         HeaderViewBag();
         Usuarios.CambiarContraseña(contraseña);
-        return Json(new {sePudoCambiar = true});
+        return Json(new { sePudoCambiar = true });
     }
 }
