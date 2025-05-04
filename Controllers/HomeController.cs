@@ -46,7 +46,7 @@ public class HomeController : Controller
         resultadosFinales = resultadosFinales.Remove(resultadosFinales.Length - 2);
         return resultadosFinales;
     }
-   
+  
     /*public IActionResult Index()
     {
         HeaderViewBag();

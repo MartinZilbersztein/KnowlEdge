@@ -1558,10 +1558,7 @@ input {
   font-size: 4vh;
   color: white;
 }
-.resultadosPieChart{
-  display:flex;
-  justify-content: end;
-}
+
 
 
 .resultadosFuentes {

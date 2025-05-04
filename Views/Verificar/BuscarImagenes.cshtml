@@ -1,0 +1,10 @@
+@* @if (ViewBag.Imagenes != null)
+{
+    <div style="display: flex; flex-wrap: wrap;">
+        @foreach (var imagen in ViewBag.Items)
+        {
+            <p>@imagen</p>
+        }
+    </div>
+}
+<p>@ViewBag.Error</p> *@

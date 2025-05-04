@@ -65,4 +65,24 @@ public class VerificarController : Controller
         }
         return info;
     }
+    public async Task<ActionResult> BuscarImagenes(string q)
+    {
+        string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
+        Hashtable ht = new Hashtable();
+
+        ht.Add("engine", "google");
+        ht.Add("q", "a Perón le robaron las manos");
+        ht.Add("kl", "ar-es");
+        GoogleSearch search = new GoogleSearch(ht, apiKey);
+        JObject data = search.GetJson();
+        JArray results = (JArray)data["inline_images"];
+        HeaderViewBag();
+        Console.WriteLine(data);
+        
+        // dynamic[] items = results.Select(jv => jv["original"].ToString()).ToArray();
+        // ViewBag.Items = items;
+        // foreach (var item in items) Console.WriteLine(item);
+        return View();
+        
+    }
 }
