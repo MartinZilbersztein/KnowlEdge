@@ -38,15 +38,15 @@ public class VerificarController : Controller
     }
     public dynamic BuscarNoticia(string noticia)
     {
-        /*string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
+        string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
         Hashtable ht = new Hashtable();
 
         ht.Add("engine", "google");
         ht.Add("q", noticia);
         ht.Add("kl", "ar-es");
         GoogleSearch search = new GoogleSearch(ht, apiKey);
-        JObject data = search.GetJson();*/
-        JObject data = SerpAPI.Test(); //Eliminar esta línea y el model cuando usemos las búsquedas reales.
+        JObject data = search.GetJson();
+        //JObject data = SerpAPI.Test(); //Eliminar esta línea y el model cuando usemos las búsquedas reales.
         JArray results = (JArray)data["organic_results"];
         dynamic[] items = results.Select(jv => (dynamic)jv).ToArray();
         List<dynamic> info = new List<dynamic>();
