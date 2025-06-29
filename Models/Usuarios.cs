@@ -14,7 +14,7 @@ namespace KnowlEdge.Models
 
         public Usuarios()
         {
-            
+                
         }
         public Usuarios(int idusuario, string nombreusuario, string? apodo, string mail, string contraseña, DateTime fecharegistro, int idImagen, string? urlImagen, bool administrador)
         {
@@ -75,7 +75,7 @@ namespace KnowlEdge.Models
         }
         public static void AnadirBusqueda()
         {
-            BD.AnadirBusqueda(Sesion.UsuarioActual.IdUsuario);
+            //BD.AnadirBusqueda(Sesion.UsuarioActual.IdUsuario);
         }   
     }
 }

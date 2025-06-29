@@ -10,7 +10,7 @@
       Hay un @ViewBag.veracidad% de coincidencia entre las fuentes consultadas
     </h2>
     <div class="resultadosImagenNoticiaWrapper">
-      <img src="@ViewBag.imagen" alt="@ViewBag.noticia" class="resultadosImagenNoticia" />
+      <img src="@ViewBag.imagenPrincipal" alt="@ViewBag.noticia" class="resultadosImagenNoticia" />
       <div class="resultadosOverlay">
         <div class="tituloNoticia">
           <h3 class="resultadosOverlayTitulo">@ViewBag.noticia</h3>
@@ -50,6 +50,13 @@
   <div class="barra-lateral">
     <h2>Noticias</h2>
     <div class="debates">
+      @foreach (var r in ViewBag.Relacionadas){
+       <div class="tarjeta-debate">
+          <img src=@r.logo> 
+          <h3>título de prueba</h3>
+          <a href=@r.link><button>Ver más</button> </a>
+        </div>
+      }
       <div class="tarjeta-debate">
         <img
           src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP.v902--_SgFJ2qY3ejClBZwHaJY%26pid%3DApi&f=1&ipt=9628ea4ec57e54929b95ca861b41bc03eb665f4ec1953382ec28362dc3bd67a5&ipo=images"

@@ -6,7 +6,7 @@ namespace KnowlEdge.Models
 {
     public static class BD
     {
-        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;Trusted_Connection=true";
+        private static string _connectionString { get; set; } = @"Server=localhost;Database=Knowl Edge;User Id=sa;Password=";
         //FUENTES
         public static List<Fuentes> ObtenerFuentes(string? pTema = null)
         {
@@ -141,14 +141,14 @@ namespace KnowlEdge.Models
             return usuarios;
         }
 
-        public static void AnadirBusqueda(int idUsuario)
+        /*public static void AnadirBusqueda(int idUsuario)
         {
             using (SqlConnection db = new SqlConnection(_connectionString))
             {
                 string sql = "SP_AnadirBusqueda";
                 db.Execute(sql, new {IdUsuario = idUsuario});
             }
-        }
+        }*/
 
 
 
