@@ -67,7 +67,13 @@ public static class GeminiAPI
 
     public static async Task<string> GenerarBusqueda(dynamic[] resultados, string noticia)
     {
-        string prompt = $"Considerando la noticia que te voy a enviar junto con sus resultados, creá una búsqueda de Google que esté relacionada a la noticia difundida, sea o no real. La noticia es {noticia}. Es solo una búsqueda, no lo mandes como un array. Puede ser general, no necesariamente se debe vincular de forma estrecha con la búsqueda realizada. La búsqueda debe ser SIMPLE, algo que haría un humano";
+        string prompt = $"Considerando la noticia que te voy a enviar junto con sus resultados, creá una búsqueda de Google que esté relacionada a la noticia difundida, sea o no real. La noticia es {noticia}. Es solo una búsqueda, no lo mandes como un array. Puede ser general, no necesariamente se debe vincular de forma estrecha con la búsqueda realizada. Por ejemplo, si la noticia que te envío es una sobre un equipo de fútbol en un contexto en particular, las demás noticias pueden estar relacionadas a otros equipos. La búsqueda debe ser SIMPLE, algo que haría un humano";
+        string texto = await GenerarTexto(prompt);
+        return texto;
+    }
+    public static async Task<string> GenerarBusquedaImagenPrincipal(string noticia)
+    {
+        string prompt = "Te voy a enviar una noticia. Quiero que la simplifiques de tal forma que, al buscar en Google, se pueda obtener una imagen clave para poder mostrar relacionada a la noticia. Es necesario que, si se muestra el título original de la noticia y la imagen conseguida, se pueda ver que combinan bien. Es importante que sea lo suficientemente simple como para poder obtener una imagen con una API para obtener imágenes. Lo que generes no debe ser igual a la noticia, solo lo suficientemente simple -aunque no sea lo mismo ni refiera a lo mismo- para poder obtener una imagen que cuadre con la noticia. Enviá la búsqueda como UN string -sin nada más, solo la búsqueda generada, sin ningún tipo más de texto, por ejemplo, 'Leandro Paredes', sin nada más de texto-, ya que será directamente utilizada para obtener una imagen. La noticia es " + noticia;
         string texto = await GenerarTexto(prompt);
         return texto;
     }

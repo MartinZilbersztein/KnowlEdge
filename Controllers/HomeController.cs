@@ -22,7 +22,7 @@ public class HomeController : Controller
      public IActionResult Index()
      {
         HeaderViewBag();
-        ViewBag.Temas = Temas.ListarTemas();
+        // ViewBag.Temas = Temas.ListarTemas();
         // ViewBag.Noticias = Noticias.ListarNoticiasFrecuentes();
         return View();
      }
