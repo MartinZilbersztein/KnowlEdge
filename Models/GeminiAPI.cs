@@ -8,7 +8,7 @@ using Newtonsoft.Json.Linq;
 
 public static class GeminiAPI
 {
-    private static readonly string apiKey = "AIzaSyCJ4F8gqdVGzCSolEnED83CWU9RtkW0fZU";
+    private static readonly string apiKey = "AIzaSyA3iJfkkALux9-y9A9u63aty4RlPcQu8gA";
 
 
     public static async Task<string> GenerarTexto(string prompt)
@@ -43,6 +43,7 @@ public static class GeminiAPI
             var responseJson = await response.Content.ReadAsStringAsync();
 
             dynamic resultado = JsonConvert.DeserializeObject(responseJson);
+            Console.WriteLine(resultado);
             string texto = resultado.candidates[0].content.parts[0].text;
             Console.WriteLine(texto);
 
