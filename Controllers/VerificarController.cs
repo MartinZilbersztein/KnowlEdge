@@ -55,7 +55,8 @@ public class VerificarController : Controller
     }
     public dynamic BuscarNoticia(string noticia)
     {
-        string apiKey = "3343bbf26add0d013f8b6b60e543e88d15d12473193b63af843d4c1aa0162948";
+        string[] apiKeys = { "3343bbf26add0d013f8b6b60e543e88d15d12473193b63af843d4c1aa0162948", "añadir mas aca" };
+        string apiKey = apiKeys[0];
         Hashtable ht = new Hashtable();
 
         ht.Add("engine", "google");
