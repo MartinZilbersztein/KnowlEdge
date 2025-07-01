@@ -651,7 +651,7 @@ a{
   font-size: 5vw;
   font-weight: bold;
   color: #FFFFFF;
-  text-shadow: 1px 1px 5px black;
+  text-shadow: 1px 1px 4px black;
 }
 
 .card-text {

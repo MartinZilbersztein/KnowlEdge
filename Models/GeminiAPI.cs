@@ -9,13 +9,15 @@ using Newtonsoft.Json.Linq;
 public static class GeminiAPI
 {
     private static readonly string apiKey = "AIzaSyA3iJfkkALux9-y9A9u63aty4RlPcQu8gA";
+    private static readonly string flash = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={apiKey}";
+    private static readonly string flash_lite = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-lite:generateContent?key={apiKey}";
 
 
     public static async Task<string> GenerarTexto(string prompt)
     {
         using (var client = new HttpClient())
         {
-            string url = $"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={apiKey}";
+            string url = flash_lite;
 
             var requestBody = new
             {

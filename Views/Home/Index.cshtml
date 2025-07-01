@@ -117,7 +117,7 @@
     <div id="carouselPolitica" class="carousel">
         <div class="carousel-inner" id="carousel-inner-politica">
             <div class="carousel-item active">
-                <a href='@Url.Action("VerificarNoticia", "Verificar", new {noticia = "Israel ataca a Irán"})'>
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Israel ataca a Irán" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
                             <img src="https://dims.apnews.com/dims4/default/1462e9f/2147483647/strip/true/crop/4093x2728+0+0/resize/599x399!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F09%2F69%2F0c5a4481bd2548c818961b58fb69%2F8d9620c69f9243bd87ea622fea249148"
@@ -131,38 +131,53 @@
                 </a>
             </div>
             <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar", new {noticia = "Inflación del 8% mensual en junio en Argentina"})'>
+                <a
+                    href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Inflación del 8% mensual en junio en Argentina" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
                             <img src="/images/johnisrael.jpg" alt="Imagen principal" class="card-image">
                             <h2 class="card-title">Inflación del 8%</h2>
                         </div>
                         <div class="progress-bar">
-                            <div class="progress" style="width: 0%"></div>
+                            <div class="progress" style="width: 12%"></div>
                         </div>
                     </div>
                 </a>
             </div>
             <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
+                <a
+                    href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Recesión de la clase media en Argentina" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
                             <img src="/images/Perón.jpeg" alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
+                            <h2 class="card-title">Recesión de la clase media</h2>
                         </div>
                         <div class="progress-bar">
-                            <div class="progress" style="width: 0%"></div>
+                            <div class="progress" style="width: 97%"></div>
                         </div>
                     </div>
                 </a>
             </div>
             <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Perón ocultó a los Nazis" })'>
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="/images/Perón.jpeg" alt="Imagen principal" class="card-image">
+                            <h2 class="card-title">Perón ocultó a los Nazis</h2>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Renunció Trump" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
                             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1024%2Fcpsprodpb%2F13FCD%2Fproduction%2F_130896818_donaldtrumpfullmugshot.jpg&f=1&nofb=1&ipt=0b4ec6395f71f19527a17b246430a8b5c3ed01ddd61403782a0f11307c448750&ipo=images"
                                 alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
+                            <h2 class="card-title">Renunció Trump</h2>
                         </div>
                         <div class="progress-bar">
                             <div class="progress" style="width: 0%"></div>
@@ -171,24 +186,12 @@
                 </a>
             </div>
             <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "como clickeaste esto" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
-                            <img src="/images/johnisrael.jpg" alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
-                    <div class="card">
-                        <div class="card-image-wrapper">
-                            <img src="/images/johnisrael.jpg" alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
+                            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1024%2Fcpsprodpb%2F13FCD%2Fproduction%2F_130896818_donaldtrumpfullmugshot.jpg&f=1&nofb=1&ipt=0b4ec6395f71f19527a17b246430a8b5c3ed01ddd61403782a0f11307c448750&ipo=images"
+                                alt="Imagen principal" class="card-image">
+                            <h2 class="card-title"></h2>
                         </div>
                         <div class="progress-bar">
                             <div class="progress" style="width: 0%"></div>
@@ -211,13 +214,52 @@
     <h2 class="tituloCategoria">Deportes</h2>
     <div id="carouselDeportes" class="carousel">
         <div class="carousel-inner" id="carousel-inner-deportes">
-            <div class="carousel-item active">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
+            <div class="carousel-item">
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Salas jugará en River" })'>
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="/images/johnisrael.jpg" alt="Imagen principal" class="card-image">
+                            <h2 class="card-title">Salas jugará en River</h2>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 100%"></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Fluminense eliminó al Inter" })'>
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="/images/johnisrael.jpg" alt="Imagen principal" class="card-image">
+                            <h2 class="card-title">Fluminense eliminó al Inter</h2>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "El PSG le ganó al Inter" })'>
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="/images/Perón.jpeg" alt="Imagen principal" class="card-image">
+                            <h2 class="card-title">El PSG le gano al Inter</h2>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="carousel-item">
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Flamengo venció al Bayern" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
                             <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1024%2Fcpsprodpb%2F13FCD%2Fproduction%2F_130896818_donaldtrumpfullmugshot.jpg&f=1&nofb=1&ipt=0b4ec6395f71f19527a17b246430a8b5c3ed01ddd61403782a0f11307c448750&ipo=images"
                                 alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
+                            <h2 class="card-title">Flamengo venció al Bayern</h2>
                         </div>
                         <div class="progress-bar">
                             <div class="progress" style="width: 0%"></div>
@@ -226,11 +268,11 @@
                 </a>
             </div>
             <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Se cancela PSG vs. Bayern" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
                             <img src="/images/johnisrael.jpg" alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
+                            <h2 class="card-title">Se cancela PSG vs. Bayern</h2>
                         </div>
                         <div class="progress-bar">
                             <div class="progress" style="width: 0%"></div>
@@ -239,51 +281,11 @@
                 </a>
             </div>
             <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
+                <a href='@Url.Action("VerificarNoticia", "Verificar", new { noticia = "Paredes vuelve a Boca" })'>
                     <div class="card">
                         <div class="card-image-wrapper">
                             <img src="/images/Perón.jpeg" alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
-                    <div class="card">
-                        <div class="card-image-wrapper">
-                            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fichef.bbci.co.uk%2Fnews%2F1024%2Fcpsprodpb%2F13FCD%2Fproduction%2F_130896818_donaldtrumpfullmugshot.jpg&f=1&nofb=1&ipt=0b4ec6395f71f19527a17b246430a8b5c3ed01ddd61403782a0f11307c448750&ipo=images"
-                                alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
-                    <div class="card">
-                        <div class="card-image-wrapper">
-                            <img src="/images/johnisrael.jpg" alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 0%"></div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="carousel-item">
-                <a href='@Url.Action("VerificarNoticia", "Verificar")'>
-                    <div class="card">
-                        <div class="card-image-wrapper">
-                            <img src="/images/Perón.jpeg" alt="Imagen principal" class="card-image">
-                            <h2 class="card-title">Ganó Trump</h2>
+                            <h2 class="card-title">Paredes vuelve a Boca</h2>
                         </div>
                         <div class="progress-bar">
                             <div class="progress" style="width: 0%"></div>
