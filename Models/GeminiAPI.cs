@@ -8,7 +8,7 @@ using Newtonsoft.Json.Linq;
 
 public static class GeminiAPI
 {
-    private static readonly string apiKey = "AIzaSyCJ4F8gqdVGzCSolEnED83CWU9RtkW0fZU";
+    private static readonly string apiKey = "AIzaSyA3iJfkkALux9-y9A9u63aty4RlPcQu8gA";
 
 
     public static async Task<string> GenerarTexto(string prompt)
