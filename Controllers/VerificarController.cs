@@ -34,30 +34,15 @@ public class VerificarController : Controller
         Console.WriteLine("la busqueda simplificada es " + busquedaImagenPrincipal);
         string imagen = await CustomSearchAPI.BuscarImagen(noticia);
         string[] imagenNoticiasRelacionadas = new string[noticiasRelacionadas.Length];
-        for (int i = 0; i < noticiasRelacionadas.Length-1; i++)
-        {
-           Console.WriteLine(noticiasRelacionadas[i].Nombre);
-           imagenNoticiasRelacionadas[i] = CustomSearchAPI.BuscarImagen(noticiasRelacionadas[i].Nombre).Result; 
-        } 
-        ViewBag.imagenNoticiasRelacionadas = imagenNoticiasRelacionadas;
-        Console.WriteLine("la imagen es " + imagen);
-        ViewBag.imagenPrincipal = imagen;
+        // for (int i = 0; i < noticiasRelacionadas.Length-1; i++)
+        // {
+        //    Console.WriteLine(noticiasRelacionadas[i].Nombre);
+        //    imagenNoticiasRelacionadas[i] = CustomSearchAPI.BuscarImagen(noticiasRelacionadas[i].Nombre).Result; 
+        // } 
+        // ViewBag.imagenNoticiasRelacionadas = imagenNoticiasRelacionadas;
+        // Console.WriteLine("la imagen es " + imagen);
+        // ViewBag.imagenPrincipal = imagen;
         return View();
-    }
-
-    public IActionResult VeryFakearNoticia(int id)
-    {
-        ViewBag.veracidad = VeryfakearNoticia.veracidad[id];
-        ViewBag.imagenPrincipal = VeryfakearNoticia.imagenPrincipal[id];
-        ViewBag.noticia = VeryfakearNoticia.noticia[id];
-        dynamic[] resultados = new dynamic[11];
-        for (int i = 0; i < 11; i++) resultados[i] = VeryfakearNoticia.resultados[id, i];
-        ViewBag.resultados = resultados;
-        dynamic[] relacionadas = new dynamic[11];
-        for (int i = 0; i < 11; i++) relacionadas[i] = VeryfakearNoticia.relacionadas[id, i];
-        ViewBag.Relacionadas = VeryfakearNoticia.relacionadas;
-        HeaderViewBag();
-        return View("VerificarNoticia");
     }
 
     public void HeaderViewBag()

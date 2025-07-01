@@ -7,13 +7,13 @@ if (document.querySelector('.carousel')) {
     var scrollPositionPolitica = 0;
     var scrollPositionDeportes = 0;
     $('#politica-next').on('click', function () {
-      if (scrollPositionPolitica < (carouselWidth - (cardWidth * 5))) {
+      if (scrollPositionPolitica < (carouselWidth - (cardWidth * 6))) {
         $('#politica-prev').prop('disabled', false);
         console.log('next');
         scrollPositionPolitica = scrollPositionPolitica + cardWidth;
         $('#carousel-inner-politica').animate({ scrollLeft: scrollPositionPolitica }, 600)
       }
-      if (scrollPositionPolitica >= (carouselWidth - (cardWidth * 5))) {
+      if (scrollPositionPolitica >= (carouselWidth - (cardWidth * 6))) {
         $('#politica-next').prop('disabled', true);
       }
     });
