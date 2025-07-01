@@ -43,6 +43,7 @@ public static class GeminiAPI
             var responseJson = await response.Content.ReadAsStringAsync();
 
             dynamic resultado = JsonConvert.DeserializeObject(responseJson);
+            Console.WriteLine(resultado);
             string texto = resultado.candidates[0].content.parts[0].text;
             Console.WriteLine(texto);
 
