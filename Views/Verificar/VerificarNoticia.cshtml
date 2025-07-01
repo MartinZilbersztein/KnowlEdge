@@ -49,11 +49,11 @@
   <div class="barra-lateral">
     <h2>Noticias</h2>
     <div class="debates">
-      @foreach (var r in ViewBag.Relacionadas){
+      @for (int i = 0; i < @ViewBag.relacionadas.Length-1; i++){
        <div class="tarjeta-debate">
-          <img src=@r.Nombre> 
-          <h3>@r.Nombre</h3>
-          <a href=@r.Link><button>Ver más</button> </a>
+          <img src=@ViewBag.ImagenNoticiasRelacionadas[i]> 
+          <h3>@ViewBag.relacionadas[i].Nombre</h3>
+          <a href=@ViewBag.relacionadas[i].Link><button>Ver más</button> </a>
         </div>
       } 
     </div>
