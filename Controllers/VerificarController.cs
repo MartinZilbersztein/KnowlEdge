@@ -38,6 +38,21 @@ public class VerificarController : Controller
         return View();
     }
 
+    public IActionResult VeryFakearNoticia(int id)
+    {
+        ViewBag.veracidad = VeryfakearNoticia.veracidad[id];
+        ViewBag.imagenPrincipal = VeryfakearNoticia.imagenPrincipal[id];
+        ViewBag.noticia = VeryfakearNoticia.noticia[id];
+        dynamic[] resultados = new dynamic[11];
+        for (int i = 0; i < 11; i++) resultados[i] = VeryfakearNoticia.resultados[id, i];
+        ViewBag.resultados = resultados;
+        dynamic[] relacionadas = new dynamic[11];
+        for (int i = 0; i < 11; i++) relacionadas[i] = VeryfakearNoticia.relacionadas[id, i];
+        ViewBag.Relacionadas = VeryfakearNoticia.relacionadas;
+        HeaderViewBag();
+        return View("VerificarNoticia");
+    }
+
     public void HeaderViewBag()
     {
         ViewBag.InicioSesion = false;
@@ -59,31 +74,31 @@ public class VerificarController : Controller
         JArray results;
         dynamic[] items;
         try
-{
-    JObject data = search.GetJson();
-    if (data["organic_results"] == null)
-    {
-        Console.WriteLine("No hay resultados en 'organic_results'.");
-        return new List<dynamic>();
-    }
+        {
+            JObject data = search.GetJson();
+            if (data["organic_results"] == null)
+            {
+                Console.WriteLine("No hay resultados en 'organic_results'.");
+                return new List<dynamic>();
+            }
 
-    results = (JArray)data["organic_results"];
-    items = results.Select(jv => (dynamic)jv).ToArray();
-    // Resto del procesamiento...
-}
-catch (SerpApi.SerpApiSearchException ex)
-{
-    Console.WriteLine($"Error en SerpApi: {ex.Message}");
-    return new List<dynamic>();
-}
-catch (Exception ex)
-{
-    Console.WriteLine($"Error inesperado: {ex.Message}");
-    return new List<dynamic>();
-}
-        
-        
-        
+            results = (JArray)data["organic_results"];
+            items = results.Select(jv => (dynamic)jv).ToArray();
+            // Resto del procesamiento...
+        }
+        catch (SerpApi.SerpApiSearchException ex)
+        {
+            Console.WriteLine($"Error en SerpApi: {ex.Message}");
+            return new List<dynamic>();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error inesperado: {ex.Message}");
+            return new List<dynamic>();
+        }
+
+
+
         /*JObject data = search.GetJson();
         Console.WriteLine("llegó a buscar");
         //JObject data = SerpAPI.Test(); //Eliminar esta línea y el model cuando usemos las búsquedas reales.
@@ -91,34 +106,34 @@ catch (Exception ex)
         dynamic[] items = results.Select(jv => (dynamic)jv).ToArray();*/
         List<dynamic> info = new List<dynamic>();
         foreach (dynamic item in items)
-{
-    try
-    {
-        string link = item.link.ToString();
-        if (!(link.Substring(8, 15) == "www.youtube.com" ||
-              link.Substring(8, 14) == "www.tiktok.com" ||
-              link.Substring(8, 15) == "www.twitter.com" ||
-              link.Substring(8, 9) == "www.x.com" ||
-              link.Substring(8, 16) == "www.facebook.com" ||
-              link.Substring(8, 17) == "www.instagram.com"))
         {
-            Console.WriteLine("entró a objeto");
-            dynamic objeto = new System.Dynamic.ExpandoObject();
-            objeto.link = link;
+            try
+            {
+                string link = item.link.ToString();
+                if (!(link.Substring(8, 15) == "www.youtube.com" ||
+                      link.Substring(8, 14) == "www.tiktok.com" ||
+                      link.Substring(8, 15) == "www.twitter.com" ||
+                      link.Substring(8, 9) == "www.x.com" ||
+                      link.Substring(8, 16) == "www.facebook.com" ||
+                      link.Substring(8, 17) == "www.instagram.com"))
+                {
+                    Console.WriteLine("entró a objeto");
+                    dynamic objeto = new System.Dynamic.ExpandoObject();
+                    objeto.link = link;
 
-            // Manejar potencial null o errores en "favicon"
-            objeto.logo = item.favicon != null ? item.favicon.ToString() : "undefined";
+                    // Manejar potencial null o errores en "favicon"
+                    objeto.logo = item.favicon != null ? item.favicon.ToString() : "undefined";
 
-            info.Add(objeto);
+                    info.Add(objeto);
+                }
+            }
+            catch (Exception ex)
+            {
+                // Registrar el error y continuar con el siguiente elemento
+                Console.WriteLine($"Error procesando el elemento: {ex.Message}");
+                Console.WriteLine($"Stack Trace: {ex.StackTrace}");
+            }
         }
-    }
-    catch (Exception ex)
-    {
-        // Registrar el error y continuar con el siguiente elemento
-        Console.WriteLine($"Error procesando el elemento: {ex.Message}");
-        Console.WriteLine($"Stack Trace: {ex.StackTrace}");
-    }
-} 
 
         return info;
     }
