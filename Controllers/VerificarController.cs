@@ -49,7 +49,7 @@ public class VerificarController : Controller
     }
     public dynamic BuscarNoticia(string noticia)
     {
-        string apiKey = "15b5e8053628f8fc02a39c66f7c0477deb7d02b5205344af307e329225b7bd56";
+        string apiKey = "3343bbf26add0d013f8b6b60e543e88d15d12473193b63af843d4c1aa0162948";
         Hashtable ht = new Hashtable();
 
         ht.Add("engine", "google");
@@ -91,22 +91,34 @@ catch (Exception ex)
         dynamic[] items = results.Select(jv => (dynamic)jv).ToArray();*/
         List<dynamic> info = new List<dynamic>();
         foreach (dynamic item in items)
+{
+    try
+    {
+        string link = item.link.ToString();
+        if (!(link.Substring(8, 15) == "www.youtube.com" ||
+              link.Substring(8, 14) == "www.tiktok.com" ||
+              link.Substring(8, 15) == "www.twitter.com" ||
+              link.Substring(8, 9) == "www.x.com" ||
+              link.Substring(8, 16) == "www.facebook.com" ||
+              link.Substring(8, 17) == "www.instagram.com"))
         {
-            string link = item.link.ToString();
-            if (!(link.Substring(8, 15) == "www.youtube.com" ||
-            link.Substring(8, 14) == "www.tiktok.com" ||
-            link.Substring(8, 15) == "www.twitter.com" ||
-            link.Substring(8, 9) == "www.x.com" ||
-            link.Substring(8, 16) == "www.facebook.com" ||
-            link.Substring(8, 17) == "www.instagram.com"))
-            {
-                Console.WriteLine("entró a objeto");
-                dynamic objeto = new System.Dynamic.ExpandoObject();
-                objeto.link = link;
-                objeto.logo = item.favicon.ToString();
-                info.Add(objeto);
-            }
+            Console.WriteLine("entró a objeto");
+            dynamic objeto = new System.Dynamic.ExpandoObject();
+            objeto.link = link;
+
+            // Manejar potencial null o errores en "favicon"
+            objeto.logo = item.favicon != null ? item.favicon.ToString() : "undefined";
+
+            info.Add(objeto);
         }
+    }
+    catch (Exception ex)
+    {
+        // Registrar el error y continuar con el siguiente elemento
+        Console.WriteLine($"Error procesando el elemento: {ex.Message}");
+        Console.WriteLine($"Stack Trace: {ex.StackTrace}");
+    }
+} 
 
         return info;
     }
