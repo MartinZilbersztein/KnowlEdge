@@ -8,7 +8,7 @@ using Newtonsoft.Json.Linq;
 
 public static class GeminiAPI
 {
-    private static readonly string apiKey = "AIzaSyBMbf3Q0mObG9gQCbAhbqq7-2U8Unffdk4";
+    private static readonly string apiKey = "AIzaSyCJ4F8gqdVGzCSolEnED83CWU9RtkW0fZU";
 
 
     public static async Task<string> GenerarTexto(string prompt)
@@ -44,6 +44,7 @@ public static class GeminiAPI
 
             dynamic resultado = JsonConvert.DeserializeObject(responseJson);
             string texto = resultado.candidates[0].content.parts[0].text;
+            Console.WriteLine(texto);
 
             return texto;
         }
@@ -53,7 +54,6 @@ public static class GeminiAPI
     public static async Task<dynamic[]> GenerarJson(string prompt, List<dynamic> info, string noticia)
     {
         foreach (dynamic item in info) prompt += "link: " + item.link + ", logo: " + item.logo + ", ";
-
         JArray array = JArray.Parse(await GenerarTexto(prompt));
         dynamic[] items = array.Select(jv => (dynamic)jv).ToArray();
         return items;
