@@ -33,7 +33,13 @@ public class VerificarController : Controller
         string busquedaImagenPrincipal = GeminiAPI.GenerarBusquedaImagenPrincipal(noticia).Result;
         Console.WriteLine("la busqueda simplificada es " + busquedaImagenPrincipal);
         string imagen = await CustomSearchAPI.BuscarImagen(noticia);
-        Console.WriteLine(imagen);
+        string[] imagenNoticiasRelacionadas = new string[noticiasRelacionadas.Length];
+        for (int i = 0; i < noticiasRelacionadas.Length-1; i++)
+        {
+           Console.WriteLine(noticiasRelacionadas[i].Nombre);
+           imagenNoticiasRelacionadas[i] = CustomSearchAPI.BuscarImagen(noticiasRelacionadas[i].Nombre).Result; 
+        } 
+        ViewBag.imagenNoticiasRelacionadas = imagenNoticiasRelacionadas;
         Console.WriteLine("la imagen es " + imagen);
         ViewBag.imagenPrincipal = imagen;
         return View();
