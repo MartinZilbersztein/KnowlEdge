@@ -34,14 +34,13 @@ public class VerificarController : Controller
         Console.WriteLine("la busqueda simplificada es " + busquedaImagenPrincipal);
         string imagen = await CustomSearchAPI.BuscarImagen(noticia);
         string[] imagenNoticiasRelacionadas = new string[noticiasRelacionadas.Length];
-        // for (int i = 0; i < noticiasRelacionadas.Length-1; i++)
-        // {
-        //    Console.WriteLine(noticiasRelacionadas[i].Nombre);
-        //    imagenNoticiasRelacionadas[i] = CustomSearchAPI.BuscarImagen(noticiasRelacionadas[i].Nombre).Result; 
-        // } 
-        // ViewBag.imagenNoticiasRelacionadas = imagenNoticiasRelacionadas;
+        Task<string>[] tareas = noticiasRelacionadas
+        .Select(n => (Task<string>)CustomSearchAPI.BuscarImagen((string)n.Nombre))
+        .ToArray();
+        imagenNoticiasRelacionadas = await Task.WhenAll(tareas);
+        ViewBag.imagenNoticiasRelacionadas = imagenNoticiasRelacionadas;
         // Console.WriteLine("la imagen es " + imagen);
-        // ViewBag.imagenPrincipal = imagen;
+        ViewBag.imagenPrincipal = imagen;
         return View();
     }
 
