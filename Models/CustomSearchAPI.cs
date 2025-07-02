@@ -9,8 +9,8 @@ namespace KnowlEdge.Models
     public static class CustomSearchAPI
     {
         private const string apiUrl = "https://www.googleapis.com/customsearch/v1";
-        private const string cx = "238e56bf2e6cd4cc6";
-        private static string[] apiKeys = { "AIzaSyA4_RRbDkmOqkBvhXKl1LFUdXLmoIyfKbM", "" };
+        private const string cx = "d0b9359fa1ac3454d";
+        private static string[] apiKeys = { "AIzaSyA4_RRbDkmOqkBvhXKl1LFUdXLmoIyfKbM", "67266bd5d6ce3b58e5d777d83a24b7d00a853e4859690d92518d611f8e4f32d6", "AIzaSyDfxzkbl15EiDkfKdEr4BCrYJRTa1d3bZo", "AIzaSyCUDrwAhagwX70bOJdjut2vOva3ujMsucQ", "AIzaSyAmU4h7ELIECtyhQw48FCMLud5ToAHGdtM", "AIzaSyD6Ox1aYBBGu6pJ2np58bFNJ2SV-OyhslQ", "AIzaSyA1weFU0G1zIIRGO4sN1pf6Q7rQhNzzLa0", "AIzaSyARisSDgt55wkz7V-nDeAfhg3Hhoe35aaQ", "AIzaSyDvp_AFTMNm9u-O07pI330kKT6KxnDqnxo", "AIzaSyC-axoFrggrPBX0O03G8z5YzQtwd7eotPo", "AIzaSyDzNq3e_baelaRJ5rs2WBU-oeamvZarg8o" };
         private static string apiKey = apiKeys[0];
         public static async Task<string> BuscarImagen(string query)
         {
@@ -18,8 +18,8 @@ namespace KnowlEdge.Models
             {
                 using var httpClient = new HttpClient();
                 var requestUri = $"{apiUrl}?cx={cx}&key={apiKey}&q={query}&searchType=image&imgType=photo";
-
                 var response = await httpClient.GetAsync(requestUri);
+                
                 response.EnsureSuccessStatusCode();
                 string jsonResponse = await response.Content.ReadAsStringAsync();
                 JObject content = JObject.Parse(jsonResponse);

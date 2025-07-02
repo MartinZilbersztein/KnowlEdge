@@ -27,12 +27,16 @@ public class VerificarController : Controller
         //Usuarios.AnadirBusqueda();
         string busqueda = GeminiAPI.GenerarBusqueda(resultados, noticia).Result;
         var relacionadas = BuscarNoticia(busqueda);
-        dynamic[] noticiasRelacionadas = GeminiAPI.GenerarJson("Te voy a mandar enlaces de noticias. Elegí algunas y devolveme un array de objetos que contenga los atributos Nombre (de la noticia -no hace falta que sea muy general, e intentá que no se repita noticia tras noticia-) y una imagen que la caracterice, debe ser un link a una imagen real. Además, devolvé el atributo Link, con el enlace a la noticia. No tomes en consideración páginas como Wikipedia, del estilo de 'enciclopedia'. La noticia es " + busqueda + " y las noticias son:", relacionadas, busqueda).Result;
+        dynamic[] noticiasRelacionadas = GeminiAPI.GenerarJson("Te voy a mandar enlaces de noticias. Elegí algunas y devolveme un array de objetos que contenga los atributos Nombre (de la noticia -no hace falta que sea muy general, e intentá que no se repita noticia tras noticia-) y una imagen que la caracterice, debe ser un link a una imagen real. Además, devolvé el atributo Link, con el enlace a la noticia, TODO EN ESPAÑOL. No tomes en consideración páginas como Wikipedia, del estilo de 'enciclopedia'. La noticia es " + busqueda + " y las noticias son:", relacionadas, busqueda).Result;
+        dynamic[] noticiasRelacionadasAcortado;
         ViewBag.Relacionadas = noticiasRelacionadas;
         string busquedaImagenPrincipal = GeminiAPI.GenerarBusquedaImagenPrincipal(noticia).Result;
         string imagen = await CustomSearchAPI.BuscarImagen(noticia);
-        string[] imagenNoticiasRelacionadas = new string[noticiasRelacionadas.Length];
-        Task<string>[] tareas = noticiasRelacionadas
+        if (noticiasRelacionadas.Length > 5) noticiasRelacionadasAcortado = noticiasRelacionadas.Take(5).ToArray();
+        else noticiasRelacionadasAcortado = noticiasRelacionadas;
+        string[] imagenNoticiasRelacionadas = new string[noticiasRelacionadasAcortado.Length];
+        
+        Task<string>[] tareas = noticiasRelacionadasAcortado
         .Select(n => (Task<string>)CustomSearchAPI.BuscarImagen((string)n.Nombre))
         .ToArray();
         imagenNoticiasRelacionadas = await Task.WhenAll(tareas);
@@ -52,7 +56,7 @@ public class VerificarController : Controller
     }
     public dynamic BuscarNoticia(string noticia)
     {
-        string[] apiKeys = { "3343bbf26add0d013f8b6b60e543e88d15d12473193b63af843d4c1aa0162948", "añadir mas aca" };
+        string[] apiKeys = { "3343bbf26add0d013f8b6b60e543e88d15d12473193b63af843d4c1aa0162948", "3822535b1e6c9fa90a6a58220476a64d31caec63e0e0630db57af920d16272c8","67266bd5d6ce3b58e5d777d83a24b7d00a853e4859690d92518d611f8e4f32d6", "758f54fe73c3eb95ad8b3805c519c9abb1a80e06256a45783810e276fa99ba0b" };
         string apiKey = apiKeys[0];
         Hashtable ht = new Hashtable();
 

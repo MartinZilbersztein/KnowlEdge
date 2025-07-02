@@ -61,12 +61,6 @@ public static class GeminiAPI
         dynamic[] items = array.Select(jv => (dynamic)jv).ToArray();
         return items;
     }
-    public static async Task<string> GenerarImagen(string noticia)
-    {
-        string prompt = $"Esta es la búsqueda de la noticia:{noticia} . Devolveme un link de una imagen correspondiente al caso";
-        string link = await GenerarTexto(prompt);
-        return link;
-    }
 
     public static async Task<string> GenerarBusqueda(dynamic[] resultados, string noticia)
     {
