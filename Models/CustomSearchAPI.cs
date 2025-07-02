@@ -10,7 +10,7 @@ namespace KnowlEdge.Models
     {
         private const string apiUrl = "https://www.googleapis.com/customsearch/v1";
         private const string cx = "238e56bf2e6cd4cc6";
-        private const string apiKey = "AIzaSyCJ4F8gqdVGzCSolEnED83CWU9RtkW0fZU";
+        private const string apiKey = "AIzaSyA4_RRbDkmOqkBvhXKl1LFUdXLmoIyfKbM";
         public static async Task<string> BuscarImagen(string query)
         {
             try
