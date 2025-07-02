@@ -26,12 +26,10 @@ public class VerificarController : Controller
         HeaderViewBag();
         //Usuarios.AnadirBusqueda();
         string busqueda = GeminiAPI.GenerarBusqueda(resultados, noticia).Result;
-        Console.WriteLine(busqueda);
         var relacionadas = BuscarNoticia(busqueda);
         dynamic[] noticiasRelacionadas = GeminiAPI.GenerarJson("Te voy a mandar enlaces de noticias. Elegí algunas y devolveme un array de objetos que contenga los atributos Nombre (de la noticia -no hace falta que sea muy general, e intentá que no se repita noticia tras noticia-) y una imagen que la caracterice, debe ser un link a una imagen real. Además, devolvé el atributo Link, con el enlace a la noticia. No tomes en consideración páginas como Wikipedia, del estilo de 'enciclopedia'. La noticia es " + busqueda + " y las noticias son:", relacionadas, busqueda).Result;
         ViewBag.Relacionadas = noticiasRelacionadas;
         string busquedaImagenPrincipal = GeminiAPI.GenerarBusquedaImagenPrincipal(noticia).Result;
-        Console.WriteLine("la busqueda simplificada es " + busquedaImagenPrincipal);
         string imagen = await CustomSearchAPI.BuscarImagen(noticia);
         string[] imagenNoticiasRelacionadas = new string[noticiasRelacionadas.Length];
         Task<string>[] tareas = noticiasRelacionadas
@@ -39,7 +37,6 @@ public class VerificarController : Controller
         .ToArray();
         imagenNoticiasRelacionadas = await Task.WhenAll(tareas);
         ViewBag.imagenNoticiasRelacionadas = imagenNoticiasRelacionadas;
-        // Console.WriteLine("la imagen es " + imagen);
         ViewBag.imagenPrincipal = imagen;
         return View();
     }

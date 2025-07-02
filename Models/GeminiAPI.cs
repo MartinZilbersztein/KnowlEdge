@@ -81,6 +81,3 @@ public static class GeminiAPI
         return texto;
     }
 }
-
-
-
