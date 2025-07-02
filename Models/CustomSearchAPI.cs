@@ -10,7 +10,8 @@ namespace KnowlEdge.Models
     {
         private const string apiUrl = "https://www.googleapis.com/customsearch/v1";
         private const string cx = "238e56bf2e6cd4cc6";
-        private const string apiKey = "AIzaSyA4_RRbDkmOqkBvhXKl1LFUdXLmoIyfKbM";
+        private static string[] apiKeys = { "AIzaSyA4_RRbDkmOqkBvhXKl1LFUdXLmoIyfKbM", "" };
+        private static string apiKey = apiKeys[0];
         public static async Task<string> BuscarImagen(string query)
         {
             try
@@ -54,7 +55,7 @@ namespace KnowlEdge.Models
                 Console.WriteLine($"[ERROR BuscarImagen] {ex.GetType().Name}: {ex.Message}");
                 return null;
             }
-            
+
 
             /*using (var httpClient = new HttpClient())
             {
